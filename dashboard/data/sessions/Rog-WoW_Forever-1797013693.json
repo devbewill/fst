@@ -1,0 +1,63 @@
+{
+  "id": "Rog-WoW Forever-1797013693",
+  "file": "Rog-WoW_Forever-1797013693.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-WoW Forever",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 33,
+    "levelEnd": 33,
+    "faction": "Alliance"
+  },
+  "startTime": 1797013693,
+  "endTime": 1797013729,
+  "lastUpdateTime": 1797013729,
+  "duration": 36,
+  "goldStart": 620052,
+  "goldEnd": 0,
+  "goldDelta": -620052,
+  "goldPerHour": -62005200,
+  "currentZone": "Wetlands",
+  "zonesOrder": [
+    "Eastern Kingdoms",
+    "Wetlands"
+  ],
+  "zones": {
+    "Eastern Kingdoms": {
+      "name": "Eastern Kingdoms",
+      "mapID": 1415,
+      "subZones": [],
+      "visits": 1,
+      "timeSpent": 2,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Wetlands": {
+      "name": "Wetlands",
+      "mapID": 1437,
+      "subZones": [
+        "Direforge Hill",
+        "The Green Belt"
+      ],
+      "visits": 1,
+      "timeSpent": 4,
+      "killsTotal": 0,
+      "mobs": []
+    }
+  },
+  "quests": {
+    "accepted": [],
+    "completed": []
+  },
+  "dungeons": [],
+  "totals": {
+    "kills": 0,
+    "drops": 0,
+    "questsAccepted": 0,
+    "questsCompleted": 0,
+    "dungeons": 0
+  }
+}

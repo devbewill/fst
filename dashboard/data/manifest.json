@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T18:17:28.315Z",
-  "contentHash": "306415dd28fd73f5",
+  "updatedAt": "2026-12-11T18:28:51.892Z",
+  "contentHash": "72fe87356072495c",
   "totals": {
-    "sessions": 2,
-    "characters": 1,
-    "duration": 790,
-    "goldDelta": -1239104,
-    "goldPerHour": -5646550,
+    "sessions": 3,
+    "characters": 2,
+    "duration": 826,
+    "goldDelta": -1859156,
+    "goldPerHour": -8102859,
     "zones": 2,
     "mobs": 8,
     "items": 4,
@@ -18,9 +18,44 @@
     "dungeons": 0
   },
   "characters": [
-    "Rog-"
+    "Rog-",
+    "Rog-WoW Forever"
   ],
   "sessions": [
+    {
+      "id": "Rog-WoW Forever-1797013693",
+      "file": "Rog-WoW_Forever-1797013693.json",
+      "isLive": false,
+      "character": {
+        "name": "Rog",
+        "realm": "WoW Forever",
+        "fullName": "Rog-WoW Forever",
+        "class": "ROGUE",
+        "classLocalized": "Rogue",
+        "levelStart": 33,
+        "levelEnd": 33,
+        "faction": "Alliance"
+      },
+      "startTime": 1797013693,
+      "endTime": 1797013729,
+      "duration": 36,
+      "goldStart": 620052,
+      "goldEnd": 0,
+      "goldDelta": -620052,
+      "goldPerHour": -62005200,
+      "currentZone": "Wetlands",
+      "zonesOrder": [
+        "Eastern Kingdoms",
+        "Wetlands"
+      ],
+      "totals": {
+        "kills": 0,
+        "drops": 0,
+        "questsAccepted": 0,
+        "questsCompleted": 0,
+        "dungeons": 0
+      }
+    },
     {
       "id": "Rog--1797012257",
       "file": "Rog--1797012257.json",

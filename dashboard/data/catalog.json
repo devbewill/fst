@@ -21,24 +21,47 @@
       "firstSeen": 1797012234,
       "lastSeen": 1797013046,
       "goldPerHour": -5646550
+    },
+    {
+      "fullName": "Rog-WoW Forever",
+      "name": "Rog",
+      "realm": "WoW Forever",
+      "class": "ROGUE",
+      "classLocalized": "Rogue",
+      "faction": "Alliance",
+      "sessionsCount": 1,
+      "totalDuration": 36,
+      "totalGoldDelta": -620052,
+      "totalKills": 0,
+      "totalDrops": 0,
+      "questsAccepted": 0,
+      "questsCompleted": 0,
+      "dungeonsCount": 0,
+      "levelMin": 33,
+      "levelMax": 33,
+      "firstSeen": 1797013693,
+      "lastSeen": 1797013729,
+      "goldPerHour": -62005200
     }
   ],
   "zones": [
     {
       "name": "Wetlands",
       "mapID": 1437,
-      "timeSpent": 302,
-      "visits": 1,
+      "timeSpent": 306,
+      "visits": 2,
       "kills": 10,
-      "killsPerHour": 119.2,
+      "killsPerHour": 117.6,
       "dropsCount": 6,
-      "sessionsCount": 1,
+      "sessionsCount": 2,
       "subZones": [
         "Direforge Hill",
-        "Dun Modr"
+        "Dun Modr",
+        "The Green Belt"
       ],
       "characters": [
-        "Rog-"
+        "Rog-",
+        "Rog-WoW Forever"
       ],
       "topMobs": [
         {
@@ -70,15 +93,16 @@
     {
       "name": "Eastern Kingdoms",
       "mapID": 1415,
-      "timeSpent": 1,
-      "visits": 2,
+      "timeSpent": 3,
+      "visits": 3,
       "kills": 0,
       "killsPerHour": 0,
       "dropsCount": 0,
-      "sessionsCount": 2,
+      "sessionsCount": 3,
       "subZones": [],
       "characters": [
-        "Rog-"
+        "Rog-",
+        "Rog-WoW Forever"
       ],
       "topMobs": []
     }
