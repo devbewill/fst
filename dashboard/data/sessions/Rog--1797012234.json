@@ -1,0 +1,50 @@
+{
+  "id": "Rog--1797012234",
+  "file": "Rog--1797012234.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 33,
+    "levelEnd": 33,
+    "faction": "Alliance"
+  },
+  "startTime": 1797012234,
+  "endTime": 1797012235,
+  "lastUpdateTime": 1797012235,
+  "duration": 1,
+  "goldStart": 619552,
+  "goldEnd": 0,
+  "goldDelta": -619552,
+  "goldPerHour": -2230387200,
+  "currentZone": "Eastern Kingdoms",
+  "zonesOrder": [
+    "Eastern Kingdoms"
+  ],
+  "zones": {
+    "Eastern Kingdoms": {
+      "name": "Eastern Kingdoms",
+      "mapID": 1415,
+      "subZones": [],
+      "visits": 1,
+      "timeSpent": 0,
+      "killsTotal": 0,
+      "mobs": []
+    }
+  },
+  "quests": {
+    "accepted": [],
+    "completed": []
+  },
+  "dungeons": [],
+  "totals": {
+    "kills": 0,
+    "drops": 0,
+    "questsAccepted": 0,
+    "questsCompleted": 0,
+    "dungeons": 0
+  }
+}

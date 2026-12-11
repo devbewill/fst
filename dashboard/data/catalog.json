@@ -1,7 +1,45 @@
 {
   "schemaVersion": 1,
-  "characters": [],
-  "zones": [],
+  "characters": [
+    {
+      "fullName": "Rog-",
+      "name": "Rog",
+      "realm": "WoW Forever",
+      "class": "ROGUE",
+      "classLocalized": "Rogue",
+      "faction": "Alliance",
+      "sessionsCount": 1,
+      "totalDuration": 1,
+      "totalGoldDelta": -619552,
+      "totalKills": 0,
+      "totalDrops": 0,
+      "questsAccepted": 0,
+      "questsCompleted": 0,
+      "dungeonsCount": 0,
+      "levelMin": 33,
+      "levelMax": 33,
+      "firstSeen": 1797012234,
+      "lastSeen": 1797012235,
+      "goldPerHour": -2230387200
+    }
+  ],
+  "zones": [
+    {
+      "name": "Eastern Kingdoms",
+      "mapID": 1415,
+      "timeSpent": 0,
+      "visits": 1,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 1,
+      "subZones": [],
+      "characters": [
+        "Rog-"
+      ],
+      "topMobs": []
+    }
+  ],
   "mobs": [],
   "items": [],
   "quests": [],

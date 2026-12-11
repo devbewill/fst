@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": null,
-  "contentHash": null,
+  "updatedAt": "2026-12-11T18:03:58.058Z",
+  "contentHash": "c6e9613a2839c4f9",
   "totals": {
-    "sessions": 0,
-    "characters": 0,
-    "duration": 0,
-    "goldDelta": 0,
-    "goldPerHour": 0,
-    "zones": 0,
+    "sessions": 1,
+    "characters": 1,
+    "duration": 1,
+    "goldDelta": -619552,
+    "goldPerHour": -2230387200,
+    "zones": 1,
     "mobs": 0,
     "items": 0,
     "kills": 0,
@@ -17,6 +17,42 @@
     "questsCompleted": 0,
     "dungeons": 0
   },
-  "characters": [],
-  "sessions": []
+  "characters": [
+    "Rog-"
+  ],
+  "sessions": [
+    {
+      "id": "Rog--1797012234",
+      "file": "Rog--1797012234.json",
+      "isLive": false,
+      "character": {
+        "name": "Rog",
+        "realm": "WoW Forever",
+        "fullName": "Rog-",
+        "class": "ROGUE",
+        "classLocalized": "Rogue",
+        "levelStart": 33,
+        "levelEnd": 33,
+        "faction": "Alliance"
+      },
+      "startTime": 1797012234,
+      "endTime": 1797012235,
+      "duration": 1,
+      "goldStart": 619552,
+      "goldEnd": 0,
+      "goldDelta": -619552,
+      "goldPerHour": -2230387200,
+      "currentZone": "Eastern Kingdoms",
+      "zonesOrder": [
+        "Eastern Kingdoms"
+      ],
+      "totals": {
+        "kills": 0,
+        "drops": 0,
+        "questsAccepted": 0,
+        "questsCompleted": 0,
+        "dungeons": 0
+      }
+    }
+  ]
 }
