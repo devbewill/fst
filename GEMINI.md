@@ -31,6 +31,7 @@
 
 ## Active Local Machine Setup
 - **Git remote**: `git@github.com:devbewill/fst.git` (branch `main`, deployed on Vercel)
+- **Vercel Project ID**: `prj_epWpOLayTRcP4Nk0psVOxLQBpPpZ`
 - **WoW AddOns symlink**: `/home/ste/Games/battlenet/drive_c/Program Files (x86)/World of Warcraft/_forever_/Interface/AddOns/ForeverSessionTracker` -> `/home/ste/code/wow-addons/ForeverSessionTracker`
 - **Monitored SavedVariables file**: `/home/ste/Games/battlenet/drive_c/Program Files (x86)/World of Warcraft/_forever_/WTF/Account/SEDPRC/SavedVariables/ForeverSessionTracker.lua`
 - **Local config (gitignored)**: `/home/ste/code/wow-addons/scripts/sync.config.json`

@@ -823,12 +823,6 @@ end
 Tracker:SetScript("OnEvent", function(_, event, ...)
     if event == "PLAYER_LOGIN" then
         playerGUID = FST.SafeCall(UnitGUID, "player")
-        if not FST.session then
-            FST.InitSession(true, false)
-            FST.EnsureCurrentZone()
-            CheckInstanceState()
-            FST.NotifyChanged()
-        end
 
     elseif event == "PLAYER_ENTERING_WORLD" then
         local isInitialLogin, isReloadingUi = ...

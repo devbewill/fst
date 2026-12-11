@@ -60,8 +60,14 @@ function FST.IsNpcGUID(guid)
 end
 
 function FST.GetPlayerFullName()
-    local name = FST.SafeCall(UnitName, "player") or "Sconosciuto"
-    local realm = FST.SafeCall(GetRealmName) or "WoW Forever"
+    local name = FST.SafeCall(UnitName, "player")
+    if not name or name == "" then
+        name = "Sconosciuto"
+    end
+    local realm = FST.SafeCall(GetRealmName)
+    if not realm or realm == "" then
+        realm = "WoW Forever"
+    end
     return name, realm, name .. "-" .. realm
 end
 
@@ -238,7 +244,7 @@ local function CreateNewSession()
     return session
 end
 
-function FST.FlushTimeAccumulators(now)
+function FST.FlushTimeAccumulators(now, isLogout)
     local session = FST.session
     if not session then
         return
@@ -265,13 +271,16 @@ function FST.FlushTimeAccumulators(now)
     session.lastUpdateTime = now
     session.duration = math.max(0, now - session.startTime)
 
-    local money = FST.SafeCall(GetMoney)
-    if money ~= nil then
-        session.goldEnd = money
-    end
-    local lvl = FST.SafeCall(UnitLevel, "player")
-    if lvl and lvl > 0 then
-        session.character.levelEnd = lvl
+    -- Do not read GetMoney()/UnitLevel() during PLAYER_LOGOUT because WoW returns 0 while unloading the player
+    if not isLogout then
+        local money = FST.SafeCall(GetMoney)
+        if money ~= nil then
+            session.goldEnd = money
+        end
+        local lvl = FST.SafeCall(UnitLevel, "player")
+        if lvl and lvl > 0 then
+            session.character.levelEnd = lvl
+        end
     end
 end
 
@@ -351,7 +360,7 @@ function FST.FinalizeOnLogout()
         return
     end
     local now = time()
-    FST.FlushTimeAccumulators(now)
+    FST.FlushTimeAccumulators(now, true)
 
     if FST._isReloading then
         -- Keep activeSession so next PLAYER_ENTERING_WORLD resumes seamlessly
