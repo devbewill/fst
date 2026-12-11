@@ -10,7 +10,7 @@
       "faction": "Alliance",
       "sessionsCount": 2,
       "totalDuration": 790,
-      "totalGoldDelta": -1239104,
+      "totalGoldDelta": 500,
       "totalKills": 10,
       "totalDrops": 6,
       "questsAccepted": 0,
@@ -20,7 +20,7 @@
       "levelMax": 33,
       "firstSeen": 1797012234,
       "lastSeen": 1797013046,
-      "goldPerHour": -5646550
+      "goldPerHour": 2278
     },
     {
       "fullName": "Rog-WoW Forever",
@@ -31,7 +31,7 @@
       "faction": "Alliance",
       "sessionsCount": 1,
       "totalDuration": 36,
-      "totalGoldDelta": -620052,
+      "totalGoldDelta": 0,
       "totalKills": 0,
       "totalDrops": 0,
       "questsAccepted": 0,
@@ -41,7 +41,7 @@
       "levelMax": 33,
       "firstSeen": 1797013693,
       "lastSeen": 1797013729,
-      "goldPerHour": -62005200
+      "goldPerHour": 0
     }
   ],
   "zones": [

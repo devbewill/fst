@@ -351,12 +351,12 @@ async function main() {
         sessionMap.set(s.id, s);
         newSessions.push(s);
       } else {
-        // Update if newly finalized or newer/changed data
+        // Update only if newly finalized or strictly newer data
         const prevJson = JSON.stringify(existing);
         const nextJson = JSON.stringify(s);
         const shouldReplace =
           (existing.isLive && !s.isLive) ||
-          ((s.lastUpdateTime || 0) >= (existing.lastUpdateTime || 0) && prevJson !== nextJson);
+          ((s.lastUpdateTime || 0) > (existing.lastUpdateTime || 0) && prevJson !== nextJson);
         if (shouldReplace) {
           sessionMap.set(s.id, s);
           updatedSessions.push(s);

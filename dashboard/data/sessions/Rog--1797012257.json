@@ -17,9 +17,9 @@
   "lastUpdateTime": 1797013046,
   "duration": 789,
   "goldStart": 619552,
-  "goldEnd": 0,
-  "goldDelta": -619552,
-  "goldPerHour": -2826853,
+  "goldEnd": 620052,
+  "goldDelta": 500,
+  "goldPerHour": 2281,
   "currentZone": "Wetlands",
   "zonesOrder": [
     "Eastern Kingdoms",

@@ -17,9 +17,9 @@
   "lastUpdateTime": 1797012235,
   "duration": 1,
   "goldStart": 619552,
-  "goldEnd": 0,
-  "goldDelta": -619552,
-  "goldPerHour": -2230387200,
+  "goldEnd": 619552,
+  "goldDelta": 0,
+  "goldPerHour": 0,
   "currentZone": "Eastern Kingdoms",
   "zonesOrder": [
     "Eastern Kingdoms"
