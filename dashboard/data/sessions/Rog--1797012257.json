@@ -1,0 +1,148 @@
+{
+  "id": "Rog--1797012257",
+  "file": "Rog--1797012257.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 33,
+    "levelEnd": 33,
+    "faction": "Alliance"
+  },
+  "startTime": 1797012257,
+  "endTime": 1797013046,
+  "lastUpdateTime": 1797013046,
+  "duration": 789,
+  "goldStart": 619552,
+  "goldEnd": 0,
+  "goldDelta": -619552,
+  "goldPerHour": -2826853,
+  "currentZone": "Wetlands",
+  "zonesOrder": [
+    "Eastern Kingdoms",
+    "Wetlands"
+  ],
+  "zones": {
+    "Eastern Kingdoms": {
+      "name": "Eastern Kingdoms",
+      "mapID": 1415,
+      "subZones": [],
+      "visits": 1,
+      "timeSpent": 1,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Wetlands": {
+      "name": "Wetlands",
+      "mapID": 1437,
+      "subZones": [
+        "Direforge Hill",
+        "Dun Modr"
+      ],
+      "visits": 1,
+      "timeSpent": 302,
+      "killsTotal": 10,
+      "mobs": [
+        {
+          "name": "Dark Iron Saboteur",
+          "npcID": 1052,
+          "kills": 2,
+          "drops": []
+        },
+        {
+          "name": "Maddened Rotclaw",
+          "npcID": 271334,
+          "kills": 2,
+          "drops": [
+            {
+              "itemID": 3730,
+              "itemName": "Big Bear Meat",
+              "quality": 1,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "name": "Voidwalker Minion",
+          "npcID": 8996,
+          "kills": 2,
+          "drops": []
+        },
+        {
+          "name": "Balgaras the Foul",
+          "npcID": 1364,
+          "kills": 1,
+          "drops": [
+            {
+              "itemID": 3639,
+              "itemName": "Ear of Balgaras",
+              "quality": 1,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "name": "Dark Iron Demolitionist",
+          "npcID": 1054,
+          "kills": 1,
+          "drops": []
+        },
+        {
+          "name": "Dark Iron Dwarf",
+          "npcID": 1051,
+          "kills": 1,
+          "drops": []
+        },
+        {
+          "name": "Dark Iron Tunneler",
+          "npcID": 1053,
+          "kills": 1,
+          "drops": []
+        },
+        {
+          "name": "Drop Vari",
+          "npcID": null,
+          "kills": 0,
+          "drops": [
+            {
+              "itemID": 2836,
+              "itemName": "Coarse Stone",
+              "quality": 1,
+              "count": 2
+            },
+            {
+              "itemID": 2771,
+              "itemName": "Tin Ore",
+              "quality": 1,
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "quests": {
+    "accepted": [],
+    "completed": [
+      {
+        "questID": 304,
+        "title": "A Grim Task",
+        "zone": "Wetlands",
+        "timestamp": 1797012805,
+        "xpReward": 3350,
+        "moneyReward": 0
+      }
+    ]
+  },
+  "dungeons": [],
+  "totals": {
+    "kills": 10,
+    "drops": 6,
+    "questsAccepted": 0,
+    "questsCompleted": 1,
+    "dungeons": 0
+  }
+}

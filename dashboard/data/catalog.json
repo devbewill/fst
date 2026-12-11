@@ -8,31 +8,74 @@
       "class": "ROGUE",
       "classLocalized": "Rogue",
       "faction": "Alliance",
-      "sessionsCount": 1,
-      "totalDuration": 1,
-      "totalGoldDelta": -619552,
-      "totalKills": 0,
-      "totalDrops": 0,
+      "sessionsCount": 2,
+      "totalDuration": 790,
+      "totalGoldDelta": -1239104,
+      "totalKills": 10,
+      "totalDrops": 6,
       "questsAccepted": 0,
-      "questsCompleted": 0,
+      "questsCompleted": 1,
       "dungeonsCount": 0,
       "levelMin": 33,
       "levelMax": 33,
       "firstSeen": 1797012234,
-      "lastSeen": 1797012235,
-      "goldPerHour": -2230387200
+      "lastSeen": 1797013046,
+      "goldPerHour": -5646550
     }
   ],
   "zones": [
     {
+      "name": "Wetlands",
+      "mapID": 1437,
+      "timeSpent": 302,
+      "visits": 1,
+      "kills": 10,
+      "killsPerHour": 119.2,
+      "dropsCount": 6,
+      "sessionsCount": 1,
+      "subZones": [
+        "Direforge Hill",
+        "Dun Modr"
+      ],
+      "characters": [
+        "Rog-"
+      ],
+      "topMobs": [
+        {
+          "name": "Dark Iron Saboteur",
+          "kills": 2
+        },
+        {
+          "name": "Maddened Rotclaw",
+          "kills": 2
+        },
+        {
+          "name": "Voidwalker Minion",
+          "kills": 2
+        },
+        {
+          "name": "Balgaras the Foul",
+          "kills": 1
+        },
+        {
+          "name": "Dark Iron Demolitionist",
+          "kills": 1
+        },
+        {
+          "name": "Dark Iron Dwarf",
+          "kills": 1
+        }
+      ]
+    },
+    {
       "name": "Eastern Kingdoms",
       "mapID": 1415,
-      "timeSpent": 0,
-      "visits": 1,
+      "timeSpent": 1,
+      "visits": 2,
       "kills": 0,
       "killsPerHour": 0,
       "dropsCount": 0,
-      "sessionsCount": 1,
+      "sessionsCount": 2,
       "subZones": [],
       "characters": [
         "Rog-"
@@ -40,8 +83,267 @@
       "topMobs": []
     }
   ],
-  "mobs": [],
-  "items": [],
-  "quests": [],
+  "mobs": [
+    {
+      "name": "Dark Iron Saboteur",
+      "npcID": 1052,
+      "totalKills": 2,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Maddened Rotclaw",
+      "npcID": 271334,
+      "totalKills": 2,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-"
+      ],
+      "drops": [
+        {
+          "key": "item:3730",
+          "itemID": 3730,
+          "itemName": "Big Bear Meat",
+          "quality": 1,
+          "count": 1,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
+      "name": "Voidwalker Minion",
+      "npcID": 8996,
+      "totalKills": 2,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Balgaras the Foul",
+      "npcID": 1364,
+      "totalKills": 1,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-"
+      ],
+      "drops": [
+        {
+          "key": "item:3639",
+          "itemID": 3639,
+          "itemName": "Ear of Balgaras",
+          "quality": 1,
+          "count": 1,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "name": "Dark Iron Demolitionist",
+      "npcID": 1054,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Dark Iron Dwarf",
+      "npcID": 1051,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Dark Iron Tunneler",
+      "npcID": 1053,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Drop Vari",
+      "npcID": null,
+      "totalKills": 0,
+      "totalDrops": 4,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-"
+      ],
+      "drops": [
+        {
+          "key": "item:2836",
+          "itemID": 2836,
+          "itemName": "Coarse Stone",
+          "quality": 1,
+          "count": 2,
+          "dropRate": 0
+        },
+        {
+          "key": "item:2771",
+          "itemID": 2771,
+          "itemName": "Tin Ore",
+          "quality": 1,
+          "count": 2,
+          "dropRate": 0
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "key": "item:2836",
+      "itemID": 2836,
+      "itemName": "Coarse Stone",
+      "quality": 1,
+      "totalCount": 2,
+      "bestDropRate": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-"
+      ],
+      "sources": [
+        {
+          "mobName": "Drop Vari",
+          "npcID": null,
+          "count": 2,
+          "mobKills": 0,
+          "dropRate": 0
+        }
+      ]
+    },
+    {
+      "key": "item:2771",
+      "itemID": 2771,
+      "itemName": "Tin Ore",
+      "quality": 1,
+      "totalCount": 2,
+      "bestDropRate": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-"
+      ],
+      "sources": [
+        {
+          "mobName": "Drop Vari",
+          "npcID": null,
+          "count": 2,
+          "mobKills": 0,
+          "dropRate": 0
+        }
+      ]
+    },
+    {
+      "key": "item:3730",
+      "itemID": 3730,
+      "itemName": "Big Bear Meat",
+      "quality": 1,
+      "totalCount": 1,
+      "bestDropRate": 50,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-"
+      ],
+      "sources": [
+        {
+          "mobName": "Maddened Rotclaw",
+          "npcID": 271334,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
+      "key": "item:3639",
+      "itemID": 3639,
+      "itemName": "Ear of Balgaras",
+      "quality": 1,
+      "totalCount": 1,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-"
+      ],
+      "sources": [
+        {
+          "mobName": "Balgaras the Foul",
+          "npcID": 1364,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        }
+      ]
+    }
+  ],
+  "quests": [
+    {
+      "questID": 304,
+      "title": "A Grim Task",
+      "zone": "Wetlands",
+      "status": "completed",
+      "timestamp": 1797012805,
+      "xpReward": 3350,
+      "moneyReward": 0,
+      "character": "Rog-",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog--1797012257"
+    }
+  ],
   "dungeons": []
 }
