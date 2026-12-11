@@ -5,16 +5,16 @@
   var DM = window.FSTDataModel;
 
   var CLASS_COLORS = {
-    WARRIOR: "#C69B6D",
-    PALADIN: "#F48CBA",
-    HUNTER: "#AAD372",
-    ROGUE: "#FFF468",
-    PRIEST: "#FFFFFF",
-    SHAMAN: "#0070DD",
-    MAGE: "#3FC7EB",
-    WARLOCK: "#8788EE",
-    DRUID: "#FF7C0A",
-    UNKNOWN: "#94A3B8",
+    WARRIOR: "#9a6b3f",
+    PALADIN: "#be185d",
+    HUNTER: "#3f7a20",
+    ROGUE: "#a16207",
+    PRIEST: "#475569",
+    SHAMAN: "#0369a1",
+    MAGE: "#0284c7",
+    WARLOCK: "#6d28d9",
+    DRUID: "#c2410c",
+    UNKNOWN: "#64748b",
   };
 
   var QUALITY_LABELS = {
@@ -607,7 +607,7 @@
     html.push(
       '<button class="session-nav-btn ' + (state.selectedId === "global" ? "active" : "") + '" data-select="global">' +
         '<div class="session-item-top">' +
-          '<span class="session-char" style="color:var(--gold)">Panoramica Globale</span>' +
+          '<span class="session-char">Panoramica Globale</span>' +
           '<span class="pill">' + filtered.length + " sessioni</span>" +
         "</div>" +
         '<div class="session-item-meta">Statistiche aggregate di tutte le sessioni</div>' +
@@ -694,10 +694,10 @@
 
     var poly = points.map(function (p) { return p.x.toFixed(1) + "," + p.y.toFixed(1); }).join(" ");
     var circles = points.map(function (p) {
-      var fill = p.g >= 0 ? "#4ade80" : "#f87171";
-      return '<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="4.5" fill="' + fill + '" stroke="#090d16" stroke-width="1.5">' +
+      var fill = p.g >= 0 ? "#15803d" : "#dc2626";
+      return '<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="4.5" fill="' + fill + '" stroke="#ffffff" stroke-width="2">' +
         "<title>" + escapeHtml(p.label + ": " + p.g.toFixed(2) + "g") + "</title></circle>" +
-        '<text x="' + p.x.toFixed(1) + '" y="' + (p.y - 9).toFixed(1) + '" fill="#cbd5e1" font-size="10" text-anchor="middle">' +
+        '<text x="' + p.x.toFixed(1) + '" y="' + (p.y - 10).toFixed(1) + '" fill="#475569" font-size="10.5" font-weight="600" text-anchor="middle">' +
         (p.g >= 0 ? "+" : "") + p.g.toFixed(1) + "g</text>";
     }).join("");
 
@@ -706,8 +706,8 @@
         '<h3 class="panel-title">Andamento Bilancio Gold per Sessione</h3>' +
         '<div class="chart-box">' +
           '<svg width="' + width + '" height="' + height + '" viewBox="0 0 ' + width + " " + height + '">' +
-            '<line x1="' + padX + '" y1="' + zeroY.toFixed(1) + '" x2="' + (width - padX) + '" y2="' + zeroY.toFixed(1) + '" stroke="#334155" stroke-dasharray="4 4"/>' +
-            (points.length > 1 ? '<polyline fill="none" stroke="#f5c451" stroke-width="2.5" points="' + poly + '"/>' : "") +
+            '<line x1="' + padX + '" y1="' + zeroY.toFixed(1) + '" x2="' + (width - padX) + '" y2="' + zeroY.toFixed(1) + '" stroke="#e2e8f0" stroke-dasharray="4 4"/>' +
+            (points.length > 1 ? '<polyline fill="none" stroke="#0f172a" stroke-width="2" points="' + poly + '"/>' : "") +
             circles +
           "</svg>" +
         "</div>" +

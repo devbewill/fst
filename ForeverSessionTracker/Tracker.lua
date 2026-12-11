@@ -8,9 +8,7 @@ local playerGUID = FST.SafeCall(UnitGUID, "player")
 
 -- Transient runtime caches (not saved to SavedVariables)
 local guidNameCache = {}
-local engagedGUIDs = {}
 local countedKillGUIDs = {}
-local recentCLEUByName = {}
 local recentChatDeathByName = {}
 local recentWindowLoot = {}
 local questTitleCache = {}
@@ -58,16 +56,6 @@ local function PruneCaches(now)
     for guid, info in pairs(guidNameCache) do
         if (now - (info.time or 0)) > 600 then
             guidNameCache[guid] = nil
-        end
-    end
-    for guid, t in pairs(engagedGUIDs) do
-        if (now - t) > 180 then
-            engagedGUIDs[guid] = nil
-        end
-    end
-    for name, t in pairs(recentCLEUByName) do
-        if (now - t) > 10 then
-            recentCLEUByName[name] = nil
         end
     end
     for name, t in pairs(recentChatDeathByName) do
@@ -498,62 +486,8 @@ local function OnChatLoot(msg)
 end
 
 -- ---------------------------------------------------------------------------
--- Combat Log, XP Kill & Hostile Death
+-- XP Kill & Hostile Death Tracking (Blizzard-safe: no COMBAT_LOG_EVENT_UNFILTERED)
 -- ---------------------------------------------------------------------------
-
-local function OnCombatLogEvent()
-    if not FST.session or type(CombatLogGetCurrentEventInfo) ~= "function" then
-        return
-    end
-    local ok, _, subEvent, _, sourceGUID, _, _, _, destGUID, destName = pcall(CombatLogGetCurrentEventInfo)
-    if not ok then
-        return
-    end
-
-    subEvent = FST.SafeValue(subEvent)
-    sourceGUID = FST.SafeValue(sourceGUID)
-    destGUID = FST.SafeValue(destGUID)
-    destName = FST.SafeValue(destName)
-
-    if type(subEvent) ~= "string" then
-        return
-    end
-
-    local now = time()
-    PruneCaches(now)
-
-    if destGUID and destName and FST.IsNpcGUID(destGUID) then
-        guidNameCache[destGUID] = {
-            name = destName,
-            npcID = FST.ExtractNpcID(destGUID),
-            time = now,
-        }
-    end
-
-    -- Track mobs engaged by player (or pet)
-    if destGUID and FST.IsNpcGUID(destGUID) and sourceGUID then
-        if sourceGUID == playerGUID or sourceGUID == FST.SafeCall(UnitGUID, "pet") then
-            engagedGUIDs[destGUID] = now
-        end
-    end
-
-    if subEvent == "PARTY_KILL" then
-        if destGUID and destName and FST.IsNpcGUID(destGUID) and not countedKillGUIDs[destGUID] then
-            countedKillGUIDs[destGUID] = true
-            recentCLEUByName[destName] = now
-            RecordMobKill(destName, destGUID, FST.ExtractNpcID(destGUID))
-        end
-    elseif subEvent == "UNIT_DIED" or subEvent == "UNIT_DESTROYED" then
-        if destGUID and destName and FST.IsNpcGUID(destGUID) and not countedKillGUIDs[destGUID] then
-            local engTime = engagedGUIDs[destGUID]
-            if engTime and (now - engTime) <= 120 then
-                countedKillGUIDs[destGUID] = true
-                recentCLEUByName[destName] = now
-                RecordMobKill(destName, destGUID, FST.ExtractNpcID(destGUID))
-            end
-        end
-    end
-end
 
 local function RecordChatKillByName(mobName)
     if not mobName or mobName == "" then
@@ -562,36 +496,19 @@ local function RecordChatKillByName(mobName)
     local now = time()
     PruneCaches(now)
 
-    local recentCleu = recentCLEUByName[mobName]
-    if recentCleu and (now - recentCleu) <= 2 then
-        return
-    end
     local recentChat = recentChatDeathByName[mobName]
     if recentChat and (now - recentChat) <= 2 then
         return
     end
 
-    -- Match an uncounted engaged or recently cached GUID if possible
+    -- Match a recently cached NPC GUID if possible
     local matchedGUID, matchedNpcID = nil, nil
-    for guid, t in pairs(engagedGUIDs) do
-        if not countedKillGUIDs[guid] and (now - t) <= 120 then
-            local cached = guidNameCache[guid]
-            if cached and cached.name == mobName then
-                matchedGUID = guid
-                matchedNpcID = cached.npcID
-                countedKillGUIDs[guid] = true
-                break
-            end
-        end
-    end
-    if not matchedGUID then
-        for guid, info in pairs(guidNameCache) do
-            if not countedKillGUIDs[guid] and info.name == mobName and (now - (info.time or 0)) <= 60 then
-                matchedGUID = guid
-                matchedNpcID = info.npcID
-                countedKillGUIDs[guid] = true
-                break
-            end
+    for guid, info in pairs(guidNameCache) do
+        if not countedKillGUIDs[guid] and info.name == mobName and (now - (info.time or 0)) <= 60 then
+            matchedGUID = guid
+            matchedNpcID = info.npcID
+            countedKillGUIDs[guid] = true
+            break
         end
     end
 
@@ -867,9 +784,6 @@ Tracker:SetScript("OnEvent", function(_, event, ...)
     elseif event == "UPDATE_INSTANCE_INFO" then
         CheckInstanceState()
 
-    elseif event == "COMBAT_LOG_EVENT_UNFILTERED" then
-        OnCombatLogEvent()
-
     elseif event == "CHAT_MSG_COMBAT_HOSTILE_DEATH" then
         local msg = ...
         OnChatHostileDeath(msg)
@@ -951,7 +865,6 @@ local EVENTS_TO_REGISTER = {
     "ZONE_CHANGED_INDOORS",
     "ZONE_CHANGED_NEW_AREA",
     "UPDATE_INSTANCE_INFO",
-    "COMBAT_LOG_EVENT_UNFILTERED",
     "CHAT_MSG_COMBAT_HOSTILE_DEATH",
     "CHAT_MSG_COMBAT_XP_GAIN",
     "CHAT_MSG_LOOT",

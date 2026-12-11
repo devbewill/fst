@@ -6,7 +6,7 @@
   - AddOns folder: `/home/ste/Games/battlenet/drive_c/Program Files (x86)/World of Warcraft/_forever_/Interface/AddOns/ForeverSessionTracker`
   - SavedVariables path pattern: `/home/ste/Games/battlenet/drive_c/Program Files (x86)/World of Warcraft/_forever_/WTF/Account/<ACCOUNT>/SavedVariables/ForeverSessionTracker.lua`
 - Runs on the modern Retail/Mainline UI engine (`BackdropTemplateMixin`, `C_QuestLog`, `C_Map`, `C_Secrets` / Secret Values).
-- **Important**: Always guard combat log, unit, quest, and loot values with `FST.SafeValue` / `FST.SafeCall` (`issecretvalue`, `canaccessvalue`, `pcall`) so restricted instance values never throw Lua errors. Avoid `tinsert` or deprecated Classic globals; use standard Lua `table.insert` and `C_*` APIs with safe fallbacks.
+- **Important**: Always guard combat log, unit, quest, and loot values with `FST.SafeValue` / `FST.SafeCall` (`issecretvalue`, `canaccessvalue`, `pcall`) so restricted instance values never throw Lua errors. **Never** register `COMBAT_LOG_EVENT_UNFILTERED` — in WoW Forever 1.60.x / 12.0 it is restricted to Blizzard UI only and triggers `ADDON_ACTION_BLOCKED` on login. Avoid `tinsert` or deprecated Classic globals; use standard Lua `table.insert` and `C_*` APIs with safe fallbacks.
 
 ## Architecture & Files
 - `ForeverSessionTracker/ForeverSessionTracker.toc` — Addon manifest (`SavedVariables: ForeverSessionTrackerDB`).
