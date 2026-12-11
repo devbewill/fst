@@ -3,39 +3,57 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Forever Session Tracker - Dashboard</title>
+  <title>Forever Session Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;700&family=Geist:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="topbar">
     <div class="brand">
-      <div class="brand-icon">FST</div>
+      <i class="brand-dot" aria-hidden="true"></i>
       <div>
         <h1>Forever Session Tracker</h1>
-        <p>Dashboard analitica e query delle sessioni — WoW Forever</p>
+        <p>WoW Forever · Sessioni &amp; Loot</p>
       </div>
     </div>
 
     <div class="topbar-actions">
       <span id="fileStatus" class="file-status">Inizializzazione...</span>
       <input type="file" id="luaFileInput" accept=".lua,.txt" hidden>
-      <button id="refreshHostedBtn" class="btn btn-primary" style="display:none">Aggiorna Dati</button>
-      <button id="openFileBtn" class="btn">Carica File (.lua)</button>
-      <button id="reloadFileBtn" class="btn" style="display:none">Ricarica File</button>
-      <button id="demoBtn" class="btn">Dati Demo</button>
+      <button id="refreshHostedBtn" class="btn btn-primary" style="display:none">Aggiorna</button>
+      <button id="openFileBtn" class="btn">Carica .lua</button>
+      <button id="reloadFileBtn" class="btn" style="display:none">Ricarica</button>
+      <button id="demoBtn" class="btn">Demo</button>
       <button id="clearBtn" class="btn btn-ghost">Pulisci</button>
     </div>
   </header>
 
   <div class="layout">
     <aside class="sidebar">
-      <div class="sidebar-controls">
-        <select id="charFilter" class="select" aria-label="Filtra per personaggio">
-          <option value="ALL">Tutti i personaggi</option>
-        </select>
-        <input id="searchInput" class="input" type="search" placeholder="Cerca zona, mob, drop, quest, dungeon...">
+      <div class="char-switcher" id="charSwitcher">
+        <div class="char-avatar" id="charAvatar">?</div>
+        <div class="char-switcher-body">
+          <label for="charFilter" class="char-switcher-label">Personaggio</label>
+          <select id="charFilter" class="select select-char" aria-label="Seleziona personaggio">
+            <option value="ALL">Tutti i personaggi</option>
+          </select>
+          <div id="charMeta" class="char-switcher-meta">Nessuna sessione</div>
+        </div>
       </div>
-      <div id="sessionList" style="display:flex;flex-direction:column;gap:8px"></div>
+
+      <div id="navViews" class="nav-segmented"></div>
+
+      <div class="sidebar-search">
+        <input id="searchInput" class="input" type="search" placeholder="Filtra zona, mob, drop, quest...">
+      </div>
+
+      <div class="sidebar-section-head">
+        <span class="kicker">Sessioni</span>
+        <span id="sessionCountBadge" class="count-chip">0</span>
+      </div>
+      <div id="sessionList" class="session-list"></div>
     </aside>
 
     <main id="mainContent" class="main"></main>

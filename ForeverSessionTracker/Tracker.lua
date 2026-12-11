@@ -15,6 +15,7 @@ local questTitleCache = {}
 local capturedLootSlots = {}
 local lastKilledMob = nil
 local lastCachePrune = 0
+local isLeavingWorld = false
 
 local function EscapeLuaPattern(str)
     return str:gsub("([%(%)%.%%%+%-%*%?%[%]%^%$])", "%%%1")
@@ -742,6 +743,7 @@ Tracker:SetScript("OnEvent", function(_, event, ...)
         playerGUID = FST.SafeCall(UnitGUID, "player")
 
     elseif event == "PLAYER_ENTERING_WORLD" then
+        isLeavingWorld = false
         local isInitialLogin, isReloadingUi = ...
         playerGUID = FST.SafeCall(UnitGUID, "player")
         FST.InitSession(isInitialLogin, isReloadingUi)
@@ -752,15 +754,17 @@ Tracker:SetScript("OnEvent", function(_, event, ...)
         FST.NotifyChanged()
 
     elseif event == "PLAYER_LEAVING_WORLD" then
+        isLeavingWorld = true
         if FST.session then
-            FST.FlushTimeAccumulators(time())
+            FST.FlushTimeAccumulators(time(), true)
         end
 
     elseif event == "PLAYER_LOGOUT" then
+        isLeavingWorld = true
         FST.FinalizeOnLogout()
 
     elseif event == "PLAYER_MONEY" then
-        if FST.session then
+        if FST.session and not isLeavingWorld then
             local money = FST.SafeCall(GetMoney)
             if money ~= nil then
                 FST.session.goldEnd = money

@@ -58,6 +58,7 @@
             return {
               itemID: d.itemID || null,
               itemName: d.itemName || "Oggetto",
+              icon: d.icon || null,
               quality: Number(d.quality != null ? d.quality : 1),
               count: count,
             };
@@ -86,6 +87,7 @@
             return {
               itemID: d.itemID || null,
               itemName: d.itemName || "Oggetto",
+              icon: d.icon || null,
               quality: Number(d.quality != null ? d.quality : 1),
               count: count,
             };
@@ -362,10 +364,12 @@
                 key: itemKey,
                 itemID: d.itemID || null,
                 itemName: itemName,
+                icon: d.icon || null,
                 quality: quality,
                 count: 0,
               };
             }
+            if (!ma.dropsMap[itemKey].icon && d.icon) ma.dropsMap[itemKey].icon = d.icon;
             ma.dropsMap[itemKey].count += count;
 
             if (!itemMap[itemKey]) {
@@ -373,6 +377,7 @@
                 key: itemKey,
                 itemID: d.itemID || null,
                 itemName: itemName,
+                icon: d.icon || null,
                 quality: quality,
                 totalCount: 0,
                 sessionsCount: 0,
@@ -382,6 +387,7 @@
               };
             }
             var ia = itemMap[itemKey];
+            if (!ia.icon && d.icon) ia.icon = d.icon;
             if (quality > ia.quality) ia.quality = quality;
             if (!ia.itemID && d.itemID) ia.itemID = d.itemID;
             ia.totalCount += count;
@@ -500,6 +506,7 @@
           key: d.key,
           itemID: d.itemID,
           itemName: d.itemName,
+          icon: d.icon || null,
           quality: d.quality,
           count: d.count,
           dropRate: m.totalKills > 0 ? Math.round((d.count / m.totalKills) * 1000) / 10 : 0,
@@ -548,6 +555,7 @@
         key: it.key,
         itemID: it.itemID,
         itemName: it.itemName,
+        icon: it.icon || null,
         quality: it.quality,
         totalCount: it.totalCount,
         bestDropRate: bestRate,

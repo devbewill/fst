@@ -139,6 +139,7 @@
           "key": "item:3730",
           "itemID": 3730,
           "itemName": "Big Bear Meat",
+          "icon": "inv_misc_food_14",
           "quality": 1,
           "count": 1,
           "dropRate": 50
@@ -176,6 +177,7 @@
           "key": "item:3639",
           "itemID": 3639,
           "itemName": "Ear of Balgaras",
+          "icon": "inv_misc_ear_human_01",
           "quality": 1,
           "count": 1,
           "dropRate": 100
@@ -241,6 +243,7 @@
           "key": "item:2836",
           "itemID": 2836,
           "itemName": "Coarse Stone",
+          "icon": "inv_stone_09",
           "quality": 1,
           "count": 2,
           "dropRate": 0
@@ -249,6 +252,7 @@
           "key": "item:2771",
           "itemID": 2771,
           "itemName": "Tin Ore",
+          "icon": "inv_ore_tin_01",
           "quality": 1,
           "count": 2,
           "dropRate": 0
@@ -261,6 +265,7 @@
       "key": "item:2836",
       "itemID": 2836,
       "itemName": "Coarse Stone",
+      "icon": "inv_stone_09",
       "quality": 1,
       "totalCount": 2,
       "bestDropRate": 0,
@@ -285,6 +290,7 @@
       "key": "item:2771",
       "itemID": 2771,
       "itemName": "Tin Ore",
+      "icon": "inv_ore_tin_01",
       "quality": 1,
       "totalCount": 2,
       "bestDropRate": 0,
@@ -309,6 +315,7 @@
       "key": "item:3730",
       "itemID": 3730,
       "itemName": "Big Bear Meat",
+      "icon": "inv_misc_food_14",
       "quality": 1,
       "totalCount": 1,
       "bestDropRate": 50,
@@ -333,6 +340,7 @@
       "key": "item:3639",
       "itemID": 3639,
       "itemName": "Ear of Balgaras",
+      "icon": "inv_misc_ear_human_01",
       "quality": 1,
       "totalCount": 1,
       "bestDropRate": 100,

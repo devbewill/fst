@@ -60,6 +60,7 @@
             {
               "itemID": 3730,
               "itemName": "Big Bear Meat",
+              "icon": "inv_misc_food_14",
               "quality": 1,
               "count": 1
             }
@@ -79,6 +80,7 @@
             {
               "itemID": 3639,
               "itemName": "Ear of Balgaras",
+              "icon": "inv_misc_ear_human_01",
               "quality": 1,
               "count": 1
             }
@@ -110,12 +112,14 @@
             {
               "itemID": 2836,
               "itemName": "Coarse Stone",
+              "icon": "inv_stone_09",
               "quality": 1,
               "count": 2
             },
             {
               "itemID": 2771,
               "itemName": "Tin Ore",
+              "icon": "inv_ore_tin_01",
               "quality": 1,
               "count": 2
             }

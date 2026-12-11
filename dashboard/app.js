@@ -88,6 +88,7 @@
     selectedId: "global", // "global" | "query" | session.id
     activeTab: "zones",   // "zones" | "quests" | "dungeons"
     characterFilter: "ALL",
+    characterFilterManual: false,
     searchQuery: "",
     minQuality: 0,
     fileHandle: null,
@@ -139,6 +140,20 @@
     });
   }
 
+  function formatCompactDate(ts) {
+    if (!ts) return "—";
+    var d = new Date(Number(ts) * 1000);
+    var day = d.toLocaleDateString("it-IT", { day: "2-digit", month: "short" });
+    var hm = d.toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit" });
+    return day + " · " + hm;
+  }
+
+  function pickDefaultCharacter(sessions) {
+    if (!sessions || sessions.length === 0) return "ALL";
+    // Sessions are sorted newest-first, so sessions[0] is the most recently played character
+    return sessions[0].character.name || "ALL";
+  }
+
   function formatIsoShort(iso) {
     if (!iso) return "";
     var d = new Date(iso);
@@ -157,10 +172,22 @@
     return d.toLocaleTimeString("it-IT");
   }
 
-  function formatMoneyHtml(copper, showSign) {
+  var WOW_ICON_BASE = "https://wow.zamimg.com/images/wow/icons/large/";
+
+  function renderItemIconHtml(iconName, quality, isLarge) {
+    var safeIcon = (iconName && /^[A-Za-z0-9_-]+$/.test(iconName))
+      ? iconName.toLowerCase()
+      : "inv_misc_questionmark";
+    var qCls = (quality >= 2 && quality <= 5) ? (" item-icon-q" + quality) : "";
+    var szCls = isLarge ? " item-icon-lg" : "";
+    return '<img class="item-icon' + szCls + qCls + '" src="' + WOW_ICON_BASE + safeIcon + '.jpg" alt="" loading="lazy" ' +
+      'onerror="this.onerror=null;this.src=\'' + WOW_ICON_BASE + 'inv_misc_questionmark.jpg\'">';
+  }
+
+  function formatMoneyHtml(copper, showSign, compact) {
     var val = Math.round(Number(copper) || 0);
     var sign = "";
-    var cls = "";
+    var cls = "money-neutral";
     if (showSign) {
       if (val > 0) { sign = "+"; cls = "money-pos"; }
       else if (val < 0) { sign = "-"; cls = "money-neg"; }
@@ -172,12 +199,24 @@
     var s = Math.floor((abs % 10000) / 100);
     var c = abs % 100;
 
-    var parts = [];
-    if (g > 0) parts.push('<span class="coin-g">' + g + "g</span>");
-    if (s > 0 || g > 0) parts.push('<span class="coin-s">' + s + "s</span>");
-    parts.push('<span class="coin-c">' + c + "c</span>");
+    var titleParts = [];
+    if (g > 0) titleParts.push(g + "g");
+    if (s > 0 || g > 0) titleParts.push(s + "s");
+    titleParts.push(c + "c");
 
-    return '<span class="' + cls + '">' + sign + parts.join(" ") + "</span>";
+    var parts = [];
+    if (g > 0) {
+      parts.push('<span class="coin-part">' + g + '<span class="coin-icon coin-gold" aria-label="gold"></span></span>');
+    }
+    if (s > 0 && (!compact || g < 100)) {
+      parts.push('<span class="coin-part">' + s + '<span class="coin-icon coin-silver" aria-label="silver"></span></span>');
+    }
+    if ((c > 0 && (!compact || g === 0)) || parts.length === 0) {
+      parts.push('<span class="coin-part">' + c + '<span class="coin-icon coin-copper" aria-label="bronze"></span></span>');
+    }
+
+    var signHtml = sign ? '<span class="money-sign">' + sign + "</span>" : "";
+    return '<span class="money-wrap ' + cls + '" title="' + sign + titleParts.join(" ") + '">' + signHtml + parts.join("") + "</span>";
   }
 
   // -------------------------------------------------------------------------
@@ -202,6 +241,8 @@
     state.sessionCache = cache;
     state.loadingSessionId = null;
     state.sourceLabel = sourceLabel || "File caricato";
+    state.characterFilter = pickDefaultCharacter(state.sessions);
+    state.characterFilterManual = false;
     state.selectedId = list.length > 0 ? list[0].id : "global";
 
     if (persist) {
@@ -272,16 +313,25 @@
       state.sourceLabel = "Sync Git/Vercel (" + sessions.length + " sessioni" + updatedText + ")";
 
       if (sessions.length > 0) {
+        if (!state.characterFilterManual) {
+          state.characterFilter = pickDefaultCharacter(sessions);
+        } else if (state.characterFilter !== "ALL") {
+          var charStillExists = sessions.some(function (s) { return s.character.name === state.characterFilter; });
+          if (!charStillExists) {
+            state.characterFilter = pickDefaultCharacter(sessions);
+            state.characterFilterManual = false;
+          }
+        }
+
         if (state.selectedId !== "global" && state.selectedId !== "query") {
           var stillExists = sessions.some(function (s) { return s.id === state.selectedId; });
           if (!stillExists) state.selectedId = sessions[0].id;
-        } else if (state.selectedId === "global" && !silentIfEmpty) {
-          // keep current view on manual refresh
         }
         if (state.selectedId !== "global" && state.selectedId !== "query") {
           await ensureSessionLoaded(state.selectedId, false);
         }
       } else {
+        state.characterFilter = "ALL";
         state.selectedId = "global";
       }
 
@@ -379,9 +429,9 @@
                 npcID: 589,
                 kills: 19,
                 drops: {
-                  "item:2589": { itemID: 2589, itemName: "Linen Cloth", quality: 1, count: 14 },
-                  "item:1931": { itemID: 1931, itemName: "Red Defias Bandana", quality: 1, count: 11 },
-                  "item:1413": { itemID: 1413, itemName: "Feeble Sword of the Tiger", quality: 2, count: 1 },
+                  "item:2589": { itemID: 2589, itemName: "Linen Cloth", icon: "inv_fabric_linen_01", quality: 1, count: 14 },
+                  "item:1931": { itemID: 1931, itemName: "Red Defias Bandana", icon: "inv_misc_bandana_03", quality: 1, count: 11 },
+                  "item:1413": { itemID: 1413, itemName: "Feeble Sword of the Tiger", icon: "inv_sword_04", quality: 2, count: 1 },
                 },
               },
               "Harvest Watcher": {
@@ -389,8 +439,8 @@
                 npcID: 114,
                 kills: 15,
                 drops: {
-                  "item:1519": { itemID: 1519, itemName: "Okra", quality: 0, count: 6 },
-                  "item:2725": { itemID: 2725, itemName: "Green Hills of Stranglethorn - Page 1", quality: 1, count: 1 },
+                  "item:1519": { itemID: 1519, itemName: "Okra", icon: "inv_misc_herb_08", quality: 0, count: 6 },
+                  "item:2725": { itemID: 2725, itemName: "Green Hills of Stranglethorn - Page 1", icon: "inv_misc_note_06", quality: 1, count: 1 },
                 },
               },
             },
@@ -407,8 +457,8 @@
                 npcID: 598,
                 kills: 28,
                 drops: {
-                  "item:2592": { itemID: 2592, itemName: "Wool Cloth", quality: 1, count: 18 },
-                  "item:118": { itemID: 118, itemName: "Minor Healing Potion", quality: 1, count: 4 },
+                  "item:2592": { itemID: 2592, itemName: "Wool Cloth", icon: "inv_fabric_wool_01", quality: 1, count: 18 },
+                  "item:118": { itemID: 118, itemName: "Minor Healing Potion", icon: "inv_potion_49", quality: 1, count: 4 },
                 },
               },
               "Mr. Smite": {
@@ -416,7 +466,7 @@
                 npcID: 646,
                 kills: 1,
                 drops: {
-                  "item:5192": { itemID: 5192, itemName: "Smite's Mighty Hammer", quality: 3, count: 1 },
+                  "item:5192": { itemID: 5192, itemName: "Smite's Mighty Hammer", icon: "inv_hammer_16", quality: 3, count: 1 },
                 },
               },
               "Edwin VanCleef": {
@@ -424,8 +474,8 @@
                 npcID: 639,
                 kills: 1,
                 drops: {
-                  "item:5191": { itemID: 5191, itemName: "Cruel Barb", quality: 3, count: 1 },
-                  "item:2874": { itemID: 2874, itemName: "An Unsent Letter", quality: 1, count: 1 },
+                  "item:5191": { itemID: 5191, itemName: "Cruel Barb", icon: "inv_sword_24", quality: 3, count: 1 },
+                  "item:2874": { itemID: 2874, itemName: "An Unsent Letter", icon: "inv_letter_15", quality: 1, count: 1 },
                 },
               },
             },
@@ -494,8 +544,8 @@
                 npcID: 476,
                 kills: 14,
                 drops: {
-                  "item:720": { itemID: 720, itemName: "Large Candle", quality: 1, count: 9 },
-                  "item:2216": { itemID: 2216, itemName: "Crumpled Note", quality: 0, count: 3 },
+                  "item:720": { itemID: 720, itemName: "Large Candle", icon: "inv_misc_candle_01", quality: 1, count: 9 },
+                  "item:2216": { itemID: 2216, itemName: "Crumpled Note", icon: "inv_letter_03", quality: 0, count: 3 },
                 },
               },
               "Riverpaw Gnoll": {
@@ -503,7 +553,7 @@
                 npcID: 117,
                 kills: 8,
                 drops: {
-                  "item:2589": { itemID: 2589, itemName: "Linen Cloth", quality: 1, count: 5 },
+                  "item:2589": { itemID: 2589, itemName: "Linen Cloth", icon: "inv_fabric_linen_01", quality: 1, count: 5 },
                 },
               },
             },
@@ -520,8 +570,8 @@
                 npcID: 1161,
                 kills: 29,
                 drops: {
-                  "item:2842": { itemID: 2842, itemName: "Silver Bar", quality: 1, count: 2 },
-                  "item:3185": { itemID: 3185, itemName: "Trogg Club of Strength", quality: 2, count: 1 },
+                  "item:2842": { itemID: 2842, itemName: "Silver Bar", icon: "inv_ingot_01", quality: 1, count: 2 },
+                  "item:3185": { itemID: 3185, itemName: "Trogg Club of Strength", icon: "inv_mace_01", quality: 2, count: 1 },
                 },
               },
             },
@@ -550,7 +600,7 @@
   function getFilteredSessions() {
     var q = state.searchQuery.trim().toLowerCase();
     return state.sessions.filter(function (s) {
-      if (state.characterFilter !== "ALL" && s.character.fullName !== state.characterFilter) {
+      if (state.characterFilter !== "ALL" && s.character.name !== state.characterFilter) {
         return false;
       }
       if (!q) return true;
@@ -589,64 +639,105 @@
   // -------------------------------------------------------------------------
 
   function renderSidebar(filtered) {
-    var charSelect = document.getElementById("charFilter");
-    var chars = {};
-    state.sessions.forEach(function (s) { chars[s.character.fullName] = true; });
-    var charOptions = ['<option value="ALL">Tutti i personaggi</option>'];
-    Object.keys(chars).sort().forEach(function (c) {
-      var sel = state.characterFilter === c ? " selected" : "";
-      charOptions.push('<option value="' + escapeHtml(c) + '"' + sel + ">" + escapeHtml(c) + "</option>");
+    // Group characters in order of most recently played
+    var charList = [];
+    var charMap = {};
+    state.sessions.forEach(function (s) {
+      var key = s.character.name || "Personaggio";
+      if (!charMap[key]) {
+        charMap[key] = {
+          name: key,
+          class: s.character.class || "UNKNOWN",
+          classLocalized: s.character.classLocalized || "",
+          levelMax: s.character.levelEnd || s.character.levelStart || 1,
+          sessionsCount: 0,
+          totalDuration: 0,
+        };
+        charList.push(charMap[key]);
+      }
+      var entry = charMap[key];
+      entry.sessionsCount += 1;
+      entry.totalDuration += s.duration || 0;
+      if ((s.character.levelEnd || 1) > entry.levelMax) {
+        entry.levelMax = s.character.levelEnd;
+      }
     });
+
+    var charSelect = document.getElementById("charFilter");
+    var charOptions = [];
+    charList.forEach(function (c) {
+      var sel = state.characterFilter === c.name ? " selected" : "";
+      charOptions.push('<option value="' + escapeHtml(c.name) + '"' + sel + ">" + escapeHtml(c.name) + "</option>");
+    });
+    charOptions.push('<option value="ALL"' + (state.characterFilter === "ALL" ? " selected" : "") + ">Tutti i personaggi</option>");
     charSelect.innerHTML = charOptions.join("");
 
+    // Update Character Switcher avatar & meta
+    var avatarEl = document.getElementById("charAvatar");
+    var metaEl = document.getElementById("charMeta");
+    if (state.characterFilter !== "ALL" && charMap[state.characterFilter]) {
+      var activeChar = charMap[state.characterFilter];
+      var cColor = CLASS_COLORS[activeChar.class] || CLASS_COLORS.UNKNOWN;
+      avatarEl.textContent = activeChar.name.slice(0, 1).toUpperCase();
+      avatarEl.style.background = cColor;
+      metaEl.textContent =
+        (activeChar.classLocalized ? activeChar.classLocalized + " " : "") +
+        "Lv." + activeChar.levelMax + " · " + formatDuration(activeChar.totalDuration);
+    } else if (charList.length > 0) {
+      var allDur = state.sessions.reduce(function (acc, s) { return acc + (s.duration || 0); }, 0);
+      avatarEl.textContent = String(charList.length);
+      avatarEl.style.background = "var(--primary)";
+      metaEl.textContent = charList.length + " personaggi · " + formatDuration(allDur);
+    } else {
+      avatarEl.textContent = "—";
+      avatarEl.style.background = "var(--text-dim)";
+      metaEl.textContent = "Nessuna sessione";
+    }
+
+    // Segmented top views: Panoramica | Esplora & Query
+    var navViewsEl = document.getElementById("navViews");
+    navViewsEl.innerHTML =
+      '<button class="nav-seg-btn ' + (state.selectedId === "global" ? "active" : "") + '" data-select="global">Panoramica</button>' +
+      '<button class="nav-seg-btn ' + (state.selectedId === "query" ? "active" : "") + '" data-select="query">Esplora</button>';
+
+    navViewsEl.querySelectorAll("[data-select]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.selectedId = btn.getAttribute("data-select");
+        render();
+      });
+    });
+
+    // Session count badge
+    var countBadge = document.getElementById("sessionCountBadge");
+    if (countBadge) countBadge.textContent = String(filtered.length);
+
+    // Minimal compact session rows
     var listEl = document.getElementById("sessionList");
-    var html = [];
-    var catItemsCount = state.catalog ? state.catalog.items.length : 0;
-    var catMobsCount = state.catalog ? state.catalog.mobs.length : 0;
+    if (filtered.length === 0) {
+      listEl.innerHTML = '<div style="padding:12px 8px;font-size:12px;color:var(--text-dim)">Nessuna sessione trovata.</div>';
+      return;
+    }
 
-    html.push(
-      '<button class="session-nav-btn ' + (state.selectedId === "global" ? "active" : "") + '" data-select="global">' +
-        '<div class="session-item-top">' +
-          '<span class="session-char">Panoramica Globale</span>' +
-          '<span class="pill">' + filtered.length + " sessioni</span>" +
-        "</div>" +
-        '<div class="session-item-meta">Statistiche aggregate di tutte le sessioni</div>' +
-      "</button>"
-    );
-
-    html.push(
-      '<button class="session-nav-btn ' + (state.selectedId === "query" ? "active" : "") + '" data-select="query">' +
-        '<div class="session-item-top">' +
-          '<span class="session-char" style="color:var(--accent)">Esplora &amp; Query</span>' +
-          '<span class="pill pill-accent">Catalogo</span>' +
-        "</div>" +
-        '<div class="session-item-meta">' +
-          "<span>" + catItemsCount + " drop · " + catMobsCount + " mob</span>" +
-          "<span>Cross-session</span>" +
-        "</div>" +
-      "</button>"
-    );
-
-    filtered.forEach(function (s) {
-      var classColor = CLASS_COLORS[s.character.class] || CLASS_COLORS.UNKNOWN;
+    var showCharPrefix = state.characterFilter === "ALL";
+    var html = filtered.map(function (s, idx) {
       var activeCls = state.selectedId === s.id ? " active" : "";
-      var liveTag = s.isLive ? '<span class="pill pill-live">In corso / Ultima</span>' : "";
-      html.push(
-        '<button class="session-nav-btn' + activeCls + '" data-select="' + escapeHtml(s.id) + '">' +
-          '<div class="session-item-top">' +
-            '<span class="session-char" style="color:' + classColor + '">' + escapeHtml(s.character.name) + "</span>" +
-            '<span class="session-date">' + escapeHtml(formatDateTime(s.startTime)) + "</span>" +
+      var num = (idx + 1) < 10 ? ("0" + (idx + 1)) : String(idx + 1);
+      var mainZone = s.currentZone || (s.zonesOrder && s.zonesOrder[s.zonesOrder.length - 1]) || "—";
+      var prefix = showCharPrefix ? (escapeHtml(s.character.name) + " · ") : "";
+      var subRight = s.totals.kills > 0 ? (s.totals.kills + " kill") : (s.totals.questsCompleted > 0 ? (s.totals.questsCompleted + " quest") : "");
+
+      return (
+        '<button class="session-row-btn' + activeCls + '" data-select="' + escapeHtml(s.id) + '">' +
+          '<div class="session-row-top">' +
+            '<span class="session-row-title">' +
+              '<span class="session-row-num">' + num + "</span>" +
+              prefix + escapeHtml(formatCompactDate(s.startTime)) +
+            "</span>" +
+            '<span style="font-size:11.5px;flex-shrink:0">' + formatMoneyHtml(s.goldDelta, true, true) + "</span>" +
           "</div>" +
-          '<div class="session-item-meta">' +
-            "<span>Durata: <strong>" + formatDuration(s.duration) + "</strong></span>" +
-            "<span>" + formatMoneyHtml(s.goldDelta, true) + "</span>" +
-          "</div>" +
-          '<div class="session-item-tags">' +
-            liveTag +
-            '<span class="pill">' + (s.zonesOrder ? s.zonesOrder.length : 0) + " zone</span>" +
-            '<span class="pill">' + s.totals.kills + " kill</span>" +
-            '<span class="pill">' + s.totals.questsCompleted + " quest</span>" +
-            (s.totals.dungeons > 0 ? '<span class="pill">' + s.totals.dungeons + " dungeon</span>" : "") +
+          '<div class="session-row-sub">' +
+            '<span class="session-row-zone">' + formatDuration(s.duration) + " · " + escapeHtml(mainZone) + "</span>" +
+            (subRight ? '<span style="flex-shrink:0">' + subRight + "</span>" : "") +
           "</div>" +
         "</button>"
       );
@@ -693,11 +784,18 @@
     });
 
     var poly = points.map(function (p) { return p.x.toFixed(1) + "," + p.y.toFixed(1); }).join(" ");
+    var areaPath = "";
+    if (points.length > 1) {
+      areaPath =
+        "M " + points[0].x.toFixed(1) + "," + zeroY.toFixed(1) + " " +
+        points.map(function (p) { return "L " + p.x.toFixed(1) + "," + p.y.toFixed(1); }).join(" ") + " " +
+        "L " + points[points.length - 1].x.toFixed(1) + "," + zeroY.toFixed(1) + " Z";
+    }
     var circles = points.map(function (p) {
-      var fill = p.g >= 0 ? "#15803d" : "#dc2626";
-      return '<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="4.5" fill="' + fill + '" stroke="#ffffff" stroke-width="2">' +
+      var fill = p.g >= 0 ? "#15803d" : "#fe4949";
+      return '<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="4.5" fill="' + fill + '" stroke="#fafafa" stroke-width="2">' +
         "<title>" + escapeHtml(p.label + ": " + p.g.toFixed(2) + "g") + "</title></circle>" +
-        '<text x="' + p.x.toFixed(1) + '" y="' + (p.y - 10).toFixed(1) + '" fill="#475569" font-size="10.5" font-weight="600" text-anchor="middle">' +
+        '<text x="' + p.x.toFixed(1) + '" y="' + (p.y - 11).toFixed(1) + '" fill="#545a66" font-family="Geist Mono, monospace" font-size="10" font-weight="700" text-anchor="middle">' +
         (p.g >= 0 ? "+" : "") + p.g.toFixed(1) + "g</text>";
     }).join("");
 
@@ -706,8 +804,13 @@
         '<h3 class="panel-title">Andamento Bilancio Gold per Sessione</h3>' +
         '<div class="chart-box">' +
           '<svg width="' + width + '" height="' + height + '" viewBox="0 0 ' + width + " " + height + '">' +
-            '<line x1="' + padX + '" y1="' + zeroY.toFixed(1) + '" x2="' + (width - padX) + '" y2="' + zeroY.toFixed(1) + '" stroke="#e2e8f0" stroke-dasharray="4 4"/>' +
-            (points.length > 1 ? '<polyline fill="none" stroke="#0f172a" stroke-width="2" points="' + poly + '"/>' : "") +
+            '<defs><linearGradient id="fstGoldArea" x1="0" y1="0" x2="0" y2="1">' +
+              '<stop offset="0%" stop-color="#fe4949" stop-opacity="0.16"/>' +
+              '<stop offset="100%" stop-color="#fe4949" stop-opacity="0.0"/>' +
+            "</linearGradient></defs>" +
+            '<line x1="' + padX + '" y1="' + zeroY.toFixed(1) + '" x2="' + (width - padX) + '" y2="' + zeroY.toFixed(1) + '" stroke="rgba(14,15,18,0.14)" stroke-dasharray="4 4"/>' +
+            (areaPath ? '<path d="' + areaPath + '" fill="url(#fstGoldArea)"/>' : "") +
+            (points.length > 1 ? '<polyline fill="none" stroke="#0e0f12" stroke-width="2" points="' + poly + '"/>' : "") +
             circles +
           "</svg>" +
         "</div>" +
@@ -782,18 +885,19 @@
     return (
       '<div class="session-header">' +
         "<div>" +
-          "<h2>Panoramica Globale</h2>" +
+          '<span class="kicker">Panoramica · ' + escapeHtml(state.characterFilter === "ALL" ? "Account" : state.characterFilter) + "</span>" +
+          '<h2>Riepilogo <span class="mark">Globale</span></h2>' +
           '<div class="session-subtitle">Aggregato su ' + filtered.length + " sessioni</div>" +
         "</div>" +
-        '<button class="btn" id="openQueryShortcutBtn">Apri Esplora &amp; Query</button>' +
+        '<button class="btn btn-primary" id="openQueryShortcutBtn">Esplora &amp; Query →</button>' +
       "</div>" +
       '<div class="kpi-grid">' +
-        '<div class="kpi-card"><div class="kpi-label">Tempo Totale</div><div class="kpi-value" style="color:var(--accent)">' + formatDuration(totalDuration) + '</div><div class="kpi-sub">' + filtered.length + " sessioni</div></div>" +
-        '<div class="kpi-card"><div class="kpi-label">Bilancio Gold</div><div class="kpi-value">' + formatMoneyHtml(totalGoldDelta, true) + '</div><div class="kpi-sub">Media: ' + formatMoneyHtml(gph, true) + "/ora</div></div>" +
-        '<div class="kpi-card"><div class="kpi-label">Zone Uniche</div><div class="kpi-value">' + topZones.length + "</div></div>" +
-        '<div class="kpi-card"><div class="kpi-label">Mob Uccisi</div><div class="kpi-value">' + totalKills + '</div><div class="kpi-sub">' + totalDrops + " drop raccolti</div></div>" +
-        '<div class="kpi-card"><div class="kpi-label">Quest</div><div class="kpi-value"><span class="money-pos">' + totalQComp + "</span> / " + totalQAcc + '</div><div class="kpi-sub">Concluse / Prese</div></div>' +
-        '<div class="kpi-card"><div class="kpi-label">Dungeon</div><div class="kpi-value" style="color:var(--gold)">' + totalDungeons + "</div></div>" +
+        '<div class="kpi-card"><div class="kpi-label">Tempo</div><div class="kpi-value">' + formatDuration(totalDuration) + '</div><div class="kpi-sub">' + filtered.length + " sessioni</div></div>" +
+        '<div class="kpi-card"><div class="kpi-label">Gold</div><div class="kpi-value">' + formatMoneyHtml(totalGoldDelta, true, true) + '</div><div class="kpi-sub">' + formatMoneyHtml(gph, true, true) + " / h</div></div>" +
+        '<div class="kpi-card"><div class="kpi-label">Uccisioni</div><div class="kpi-value">' + totalKills + '</div><div class="kpi-sub">' + totalDrops + " loot</div></div>" +
+        '<div class="kpi-card"><div class="kpi-label">Zone</div><div class="kpi-value">' + topZones.length + '</div><div class="kpi-sub">uniche</div></div>' +
+        '<div class="kpi-card"><div class="kpi-label">Quest</div><div class="kpi-value">' + totalQComp + '</div><div class="kpi-sub">' + totalQAcc + " prese</div></div>" +
+        '<div class="kpi-card"><div class="kpi-label">Dungeon</div><div class="kpi-value">' + totalDungeons + '</div><div class="kpi-sub">run</div></div>' +
       "</div>" +
       renderGoldChart(filtered) +
       '<div class="panel"><h3 class="panel-title">Tempo &amp; Kill per Zona (Top 12)</h3>' + zoneBarsHtml + "</div>" +
@@ -842,10 +946,13 @@
           }).join(" ");
           return (
             "<tr>" +
-              '<td><strong class="q-' + it.quality + '">' + escapeHtml(it.itemName) + "</strong>" +
-                '<div style="font-size:11px;color:var(--text-dim)">' + escapeHtml(QUALITY_LABELS[it.quality] || "") +
-                (it.itemID ? " · #" + it.itemID : "") + "</div></td>" +
-              '<td><strong style="color:var(--accent)">x' + it.totalCount + "</strong></td>" +
+              '<td><div class="item-cell">' +
+                renderItemIconHtml(it.icon, it.quality, true) +
+                '<div><strong class="q-' + it.quality + '">' + escapeHtml(it.itemName) + "</strong>" +
+                  '<div style="font-size:11px;color:var(--text-dim)">' + escapeHtml(QUALITY_LABELS[it.quality] || "") +
+                  (it.itemID ? " · #" + it.itemID : "") + "</div></div>" +
+              "</div></td>" +
+              '<td><strong style="color:var(--ink)">x' + it.totalCount + "</strong></td>" +
               "<td>" + it.bestDropRate + "%</td>" +
               '<td><div class="drop-list">' + (srcHtml || "—") + "</div></td>" +
               '<td style="color:var(--text-muted);font-size:12px">' + escapeHtml((it.zones || []).join(", ")) + "</td>" +
@@ -865,14 +972,16 @@
           var dropsHtml = drops.length === 0
             ? '<span style="color:var(--text-dim);font-size:12px">Nessun drop</span>'
             : '<div class="drop-list">' + drops.map(function (d) {
-                return '<span class="drop-badge q-' + d.quality + '">[' + escapeHtml(d.itemName) + "] <strong>x" + d.count + "</strong>" +
-                  '<span style="color:var(--text-dim);font-size:11px">(' + d.dropRate + "%)</span></span>";
+                return '<span class="drop-badge q-' + d.quality + '">' +
+                  renderItemIconHtml(d.icon, d.quality, false) +
+                  "<span>" + escapeHtml(d.itemName) + " <strong>x" + d.count + "</strong>" +
+                  '<span style="color:var(--text-dim);font-size:11px"> (' + d.dropRate + "%)</span></span></span>";
               }).join("") + "</div>";
           return (
             "<tr>" +
               "<td><strong>" + escapeHtml(m.name) + "</strong>" +
                 (m.npcID ? '<div style="font-size:11px;color:var(--text-dim)">NPC #' + m.npcID + "</div>" : "") + "</td>" +
-              '<td><strong style="color:var(--accent)">' + m.totalKills + "</strong></td>" +
+              '<td><strong style="color:var(--ink)">' + m.totalKills + "</strong></td>" +
               '<td style="color:var(--text-muted);font-size:12px">' + escapeHtml((m.zones || []).join(", ")) + "</td>" +
               "<td>" + dropsHtml + "</td>" +
             "</tr>"
@@ -893,7 +1002,7 @@
             "<tr>" +
               "<td><strong>" + escapeHtml(z.name) + "</strong>" +
                 (z.subZones && z.subZones.length > 0 ? '<div style="font-size:11px;color:var(--text-dim)">' + escapeHtml(z.subZones.slice(0, 4).join(", ")) + "</div>" : "") + "</td>" +
-              '<td><strong style="color:var(--accent)">' + formatDuration(z.timeSpent) + "</strong></td>" +
+              '<td><strong style="color:var(--ink)">' + formatDuration(z.timeSpent) + "</strong></td>" +
               "<td>" + z.visits + "</td>" +
               "<td>" + z.kills + "</td>" +
               "<td>" + z.killsPerHour + "</td>" +
@@ -939,7 +1048,7 @@
               "<td><strong>" + escapeHtml(dg.name) + "</strong>" + (dg.difficultyName ? " (" + escapeHtml(dg.difficultyName) + ")" : "") + "</td>" +
               "<td>" + escapeHtml(dg.characterName || dg.character) + "</td>" +
               '<td style="color:var(--text-muted);font-size:12px">' + escapeHtml(formatDateTime(dg.startTime)) + "</td>" +
-              '<td><strong style="color:var(--accent)">' + formatDuration(dg.duration) + "</strong></td>" +
+              '<td><strong style="color:var(--ink)">' + formatDuration(dg.duration) + "</strong></td>" +
               "<td>" + dg.kills + "</td>" +
               "<td>" + dg.bossesCount + "</td>" +
               "<td>" + (dg.completed ? '<span class="money-pos">Completato</span>' : '<span style="color:var(--text-muted)">Uscito</span>') + "</td>" +
@@ -961,7 +1070,7 @@
                 '<div style="font-size:11px;color:var(--text-dim)">' + escapeHtml(c.classLocalized || c.class) + " · " + escapeHtml(c.realm) + "</div></td>" +
               "<td>" + c.levelMin + (c.levelMax !== c.levelMin ? " → " + c.levelMax : "") + "</td>" +
               "<td>" + c.sessionsCount + "</td>" +
-              '<td><strong style="color:var(--accent)">' + formatDuration(c.totalDuration) + "</strong></td>" +
+              '<td><strong style="color:var(--ink)">' + formatDuration(c.totalDuration) + "</strong></td>" +
               "<td>" + formatMoneyHtml(c.totalGoldDelta, true) + "</td>" +
               "<td>" + formatMoneyHtml(c.goldPerHour, true) + "/h</td>" +
               "<td>" + c.totalKills + " kill · " + c.questsCompleted + " quest</td>" +
@@ -1043,12 +1152,13 @@
     return (
       '<div class="session-header">' +
         "<div>" +
-          "<h2>Esplora &amp; Query Cross-Sessione</h2>" +
-          '<div class="session-subtitle">Interroga il catalogo statico modellato (senza database) su tutte le tue sessioni</div>' +
+          '<span class="kicker">Catalogo statico · JSON Query</span>' +
+          '<h2>Esplora &amp; <span class="mark">Query</span></h2>' +
+          '<div class="session-subtitle">Interroga drop, mob, zone, quest e dungeon cross-sessione</div>' +
         "</div>" +
-        '<div style="display:flex;gap:8px;flex-wrap:wrap">' +
+        '<div style="display:flex;gap:6px;flex-wrap:wrap">' +
           '<button class="btn btn-sm" id="copyApiUrlBtn">Copia API URL</button>' +
-          '<button class="btn btn-sm" id="exportQueryJsonBtn">Scarica JSON</button>' +
+          '<button class="btn btn-sm btn-primary" id="exportQueryJsonBtn">Scarica JSON</button>' +
         "</div>" +
       "</div>" +
       '<div class="tabs">' + entityTabsHtml + "</div>" +
@@ -1243,14 +1353,16 @@
                 ? '<span style="color:var(--text-dim);font-size:12px">Nessun drop registrato</span>'
                 : '<div class="drop-list">' + m.drops.map(function (d) {
                     var rate = m.kills > 0 ? " (" + ((d.count / m.kills) * 100).toFixed(0) + "%)" : "";
-                    return '<span class="drop-badge q-' + d.quality + '">[' + escapeHtml(d.itemName) + "] <strong>x" + d.count + "</strong>" +
-                      '<span style="color:var(--text-dim);font-size:11px">' + rate + "</span></span>";
+                    return '<span class="drop-badge q-' + d.quality + '">' +
+                      renderItemIconHtml(d.icon, d.quality, false) +
+                      "<span>" + escapeHtml(d.itemName) + " <strong>x" + d.count + "</strong>" +
+                      '<span style="color:var(--text-dim);font-size:11px">' + rate + "</span></span></span>";
                   }).join("") + "</div>";
 
               return (
                 "<tr>" +
                   "<td><strong>" + escapeHtml(m.name) + "</strong></td>" +
-                  '<td><span style="color:var(--accent);font-weight:700">' + m.kills + "</span></td>" +
+                  '<td><span style="color:var(--accent-fg);font-weight:700">' + m.kills + "</span></td>" +
                   "<td>" + dropBadges + "</td>" +
                 "</tr>"
               );
@@ -1355,7 +1467,7 @@
           '<div class="session-item-tags" style="margin-bottom:8px">' +
             '<span class="pill">Inizio: ' + formatClock(dg.startTime) + "</span>" +
             '<span class="pill">Fine: ' + formatClock(dg.endTime) + "</span>" +
-            '<span class="pill" style="color:var(--accent)">Durata: <strong>' + formatDuration(dg.duration) + "</strong></span>" +
+            '<span class="pill" style="color:var(--ink)">Durata: <strong>' + formatDuration(dg.duration) + "</strong></span>" +
             '<span class="pill">Mob uccisi: ' + dg.kills + "</span>" +
           "</div>" +
           '<div style="font-size:12px;color:var(--text-muted)">Boss: ' + bossesHtml + "</div>" +
@@ -1378,23 +1490,23 @@
     return (
       '<div class="session-header">' +
         "<div>" +
-          '<h2><span style="color:' + classColor + '">' + escapeHtml(session.character.name) + "</span> · " +
-            escapeHtml(session.character.classLocalized || "") + " Lv." + session.character.levelStart +
+          '<span class="kicker">' + escapeHtml(session.character.classLocalized || "Sessione") + " · Lv." + session.character.levelStart +
             (session.character.levelEnd !== session.character.levelStart ? " → " + session.character.levelEnd : "") +
-          "</h2>" +
+          "</span>" +
+          '<h2><span class="mark">' + escapeHtml(session.character.name) + "</span> · " + escapeHtml(session.currentZone || "WoW Forever") + "</h2>" +
           '<div class="session-subtitle">' + escapeHtml(session.character.realm) + " · " +
             escapeHtml(formatDateTime(session.startTime)) + " → " + escapeHtml(formatDateTime(session.endTime)) +
           "</div>" +
         "</div>" +
-        (session.isLive ? '<span class="pill pill-live">Sessione attiva / non chiusa con logout</span>' : "") +
+        (session.isLive ? '<span class="pill pill-live">Sessione attiva</span>' : "") +
       "</div>" +
       '<div class="kpi-grid">' +
-        '<div class="kpi-card"><div class="kpi-label">Durata Sessione</div><div class="kpi-value" style="color:var(--accent)">' + formatDuration(session.duration) + "</div></div>" +
-        '<div class="kpi-card"><div class="kpi-label">Gold Inizio → Fine</div><div class="kpi-value" style="font-size:15px">' + formatMoneyHtml(session.goldStart) + " → " + formatMoneyHtml(session.goldEnd) + '</div><div class="kpi-sub">Netto: ' + formatMoneyHtml(session.goldDelta, true) + " (" + formatMoneyHtml(gph, true) + "/h)</div></div>" +
-        '<div class="kpi-card"><div class="kpi-label">Zone Visitate</div><div class="kpi-value">' + session.zonesOrder.length + "</div></div>" +
-        '<div class="kpi-card"><div class="kpi-label">Mob &amp; Drop</div><div class="kpi-value">' + session.totals.kills + '</div><div class="kpi-sub">' + session.totals.drops + " oggetti droppati</div></div>" +
-        '<div class="kpi-card"><div class="kpi-label">Quest</div><div class="kpi-value"><span class="money-pos">' + session.totals.questsCompleted + "</span> / " + session.totals.questsAccepted + '</div><div class="kpi-sub">Concluse / Prese</div></div>' +
-        '<div class="kpi-card"><div class="kpi-label">Dungeon</div><div class="kpi-value" style="color:var(--gold)">' + session.totals.dungeons + "</div></div>" +
+        '<div class="kpi-card"><div class="kpi-label">Durata</div><div class="kpi-value">' + formatDuration(session.duration) + '</div><div class="kpi-sub">sessione</div></div>' +
+        '<div class="kpi-card"><div class="kpi-label">Gold</div><div class="kpi-value">' + formatMoneyHtml(session.goldDelta, true, true) + '</div><div class="kpi-sub">' + formatMoneyHtml(gph, true, true) + " / h</div></div>" +
+        '<div class="kpi-card"><div class="kpi-label">Uccisioni</div><div class="kpi-value">' + session.totals.kills + '</div><div class="kpi-sub">' + session.totals.drops + " loot</div></div>" +
+        '<div class="kpi-card"><div class="kpi-label">Zone</div><div class="kpi-value">' + session.zonesOrder.length + '</div><div class="kpi-sub">visitate</div></div>' +
+        '<div class="kpi-card"><div class="kpi-label">Quest</div><div class="kpi-value">' + session.totals.questsCompleted + '</div><div class="kpi-sub">' + session.totals.questsAccepted + " prese</div></div>" +
+        '<div class="kpi-card"><div class="kpi-label">Dungeon</div><div class="kpi-value">' + session.totals.dungeons + '</div><div class="kpi-sub">run</div></div>' +
       "</div>" +
       '<div class="tabs">' +
         '<button class="tab-btn ' + (state.activeTab === "zones" ? "active" : "") + '" data-tab="zones">Zone, Mob &amp; Drop</button>' +
@@ -1576,6 +1688,15 @@
 
     document.getElementById("charFilter").addEventListener("change", function (e) {
       state.characterFilter = e.target.value;
+      state.characterFilterManual = true;
+      var filtered = getFilteredSessions();
+      if (state.selectedId !== "global" && state.selectedId !== "query") {
+        state.selectedId = filtered.length > 0 ? filtered[0].id : "global";
+        if (state.selectedId !== "global" && !state.sessionCache[state.selectedId] && state.sourceMode === "hosted") {
+          ensureSessionLoaded(state.selectedId, true);
+          return;
+        }
+      }
       render();
     });
 

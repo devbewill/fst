@@ -150,6 +150,94 @@ function computeContentHash(sessions, catalog) {
   return crypto.createHash("sha256").update(payload).digest("hex").slice(0, 16);
 }
 
+function loadIconCache(outDir) {
+  const cachePath = path.join(outDir, "icon-cache.json");
+  if (!fs.existsSync(cachePath)) return {};
+  try {
+    const parsed = JSON.parse(fs.readFileSync(cachePath, "utf8"));
+    return parsed && typeof parsed === "object" ? parsed : {};
+  } catch (_) {
+    return {};
+  }
+}
+
+async function fetchWowheadIconName(itemID) {
+  if (typeof fetch !== "function") return null;
+  const envs = [4, 1]; // 4 = Classic Era/Forever, 1 = Retail fallback
+  for (const env of envs) {
+    try {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 4500);
+      const res = await fetch(`https://nether.wowhead.com/tooltip/item/${itemID}?dataEnv=${env}&locale=0`, {
+        signal: controller.signal,
+        headers: { "User-Agent": "ForeverSessionTracker/1.1" },
+      });
+      clearTimeout(timer);
+      if (!res.ok) continue;
+      const data = await res.json();
+      if (data && typeof data.icon === "string" && data.icon.trim() !== "") {
+        return data.icon.trim().toLowerCase();
+      }
+    } catch (_) {
+      // Offline or timeout — try next or skip gracefully
+    }
+  }
+  return null;
+}
+
+async function resolveMissingIcons(sessions, outDir, quiet) {
+  const iconCache = loadIconCache(outDir);
+  const missingIds = new Set();
+
+  for (const s of sessions) {
+    for (const zName of s.zonesOrder || []) {
+      const z = s.zones[zName];
+      if (!z) continue;
+      for (const m of z.mobs || []) {
+        for (const d of m.drops || []) {
+          if (d.itemID && !iconCache[String(d.itemID)]) {
+            missingIds.add(String(d.itemID));
+          }
+        }
+      }
+    }
+  }
+
+  let fetchedCount = 0;
+  if (missingIds.size > 0) {
+    if (!quiet) console.log(`[FST Sync] Resolving ${missingIds.size} item icon(s) from Wowhead...`);
+    const ids = Array.from(missingIds);
+    const CONCURRENCY = 6;
+    for (let i = 0; i < ids.length; i += CONCURRENCY) {
+      const batch = ids.slice(i, i + CONCURRENCY);
+      const results = await Promise.all(batch.map(async (id) => ({ id, icon: await fetchWowheadIconName(id) })));
+      for (const r of results) {
+        if (r.icon) {
+          iconCache[r.id] = r.icon;
+          fetchedCount++;
+        }
+      }
+    }
+  }
+
+  // Inject cached icons into every drop across all sessions
+  for (const s of sessions) {
+    for (const zName of s.zonesOrder || []) {
+      const z = s.zones[zName];
+      if (!z) continue;
+      for (const m of z.mobs || []) {
+        for (const d of m.drops || []) {
+          if (d.itemID && iconCache[String(d.itemID)]) {
+            d.icon = iconCache[String(d.itemID)];
+          }
+        }
+      }
+    }
+  }
+
+  return { iconCache, fetchedCount };
+}
+
 function writeJsonIfChanged(filePath, data) {
   const content = JSON.stringify(data, null, 2) + "\n";
   if (fs.existsSync(filePath)) {
@@ -216,7 +304,7 @@ function commitAndPush(outDir, newSessions, updatedSessions, shouldPush, quiet) 
   return { committed: true, pushed };
 }
 
-function main() {
+async function main() {
   const args = parseArgs(process.argv);
   const config = loadConfig();
   const includeLive = args.includeLive || Boolean(config.includeLive);
@@ -282,6 +370,8 @@ function main() {
     return String(a.id).localeCompare(String(b.id));
   });
 
+  const { iconCache, fetchedCount } = await resolveMissingIcons(allSessions, args.outDir, args.quiet);
+
   // Prune any previously stored live session that is no longer active when includeLive is false
   const catalog = DataModel.buildCatalog(allSessions);
   const contentHash = computeContentHash(allSessions, catalog);
@@ -293,7 +383,7 @@ function main() {
     } catch (_) {}
   }
 
-  if (prevHash === contentHash && newSessions.length === 0 && updatedSessions.length === 0) {
+  if (prevHash === contentHash && newSessions.length === 0 && updatedSessions.length === 0 && fetchedCount === 0) {
     if (!args.quiet) {
       console.log(`[FST Sync] Up to date (${allSessions.length} sessions, hash ${contentHash}). Nothing to do.`);
     }
@@ -319,6 +409,9 @@ function main() {
     const filePath = path.join(sessionsDir, s.file);
     if (writeJsonIfChanged(filePath, s)) filesWritten++;
   }
+  if (Object.keys(iconCache).length > 0) {
+    if (writeJsonIfChanged(path.join(args.outDir, "icon-cache.json"), iconCache)) filesWritten++;
+  }
   if (writeJsonIfChanged(catalogPath, catalog)) filesWritten++;
   if (writeJsonIfChanged(manifestPath, manifest)) filesWritten++;
 
@@ -334,4 +427,7 @@ function main() {
   }
 }
 
-main();
+main().catch((err) => {
+  console.error("[FST Sync] Fatal error:", err);
+  process.exit(1);
+});
