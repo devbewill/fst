@@ -28,3 +28,42 @@
 - Lua syntax: `luac -p ForeverSessionTracker/Core.lua ForeverSessionTracker/Tracker.lua ForeverSessionTracker/Overlay.lua` and `luajit -bl ForeverSessionTracker/*.lua`
 - JS syntax: `node --check dashboard/lua_parser.js && node --check dashboard/data_model.js && node --check dashboard/app.js && node --check scripts/sync-sessions.js && node --check scripts/dev-server.js && node --check api/query.js`
 - Bash syntax: `bash -n scripts/auto-sync.sh && bash -n scripts/install-automation.sh && bash -n scripts/uninstall-automation.sh`
+
+## Active Local Machine Setup
+- **Git remote**: `git@github.com:devbewill/fst.git` (branch `main`, deployed on Vercel)
+- **WoW AddOns symlink**: `/home/ste/Games/battlenet/drive_c/Program Files (x86)/World of Warcraft/_forever_/Interface/AddOns/ForeverSessionTracker` -> `/home/ste/code/wow-addons/ForeverSessionTracker`
+- **Monitored SavedVariables file**: `/home/ste/Games/battlenet/drive_c/Program Files (x86)/World of Warcraft/_forever_/WTF/Account/SEDPRC/SavedVariables/ForeverSessionTracker.lua`
+- **Local config (gitignored)**: `/home/ste/code/wow-addons/scripts/sync.config.json`
+- **Systemd user units (auto-start on login)**:
+  - `~/.config/systemd/user/fst-sync.path` (enabled & active)
+  - `~/.config/systemd/user/fst-sync.service`
+- **Logs & lockfile**:
+  - `~/.local/state/forever-session-tracker/sync.log`
+  - `/tmp/forever-session-tracker-sync.lock`
+
+## Complete Uninstall / Cleanup Procedure
+To remove every trace of the automation, logs, WoW addon link, and SavedVariables:
+
+1. **Stop & remove the systemd user watcher**:
+   ```bash
+   npm run uninstall:auto
+   # (equivalent to:)
+   systemctl --user disable --now fst-sync.path 2>/dev/null || true
+   systemctl --user stop fst-sync.service 2>/dev/null || true
+   rm -f ~/.config/systemd/user/fst-sync.path ~/.config/systemd/user/fst-sync.service
+   systemctl --user daemon-reload
+   ```
+2. **Remove logs, lockfile, and local sync config**:
+   ```bash
+   rm -rf ~/.local/state/forever-session-tracker /tmp/forever-session-tracker-sync.lock
+   rm -f /home/ste/code/wow-addons/scripts/sync.config.json
+   ```
+3. **Remove the WoW Forever addon symlink (and optionally SavedVariables)**:
+   ```bash
+   rm -f "/home/ste/Games/battlenet/drive_c/Program Files (x86)/World of Warcraft/_forever_/Interface/AddOns/ForeverSessionTracker"
+   # Optional: also delete WoW SavedVariables data
+   rm -f "/home/ste/Games/battlenet/drive_c/Program Files (x86)/World of Warcraft/_forever_/WTF/Account/SEDPRC/SavedVariables/ForeverSessionTracker.lua"*
+   ```
+4. **Optional: remove local repo, GitHub repo, and Vercel project**:
+   - Delete `/home/ste/code/wow-addons` locally
+   - Delete `devbewill/fst` on GitHub and the linked project on Vercel
