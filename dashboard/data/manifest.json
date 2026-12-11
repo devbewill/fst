@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": null,
+  "contentHash": null,
+  "totals": {
+    "sessions": 0,
+    "characters": 0,
+    "duration": 0,
+    "goldDelta": 0,
+    "goldPerHour": 0,
+    "zones": 0,
+    "mobs": 0,
+    "items": 0,
+    "kills": 0,
+    "drops": 0,
+    "questsAccepted": 0,
+    "questsCompleted": 0,
+    "dungeons": 0
+  },
+  "characters": [],
+  "sessions": []
+}

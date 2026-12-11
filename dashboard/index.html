@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forever Session Tracker - Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">FST</div>
+      <div>
+        <h1>Forever Session Tracker</h1>
+        <p>Dashboard analitica e query delle sessioni — WoW Forever</p>
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <span id="fileStatus" class="file-status">Inizializzazione...</span>
+      <input type="file" id="luaFileInput" accept=".lua,.txt" hidden>
+      <button id="refreshHostedBtn" class="btn btn-primary" style="display:none">Aggiorna Dati</button>
+      <button id="openFileBtn" class="btn">Carica File (.lua)</button>
+      <button id="reloadFileBtn" class="btn" style="display:none">Ricarica File</button>
+      <button id="demoBtn" class="btn">Dati Demo</button>
+      <button id="clearBtn" class="btn btn-ghost">Pulisci</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-controls">
+        <select id="charFilter" class="select" aria-label="Filtra per personaggio">
+          <option value="ALL">Tutti i personaggi</option>
+        </select>
+        <input id="searchInput" class="input" type="search" placeholder="Cerca zona, mob, drop, quest, dungeon...">
+      </div>
+      <div id="sessionList" style="display:flex;flex-direction:column;gap:8px"></div>
+    </aside>
+
+    <main id="mainContent" class="main"></main>
+  </div>
+
+  <script src="lua_parser.js"></script>
+  <script src="data_model.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

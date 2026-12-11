@@ -1,0 +1,337 @@
+#!/usr/bin/env node
+"use strict";
+
+const fs = require("fs");
+const path = require("path");
+const crypto = require("crypto");
+const { execFileSync } = require("child_process");
+
+const REPO_ROOT = path.resolve(__dirname, "..");
+const DEFAULT_OUT_DIR = path.join(REPO_ROOT, "dashboard", "data");
+const DEFAULT_WOW_DIR = "/home/ste/Games/battlenet/drive_c/Program Files (x86)/World of Warcraft/_forever_";
+const CONFIG_PATH = path.join(__dirname, "sync.config.json");
+
+const LuaParser = require(path.join(REPO_ROOT, "dashboard", "lua_parser.js"));
+const DataModel = require(path.join(REPO_ROOT, "dashboard", "data_model.js"));
+
+function parseArgs(argv) {
+  const args = {
+    inputs: [],
+    outDir: DEFAULT_OUT_DIR,
+    includeLive: false,
+    commit: false,
+    push: false,
+    dryRun: false,
+    quiet: false,
+  };
+
+  for (let i = 2; i < argv.length; i++) {
+    const a = argv[i];
+    if (a === "--input" || a === "-i") {
+      if (argv[i + 1]) args.inputs.push(argv[++i]);
+    } else if (a === "--out" || a === "-o") {
+      if (argv[i + 1]) args.outDir = path.resolve(argv[++i]);
+    } else if (a === "--include-live") {
+      args.includeLive = true;
+    } else if (a === "--commit") {
+      args.commit = true;
+    } else if (a === "--push") {
+      args.commit = true;
+      args.push = true;
+    } else if (a === "--dry-run") {
+      args.dryRun = true;
+    } else if (a === "--quiet" || a === "-q") {
+      args.quiet = true;
+    } else if (a === "--help" || a === "-h") {
+      printUsage();
+      process.exit(0);
+    }
+  }
+  return args;
+}
+
+function printUsage() {
+  console.log(`Usage: node scripts/sync-sessions.js [options]
+
+Options:
+  -i, --input <path>   Path to ForeverSessionTracker.lua (repeatable)
+  -o, --out <dir>      Output data directory (default: dashboard/data)
+  --include-live       Include activeSession from /reload snapshots
+  --commit             Git commit changes in dashboard/data/
+  --push               Git commit + push to remote (triggers Vercel deploy)
+  --dry-run            Parse and model without writing files or committing
+  -q, --quiet          Minimal output
+  -h, --help           Show this help
+`);
+}
+
+function loadConfig() {
+  if (!fs.existsSync(CONFIG_PATH)) return {};
+  try {
+    return JSON.parse(fs.readFileSync(CONFIG_PATH, "utf8"));
+  } catch (err) {
+    console.warn("[FST Sync] Warning: failed to read sync.config.json:", err.message);
+    return {};
+  }
+}
+
+function discoverSavedVariablesFiles(cliInputs, config) {
+  const candidates = [];
+
+  if (cliInputs.length > 0) {
+    for (const p of cliInputs) {
+      candidates.push(path.resolve(p));
+    }
+  } else if (process.env.FST_SAVED_VARS) {
+    for (const p of process.env.FST_SAVED_VARS.split(path.delimiter)) {
+      if (p.trim()) candidates.push(path.resolve(p.trim()));
+    }
+  } else if (Array.isArray(config.savedVariablesPaths) && config.savedVariablesPaths.length > 0) {
+    for (const p of config.savedVariablesPaths) {
+      candidates.push(path.resolve(p));
+    }
+  } else {
+    const wowDir = config.wowDir || process.env.WOW_FOREVER_DIR || DEFAULT_WOW_DIR;
+    const accountRoot = path.join(wowDir, "WTF", "Account");
+    if (fs.existsSync(accountRoot)) {
+      const entries = fs.readdirSync(accountRoot, { withFileTypes: true });
+      for (const entry of entries) {
+        if (!entry.isDirectory()) continue;
+        const luaFile = path.join(accountRoot, entry.name, "SavedVariables", "ForeverSessionTracker.lua");
+        if (fs.existsSync(luaFile)) {
+          candidates.push(luaFile);
+        }
+      }
+    }
+  }
+
+  return Array.from(new Set(candidates)).filter((p) => fs.existsSync(p));
+}
+
+function loadExistingSessions(sessionsDir) {
+  const map = new Map();
+  if (!fs.existsSync(sessionsDir)) return map;
+
+  const files = fs.readdirSync(sessionsDir).filter((f) => f.endsWith(".json"));
+  for (const file of files) {
+    try {
+      const raw = JSON.parse(fs.readFileSync(path.join(sessionsDir, file), "utf8"));
+      const norm = DataModel.normalizeSession(raw, Boolean(raw.isLive));
+      if (norm && norm.id) {
+        map.set(norm.id, norm);
+      }
+    } catch (err) {
+      console.warn(`[FST Sync] Warning: skipping corrupt session file ${file}: ${err.message}`);
+    }
+  }
+  return map;
+}
+
+function formatDurationShort(seconds) {
+  const s = Math.max(0, Math.floor(Number(seconds) || 0));
+  const h = Math.floor(s / 3600);
+  const m = Math.floor((s % 3600) / 60);
+  if (h > 0) return `${h}h ${m}m`;
+  return `${m}m`;
+}
+
+function formatMoneyShort(copper) {
+  const val = Math.round(Number(copper) || 0);
+  const sign = val >= 0 ? "+" : "-";
+  const abs = Math.abs(val);
+  const g = Math.floor(abs / 10000);
+  const s = Math.floor((abs % 10000) / 100);
+  if (g > 0) return `${sign}${g}g ${s}s`;
+  return `${sign}${s}s`;
+}
+
+function computeContentHash(sessions, catalog) {
+  const payload = JSON.stringify({ sessions, catalog });
+  return crypto.createHash("sha256").update(payload).digest("hex").slice(0, 16);
+}
+
+function writeJsonIfChanged(filePath, data) {
+  const content = JSON.stringify(data, null, 2) + "\n";
+  if (fs.existsSync(filePath)) {
+    const existing = fs.readFileSync(filePath, "utf8");
+    if (existing === content) return false;
+  }
+  fs.mkdirSync(path.dirname(filePath), { recursive: true });
+  fs.writeFileSync(filePath, content, "utf8");
+  return true;
+}
+
+function runGit(gitArgs) {
+  return execFileSync("git", gitArgs, {
+    cwd: REPO_ROOT,
+    encoding: "utf8",
+    stdio: ["ignore", "pipe", "pipe"],
+  }).trim();
+}
+
+function commitAndPush(outDir, newSessions, updatedSessions, shouldPush, quiet) {
+  try {
+    runGit(["rev-parse", "--is-inside-work-tree"]);
+  } catch (_) {
+    console.warn("[FST Sync] Not inside a git repository yet; skipping git commit/push.");
+    return { committed: false, pushed: false };
+  }
+
+  const relOut = path.relative(REPO_ROOT, outDir) || "dashboard/data";
+  const status = runGit(["status", "--porcelain", "--", relOut]);
+  if (!status) {
+    if (!quiet) console.log("[FST Sync] No git changes in " + relOut);
+    return { committed: false, pushed: false };
+  }
+
+  runGit(["add", "--", relOut]);
+
+  let msg;
+  if (newSessions.length === 1) {
+    const s = newSessions[0];
+    msg = `data(sessions): add ${s.character.name} (${formatDurationShort(s.duration)}, ${formatMoneyShort(s.goldDelta)})`;
+  } else if (newSessions.length > 1) {
+    msg = `data(sessions): add ${newSessions.length} new sessions`;
+  } else if (updatedSessions.length > 0) {
+    msg = `data(sessions): update ${updatedSessions.length} session(s)`;
+  } else {
+    msg = "data(sessions): rebuild modeled catalog";
+  }
+
+  runGit(["commit", "-m", msg]);
+  if (!quiet) console.log(`[FST Sync] Git commit created: ${msg}`);
+
+  let pushed = false;
+  if (shouldPush) {
+    const remotes = runGit(["remote"]);
+    if (!remotes) {
+      console.warn("[FST Sync] No git remote configured; commit created locally without pushing.");
+    } else {
+      runGit(["push"]);
+      pushed = true;
+      if (!quiet) console.log("[FST Sync] Pushed to git remote (Vercel deployment triggered).");
+    }
+  }
+
+  return { committed: true, pushed };
+}
+
+function main() {
+  const args = parseArgs(process.argv);
+  const config = loadConfig();
+  const includeLive = args.includeLive || Boolean(config.includeLive);
+
+  const luaFiles = discoverSavedVariablesFiles(args.inputs, config);
+  if (luaFiles.length === 0) {
+    console.error("[FST Sync] No ForeverSessionTracker.lua file found.");
+    console.error("  Pass --input <path> or run scripts/install-automation.sh to configure sync.config.json.");
+    process.exit(1);
+  }
+
+  const sessionsDir = path.join(args.outDir, "sessions");
+  const manifestPath = path.join(args.outDir, "manifest.json");
+  const catalogPath = path.join(args.outDir, "catalog.json");
+
+  const sessionMap = loadExistingSessions(sessionsDir);
+  const newSessions = [];
+  const updatedSessions = [];
+
+  for (const luaFile of luaFiles) {
+    if (!args.quiet) console.log(`[FST Sync] Reading ${luaFile}`);
+    const luaText = fs.readFileSync(luaFile, "utf8");
+    const parsed = LuaParser.parseSavedVariables(luaText);
+    const db = parsed.ForeverSessionTrackerDB;
+    if (!db || typeof db !== "object") {
+      console.warn(`[FST Sync] Skipping ${luaFile}: ForeverSessionTrackerDB not found.`);
+      continue;
+    }
+
+    const incoming = [];
+    for (const rawSession of DataModel.asArray(db.sessions)) {
+      const norm = DataModel.normalizeSession(rawSession, false);
+      if (norm) incoming.push(norm);
+    }
+
+    if (includeLive && db.activeSession && typeof db.activeSession === "object") {
+      const liveNorm = DataModel.normalizeSession(db.activeSession, true);
+      if (liveNorm) incoming.push(liveNorm);
+    }
+
+    for (const s of incoming) {
+      const existing = sessionMap.get(s.id);
+      if (!existing) {
+        sessionMap.set(s.id, s);
+        newSessions.push(s);
+      } else {
+        // Update if newly finalized or newer/changed data
+        const prevJson = JSON.stringify(existing);
+        const nextJson = JSON.stringify(s);
+        const shouldReplace =
+          (existing.isLive && !s.isLive) ||
+          ((s.lastUpdateTime || 0) >= (existing.lastUpdateTime || 0) && prevJson !== nextJson);
+        if (shouldReplace) {
+          sessionMap.set(s.id, s);
+          updatedSessions.push(s);
+        }
+      }
+    }
+  }
+
+  const allSessions = Array.from(sessionMap.values()).sort((a, b) => {
+    if (b.startTime !== a.startTime) return b.startTime - a.startTime;
+    return String(a.id).localeCompare(String(b.id));
+  });
+
+  // Prune any previously stored live session that is no longer active when includeLive is false
+  const catalog = DataModel.buildCatalog(allSessions);
+  const contentHash = computeContentHash(allSessions, catalog);
+
+  let prevHash = null;
+  if (fs.existsSync(manifestPath)) {
+    try {
+      prevHash = JSON.parse(fs.readFileSync(manifestPath, "utf8")).contentHash || null;
+    } catch (_) {}
+  }
+
+  if (prevHash === contentHash && newSessions.length === 0 && updatedSessions.length === 0) {
+    if (!args.quiet) {
+      console.log(`[FST Sync] Up to date (${allSessions.length} sessions, hash ${contentHash}). Nothing to do.`);
+    }
+    return;
+  }
+
+  const manifest = DataModel.buildManifest(allSessions, catalog, {
+    updatedAt: new Date().toISOString(),
+    contentHash,
+  });
+
+  if (args.dryRun) {
+    console.log(
+      `[FST Sync] Dry run: ${allSessions.length} total sessions (+${newSessions.length} new, ~${updatedSessions.length} updated), ` +
+      `${catalog.zones.length} zones, ${catalog.mobs.length} mobs, ${catalog.items.length} unique items.`
+    );
+    return;
+  }
+
+  fs.mkdirSync(sessionsDir, { recursive: true });
+  let filesWritten = 0;
+  for (const s of allSessions) {
+    const filePath = path.join(sessionsDir, s.file);
+    if (writeJsonIfChanged(filePath, s)) filesWritten++;
+  }
+  if (writeJsonIfChanged(catalogPath, catalog)) filesWritten++;
+  if (writeJsonIfChanged(manifestPath, manifest)) filesWritten++;
+
+  if (!args.quiet) {
+    console.log(
+      `[FST Sync] Exported ${allSessions.length} sessions (+${newSessions.length} new, ~${updatedSessions.length} updated) ` +
+      `-> ${filesWritten} file(s) updated in ${args.outDir}`
+    );
+  }
+
+  if (args.commit) {
+    commitAndPush(args.outDir, newSessions, updatedSessions, args.push, args.quiet);
+  }
+}
+
+main();

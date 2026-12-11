@@ -1,0 +1,11 @@
+## Interface: 16001, 16002
+## AllowLoadGameType: standard, camelot
+## Title: Forever Session Tracker
+## Notes: Registra in sola lettura zone, mob uccisi, drop per zona, quest, gold, dungeon e durata della sessione per WoW Forever.
+## Author: ForeverSessionTracker
+## Version: 1.0.0
+## SavedVariables: ForeverSessionTrackerDB
+
+Core.lua
+Tracker.lua
+Overlay.lua
