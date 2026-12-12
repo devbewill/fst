@@ -59,7 +59,7 @@ module.exports = function handler(req, res) {
     return;
   }
 
-  const validEntities = ["items", "mobs", "zones", "quests", "dungeons", "characters", "sessions"];
+  const validEntities = ["items", "mobs", "zones", "quests", "dungeons", "characters", "sessions", "professions", "gathered"];
   const entity = String(query.entity || "items").toLowerCase();
   if (!validEntities.includes(entity)) {
     res.statusCode = 400;

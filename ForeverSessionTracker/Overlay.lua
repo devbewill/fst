@@ -273,6 +273,47 @@ local function BuildSummaryEntries(session, now)
         add(string.format("%s (%s) - %s", dg.name, dg.difficultyName ~= "" and dg.difficultyName or dg.instanceType, FST.FormatDuration(dgDur)), { spaceAfter = 8 })
     end
 
+    if type(session.skills) == "table" then
+        local skillRows = {}
+        for _, sk in pairs(session.skills) do
+            table.insert(skillRows, sk)
+        end
+        if #skillRows > 0 then
+            table.sort(skillRows, function(a, b)
+                local da = (a.rankEnd or 0) - (a.rankStart or 0)
+                local db = (b.rankEnd or 0) - (b.rankStart or 0)
+                if da ~= db then return da > db end
+                return tostring(a.name) < tostring(b.name)
+            end)
+            add("|cffffd100PROFESSIONI|r", { font = "GameFontNormal", spaceAfter = 4 })
+            for i = 1, math.min(#skillRows, 6) do
+                local sk = skillRows[i]
+                local delta = (sk.rankEnd or 0) - (sk.rankStart or 0)
+                local deltaTxt = delta > 0 and string.format(" |cff4ade80(+%d)|r", delta) or ""
+                add(string.format("%s: |cffffffff%d|r/%d%s", sk.name or "?", sk.rankEnd or 0, sk.max or 0, deltaTxt), { indent = 10 })
+            end
+        end
+    end
+
+    if type(session.gathering) == "table" then
+        local gathers = {}
+        local totalGathered = 0
+        for _, g in pairs(session.gathering) do
+            table.insert(gathers, g)
+            totalGathered = totalGathered + (g.count or 0)
+        end
+        if #gathers > 0 then
+            table.sort(gathers, function(a, b) return (a.count or 0) > (b.count or 0) end)
+            add("|cffffd100MATERIALI RACCOLTI|r", { font = "GameFontNormal", spaceAfter = 4 })
+            add(string.format("Totale: |cffffffff%d|r oggetti in %d tipi", totalGathered, #gathers))
+            for i = 1, math.min(#gathers, 5) do
+                local g = gathers[i]
+                add(string.format("%s: |cffffffffx%d|r", g.itemName or "?", g.count or 0), { indent = 10 })
+            end
+            add("", { spaceAfter = 6 })
+        end
+    end
+
     if #session.zonesOrder > 0 then
         add("|cffffd100ZONE VISITATE IN ORDINE|r", { font = "GameFontNormal", spaceAfter = 4 })
         for idx, zName in ipairs(session.zonesOrder) do
@@ -576,6 +617,83 @@ end)
 SLASH_FOREVERSESSIONTRACKER1 = "/fst"
 SLASH_FOREVERSESSIONTRACKER2 = "/session"
 SLASH_FOREVERSESSIONTRACKER3 = "/forevertracker"
+
+-- /fst diag: contatori vivi (non salvati) per capire se l'addon riceve e riconosce
+-- gli eventi. Serve a distinguere "non arriva niente" da "arriva e non lo capisco".
+local function SortEventCounts(events)
+    local rows = {}
+    for ev, n in pairs(events or {}) do
+        table.insert(rows, { ev = tostring(ev), n = tonumber(n) or 0 })
+    end
+    table.sort(rows, function(a, b)
+        if a.n ~= b.n then return a.n > b.n end
+        return a.ev < b.ev
+    end)
+    return rows
+end
+
+local function PrintDiag()
+    local tag = "|cffffd100[FST]|r "
+    local st = FST.stats or {}
+    local s = FST.session
+
+    if s then
+        print(tag .. string.format("Sessione %s · zona %s · durata %s",
+            tostring(s.id), tostring(s.currentZone), FST.FormatDuration(s.duration or 0)))
+        print(tag .. string.format("Kill %d (chat %d, loot %d) · drop %d · quest %d/%d · dungeon %d",
+            s.totals.kills or 0,
+            (st.kills and st.kills.chat) or 0, (st.kills and st.kills.loot) or 0,
+            s.totals.drops or 0, s.totals.questsCompleted or 0, s.totals.questsAccepted or 0,
+            s.totals.dungeons or 0))
+    else
+        print(tag .. "Nessuna sessione attiva: i contatori qui sotto valgono comunque da quando l'addon è caricato.")
+    end
+
+    local db = type(ForeverSessionTrackerDB) == "table" and ForeverSessionTrackerDB or nil
+    local pending = (db and type(db.sessions) == "table") and #db.sessions or 0
+    local dropped = (db and tonumber(db.droppedSessions)) or 0
+    print(tag .. string.format("Coda di sync: %d sessioni in SavedVariables (cap %d) — lo storico vive su git",
+        pending, FST.MAX_ARCHIVED_SESSIONS or 5))
+    if dropped > 0 then
+        print("|cffff6b6b[FST]|r " .. dropped .. " sessioni scartate senza essere sincronizzate: watcher o push non funzionano.")
+    end
+
+    local chat = st.chat or {}
+    print(tag .. string.format("Chat: morte %d (riconosciute %d) · xp %d (riconosciute %d) · loot %d (riconosciute %d) · finestre di loot %d",
+        chat.death or 0, chat.deathMatched or 0,
+        chat.xp or 0, chat.xpMatched or 0,
+        chat.loot or 0, chat.lootMatched or 0,
+        st.lootWindows or 0))
+
+    local rows = SortEventCounts(st.events)
+    if #rows > 0 then
+        local parts = {}
+        for i = 1, math.min(#rows, 10) do
+            table.insert(parts, string.format("%s x%d", rows[i].ev, rows[i].n))
+        end
+        print(tag .. "Eventi ricevuti: " .. table.concat(parts, " · "))
+    else
+        print(tag .. "Nessun evento ricevuto da quando l'addon è caricato.")
+    end
+
+    local skipped = {}
+    for ev, ok in pairs(FST.registeredEvents or {}) do
+        if not ok then table.insert(skipped, ev) end
+    end
+    if #skipped > 0 then
+        table.sort(skipped)
+        print(tag .. "Eventi non registrabili su questo client: " .. table.concat(skipped, ", "))
+    end
+
+    -- I due casi in cui i numeri mentono senza dare errore.
+    if (chat.death or 0) + (chat.xp or 0) == 0 and (st.lootWindows or 0) > 0 then
+        print("|cffff6b6b[FST]|r Nessun messaggio di morte/XP, ma sono state aperte finestre di loot: i kill stanno arrivando solo dal credito da loot (possibile sottostima).")
+    end
+    if (chat.death or 0) > 0 and (chat.deathMatched or 0) == 0 then
+        print("|cffff6b6b[FST]|r Messaggi di morte ricevuti ma nessuno riconosciuto: formato inatteso di UNITDIESOTHER per questa lingua.")
+    end
+end
+
 SlashCmdList["FOREVERSESSIONTRACKER"] = function(msg)
     local cmd = type(msg) == "string" and msg:lower():match("^%s*(%S+)") or ""
     if cmd == "status" then
@@ -597,6 +715,10 @@ SlashCmdList["FOREVERSESSIONTRACKER"] = function(msg)
         if #skipped > 0 then
             print("|cffffd100[FST]|r Eventi non supportati dal client (saltati): " .. table.concat(skipped, ", "))
         end
+        return
+    end
+    if cmd == "diag" or cmd == "debug" then
+        PrintDiag()
         return
     end
     Overlay.Toggle()

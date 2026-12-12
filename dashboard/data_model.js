@@ -16,6 +16,76 @@
     return val;
   }
 
+  // Categorie dei materiali: la classe/sottoclasse dell'oggetto decide, non il nome.
+  // (Trade Goods = 7; 9 erbe, 7 minerali, 6 pelli, 8 cibo/pesce, 5 stoffe, 10 elementali)
+  var MATERIAL_CATEGORIES = {
+    "7:9": "Erbe",
+    "7:7": "Minerali",
+    "7:6": "Pelli",
+    "7:8": "Cibo e pesce",
+    "7:5": "Stoffe",
+    "7:10": "Elementali",
+    "7:1": "Parti",
+    "7:12": "Incanti",
+  };
+
+  function materialCategory(classID, subclassID) {
+    if (classID == null) return null;
+    var key = Number(classID) + ":" + (subclassID == null ? "" : Number(subclassID));
+    return MATERIAL_CATEGORIES[key] || null;
+  }
+
+  function normalizeSkills(raw) {
+    var out = [];
+    asArray(raw).forEach(function (s) {
+      if (!s || typeof s !== "object") return;
+      var name = s.name || s.skillName;
+      if (!name) return;
+      var rankStart = Number(s.rankStart != null ? s.rankStart : s.rank) || 0;
+      var rankEnd = Number(s.rankEnd != null ? s.rankEnd : s.rank) || 0;
+      out.push({
+        key: s.id ? "skill:" + s.id : "name:" + name,
+        name: name,
+        id: Number(s.id) || null,
+        rankStart: rankStart,
+        rankEnd: rankEnd,
+        delta: rankEnd - rankStart,
+        max: Number(s.max) || 0,
+      });
+    });
+    return out.sort(function (a, b) { return a.name.localeCompare(b.name); });
+  }
+
+  function normalizeGathering(raw) {
+    var out = [];
+    asArray(raw).forEach(function (g) {
+      if (!g || typeof g !== "object") return;
+      var itemName = g.itemName || g.name;
+      if (!itemName) return;
+      var src = g.src && typeof g.src === "object" ? g.src : {};
+      var zones = g.zones && typeof g.zones === "object" ? Object.keys(g.zones).sort() : [];
+      var count = Number(g.count) || 0;
+      out.push({
+        key: g.itemID ? "item:" + g.itemID : "name:" + String(itemName).toLowerCase(),
+        itemID: Number(g.itemID) || null,
+        itemName: itemName,
+        quality: Number(g.quality != null ? g.quality : 1),
+        classID: g.classID != null ? Number(g.classID) : null,
+        subclassID: g.subclassID != null ? Number(g.subclassID) : null,
+        category: materialCategory(g.classID, g.subclassID),
+        count: count,
+        fromObject: Number(src.object) || 0,
+        fromCreature: Number(src.creature) || 0,
+        fromNone: Number(src.none) || 0,
+        zones: zones,
+      });
+    });
+    return out.sort(function (a, b) {
+      if (b.count !== a.count) return b.count - a.count;
+      return a.itemName.localeCompare(b.itemName);
+    });
+  }
+
   function makeSessionFileName(sessionId) {
     var safe = String(sessionId || "session")
       .replace(/[^A-Za-z0-9._-]+/g, "_")
@@ -212,6 +282,8 @@
       zones: normalizedZones,
       quests: { accepted: accepted, completed: completed },
       dungeons: dungeons,
+      skills: normalizeSkills(raw.skills),
+      gathering: normalizeGathering(raw.gathering),
       totals: {
         kills: Number(totals.kills != null ? totals.kills : totalKillsFromZones),
         drops: Number(totals.drops != null ? totals.drops : totalDropsFromZones),
@@ -580,14 +652,123 @@
       return a.name.localeCompare(b.name);
     });
 
+    // --- Professioni e materiali raccolti ---------------------------------
+    // Le professioni si aggregano per (personaggio, skill): rankStart = primo
+    // valore visto nel periodo, rankEnd = ultimo, delta = quanto è salita.
+    var professionMap = {};
+    var gatheredMap = {};
+
+    sessions.forEach(function (s) {
+      var charFull = s.character.fullName;
+      var t = s.startTime || 0;
+
+      (s.skills || []).forEach(function (sk) {
+        var key = charFull + "|" + sk.key;
+        if (!professionMap[key]) {
+          professionMap[key] = {
+            key: key,
+            skillKey: sk.key,
+            name: sk.name,
+            skillID: sk.id,
+            character: charFull,
+            characters: [charFull],
+            rankStart: sk.rankStart,
+            rankEnd: sk.rankEnd,
+            max: sk.max || 0,
+            delta: 0,
+            sessionsCount: 0,
+            firstSeen: t,
+            lastSeen: s.endTime || t,
+          };
+        }
+        var p = professionMap[key];
+        if (t <= (p.firstSeen || t)) {
+          p.firstSeen = t;
+          p.rankStart = sk.rankStart;
+        }
+        if (t >= (p.lastSeen || 0)) {
+          p.lastSeen = s.endTime || t;
+          p.rankEnd = sk.rankEnd;
+        }
+        if ((sk.max || 0) > p.max) p.max = sk.max;
+        p.sessionsCount += 1;
+      });
+
+      (s.gathering || []).forEach(function (g) {
+        if (!gatheredMap[g.key]) {
+          gatheredMap[g.key] = {
+            key: g.key,
+            itemID: g.itemID,
+            itemName: g.itemName,
+            quality: g.quality,
+            classID: g.classID,
+            subclassID: g.subclassID,
+            category: g.category,
+            totalCount: 0,
+            fromObject: 0,
+            fromCreature: 0,
+            fromNone: 0,
+            zonesSet: {},
+            charsSet: {},
+            sessionsCount: 0,
+          };
+        }
+        var e = gatheredMap[g.key];
+        e.totalCount += g.count || 0;
+        e.fromObject += g.fromObject || 0;
+        e.fromCreature += g.fromCreature || 0;
+        e.fromNone += g.fromNone || 0;
+        if ((g.quality || 0) > e.quality) e.quality = g.quality;
+        if (!e.category && g.category) e.category = g.category;
+        e.charsSet[charFull] = true;
+        (g.zones || []).forEach(function (z) { e.zonesSet[z] = true; });
+        e.sessionsCount += 1;
+      });
+    });
+
+    var professions = Object.keys(professionMap).map(function (k) {
+      var p = professionMap[k];
+      p.delta = (p.rankEnd || 0) - (p.rankStart || 0);
+      return p;
+    }).sort(function (a, b) {
+      if (a.character !== b.character) return a.character.localeCompare(b.character);
+      if (b.delta !== a.delta) return b.delta - a.delta;
+      return a.name.localeCompare(b.name);
+    });
+
+    var gathered = Object.keys(gatheredMap).map(function (k) {
+      var g = gatheredMap[k];
+      return {
+        key: g.key,
+        itemID: g.itemID,
+        itemName: g.itemName,
+        quality: g.quality,
+        classID: g.classID,
+        subclassID: g.subclassID,
+        category: g.category,
+        totalCount: g.totalCount,
+        fromObject: g.fromObject,
+        fromCreature: g.fromCreature,
+        fromNone: g.fromNone,
+        sessionsCount: g.sessionsCount,
+        zones: Object.keys(g.zonesSet).sort(),
+        characters: Object.keys(g.charsSet).sort(),
+      };
+    }).sort(function (a, b) {
+      if (b.totalCount !== a.totalCount) return b.totalCount - a.totalCount;
+      return a.itemName.localeCompare(b.itemName);
+    });
+
     return {
-      schemaVersion: 1,
+      schemaVersion: 2,
       characters: characters,
       zones: zones,
       mobs: mobs,
       items: items,
       quests: questsList,
       dungeons: dungeonsList,
+      professions: professions,
+      gathered: gathered,
     };
   }
 
@@ -770,6 +951,27 @@
           var cName = row.character ? row.character.fullName : "";
           return cName.toLowerCase().indexOf(q) !== -1 ||
             (row.zonesOrder || []).some(function (z) { return z.toLowerCase().indexOf(q) !== -1; });
+        }
+        return true;
+      }
+
+      if (entity === "professions") {
+        if (!matchesCharFilter(row.character, charFilter)) return false;
+        if (q) {
+          return String(row.name || "").toLowerCase().indexOf(q) !== -1 ||
+            String(row.character || "").toLowerCase().indexOf(q) !== -1;
+        }
+        return true;
+      }
+
+      if (entity === "gathered") {
+        if (!matchesCharFilter(row.characters, charFilter)) return false;
+        if (!matchesZoneFilter(row.zones, zoneFilter)) return false;
+        if (minQuality > 0 && (Number(row.quality) || 0) < minQuality) return false;
+        if (q) {
+          return String(row.itemName || "").toLowerCase().indexOf(q) !== -1 ||
+            String(row.category || "").toLowerCase().indexOf(q) !== -1 ||
+            (row.zones || []).some(function (z) { return z.toLowerCase().indexOf(q) !== -1; });
         }
         return true;
       }

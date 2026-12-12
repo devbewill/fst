@@ -8,6 +8,11 @@ FST.activeDungeonIndex = nil
 FST.lastZoneEnterTime = nil
 FST.listeners = {}
 
+-- Quante sessioni concluse restano nelle SavedVariables.
+-- Lo storico vive su git + dashboard: in gioco serve solo la sessione corrente,
+-- più una piccola coda per le sessioni che il sync non ha ancora confermato.
+FST.MAX_ARCHIVED_SESSIONS = 5
+
 -- ---------------------------------------------------------------------------
 -- Secret-value & cross-version API safety helpers (WoW Forever / 12.0+ / 16001)
 -- ---------------------------------------------------------------------------
@@ -166,6 +171,117 @@ function FST.ColorByQuality(text, quality)
 end
 
 -- ---------------------------------------------------------------------------
+-- Professioni e materiali (skill line + classe dell'oggetto)
+-- ---------------------------------------------------------------------------
+
+-- Classe/sottoclasse dell'oggetto (7 = Trade Goods; 9 erbe, 7 minerali, 6 pelli…).
+-- Serve a classificare "quello che raccolgo" senza liste di oggetti scritte a mano.
+function FST.GetItemClassInfo(itemID, itemLink)
+    local classID, subclassID = nil, nil
+    if type(itemID) == "number" and C_Item and type(C_Item.GetItemInfoInstant) == "function" then
+        local ok, _, _itemType, _itemSubType, _, _, c, s = pcall(C_Item.GetItemInfoInstant, itemID)
+        if ok then
+            classID = tonumber(FST.SafeValue(c))
+            subclassID = tonumber(FST.SafeValue(s))
+        end
+    end
+    if not classID and itemLink then
+        local getter = (C_Item and C_Item.GetItemInfo) or GetItemInfo
+        if type(getter) == "function" then
+            local ok, c, s = pcall(function()
+                local name, link, quality, iLevel, reqLevel, iType, iSubType, stackCount,
+                      equipLoc, texture, sellPrice, classID_, subclassID_ = getter(itemLink)
+                return classID_, subclassID_
+            end)
+            if ok then
+                classID = tonumber(FST.SafeValue(c)) or classID
+                subclassID = tonumber(FST.SafeValue(s)) or subclassID
+            end
+        end
+    end
+    return classID, subclassID
+end
+
+-- Fotografia delle skill line: professioni primarie (via GetProfessions, quando c'è)
+-- più tutte le altre skill line (secondarie comprese). Nessuna distinzione qui:
+-- il dashboard classifica per id/nome, così l'addon non deve conoscere le lingue.
+function FST.GetSkillSnapshot()
+    local snapshot = {}
+
+    local function add(name, rank, maxRank, id)
+        name = FST.SafeValue(name)
+        if type(name) ~= "string" or name == "" then
+            return
+        end
+        rank = tonumber(FST.SafeValue(rank)) or 0
+        maxRank = tonumber(FST.SafeValue(maxRank)) or 0
+        id = tonumber(FST.SafeValue(id))
+        local key = id and ("skill:" .. id) or ("name:" .. name)
+        if snapshot[key] then
+            return
+        end
+        snapshot[key] = { name = name, id = id, rank = rank, max = maxRank }
+    end
+
+    if type(GetProfessions) == "function" and type(GetProfessionInfo) == "function" then
+        local indices = { FST.SafeCall(GetProfessions) }
+        for i = 1, 7 do
+            local idx = indices[i]
+            if type(idx) == "number" then
+                local name, _icon, rank, maxRank, _numSpells, _offset, skillLine =
+                    FST.SafeCall(GetProfessionInfo, idx)
+                add(name, rank, maxRank, skillLine)
+            end
+        end
+    end
+
+    local num = tonumber(FST.SafeCall(GetNumSkillLines)) or 0
+    for i = 1, num do
+        local name, isHeader, rank, _temp, _mod, maxRank, _abandonable, skillID =
+            FST.SafeCall(GetSkillLineInfo, i)
+        if not isHeader then
+            add(name, rank, maxRank, skillID)
+        end
+    end
+
+    return snapshot
+end
+
+-- Aggiorna la sessione con i livelli correnti: rankStart = primo valore visto,
+-- rankEnd = ultimo (il delta racconta quanto hai salito durante la sessione).
+function FST.RefreshSkills()
+    local session = FST.session
+    if not session then
+        return
+    end
+    if type(session.skills) ~= "table" then
+        session.skills = {}
+    end
+    local snapshot = FST.GetSkillSnapshot()
+    for key, info in pairs(snapshot) do
+        local entry = session.skills[key]
+        if not entry then
+            session.skills[key] = {
+                name = info.name,
+                id = info.id,
+                rankStart = info.rank,
+                rankEnd = info.rank,
+                max = info.max,
+            }
+        else
+            entry.rankEnd = info.rank
+            if info.max and info.max > 0 then
+                entry.max = info.max
+            end
+            if not entry.name and info.name then
+                entry.name = info.name
+            end
+        end
+    end
+    FST.NotifyChanged()
+end
+
+-- ---------------------------------------------------------------------------
 -- Observer notification for live Overlay refresh
 -- ---------------------------------------------------------------------------
 
@@ -232,6 +348,8 @@ local function CreateNewSession()
             completed = {},
         },
         dungeons = {},
+        skills = {},
+        gathering = {},
         totals = {
             kills = 0,
             drops = 0,
@@ -303,6 +421,14 @@ local function ArchiveSession(session, endTimestamp)
     end
 
     table.insert(ForeverSessionTrackerDB.sessions, session)
+
+    -- Coda limitata: se il sync non è mai passato (PC spento, push fallito,
+    -- watcher fermo) il contatore `droppedSessions` dice quante sessioni sono
+    -- state scartate senza essere salvate — si legge con /fst diag.
+    while #ForeverSessionTrackerDB.sessions > (FST.MAX_ARCHIVED_SESSIONS or 5) do
+        table.remove(ForeverSessionTrackerDB.sessions, 1)
+        ForeverSessionTrackerDB.droppedSessions = (ForeverSessionTrackerDB.droppedSessions or 0) + 1
+    end
 end
 
 function FST.InitSession(isInitialLogin, isReloadingUi)

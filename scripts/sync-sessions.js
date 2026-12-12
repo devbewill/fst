@@ -23,6 +23,8 @@ function parseArgs(argv) {
     push: false,
     dryRun: false,
     quiet: false,
+    waitMs: 1200,
+    keepSource: false,
   };
 
   for (let i = 2; i < argv.length; i++) {
@@ -31,6 +33,12 @@ function parseArgs(argv) {
       if (argv[i + 1]) args.inputs.push(argv[++i]);
     } else if (a === "--out" || a === "-o") {
       if (argv[i + 1]) args.outDir = path.resolve(argv[++i]);
+    } else if (a === "--wait" || a === "-w") {
+      if (argv[i + 1]) args.waitMs = Math.max(0, Number(argv[++i]) || 0);
+    } else if (a === "--no-wait") {
+      args.waitMs = 0;
+    } else if (a === "--keep-source") {
+      args.keepSource = true;
     } else if (a === "--include-live") {
       args.includeLive = true;
     } else if (a === "--commit") {
@@ -56,6 +64,9 @@ function printUsage() {
 Options:
   -i, --input <path>   Path to ForeverSessionTracker.lua (repeatable)
   -o, --out <dir>      Output data directory (default: dashboard/data)
+  -w, --wait <ms>      Attesa di quiete sul file prima di leggerlo (default: 1200)
+  --no-wait            Legge subito, senza attendere che WoW finisca di scrivere
+  --keep-source        Dopo il push NON svuota il file sorgente (default: lo svuota)
   --include-live       Include activeSession from /reload snapshots
   --commit             Git commit changes in dashboard/data/
   --push               Git commit + push to remote (triggers Vercel deploy)
@@ -257,6 +268,67 @@ function runGit(gitArgs) {
   }).trim();
 }
 
+// --- Riscrittura del file sorgente dopo un push riuscito ---------------------
+// In gioco si tiene solo la sessione corrente: lo storico vive su git. Ma chi
+// può svuotare il file è solo chi sa che il push è andato a buon fine — cioè
+// questo script. Se il push fallisce il file resta intatto e la sessione si
+// recupera al giro successivo.
+
+function isLuaIdentifier(k) {
+  return /^[A-Za-z_][A-Za-z0-9_]*$/.test(k);
+}
+
+function luaString(s) {
+  const cleaned = String(s).replace(/[\u0000-\u001f\u007f]/g, " ");
+  return JSON.stringify(cleaned);
+}
+
+function luaSerialize(value, indent = 0) {
+  const pad = "  ".repeat(indent);
+  const pad1 = "  ".repeat(indent + 1);
+  if (value === null || value === undefined) return "nil";
+  if (typeof value === "boolean") return value ? "true" : "false";
+  if (typeof value === "number") return Number.isFinite(value) ? String(value) : "0";
+  if (typeof value === "string") return luaString(value);
+  if (Array.isArray(value)) {
+    if (value.length === 0) return "{}";
+    return (
+      "{\n" +
+      value.map((v) => pad1 + luaSerialize(v, indent + 1) + ",").join("\n") +
+      "\n" +
+      pad +
+      "}"
+    );
+  }
+  const keys = Object.keys(value).filter((k) => value[k] !== null && value[k] !== undefined);
+  if (keys.length === 0) return "{}";
+  const entries = keys.map((k) => {
+    const key = isLuaIdentifier(k) ? k : "[" + luaString(k) + "]";
+    return pad1 + key + " = " + luaSerialize(value[k], indent + 1) + ",";
+  });
+  return "{\n" + entries.join("\n") + "\n" + pad + "}";
+}
+
+function clearSourceSessions(file, db, quiet) {
+  const kept = { version: typeof db.version === "number" ? db.version : 1, sessions: [] };
+  // Una sessione ancora in corso (sync da /reload) non va cancellata.
+  if (db.activeSession && typeof db.activeSession === "object") kept.activeSession = db.activeSession;
+  // Le sessioni scartate per cap sono un dato perso davvero: non va azzerato di nascosto.
+  if (typeof db.droppedSessions === "number" && db.droppedSessions > 0) kept.droppedSessions = db.droppedSessions;
+
+  const text = "ForeverSessionTrackerDB = " + luaSerialize(kept, 0) + "\n";
+  const backup = file + ".fst-bak";
+  try {
+    fs.copyFileSync(file, backup);
+  } catch (err) {
+    console.warn(`[FST Sync] Backup non riuscito (${backup}): ${err.message}`);
+  }
+  const tmp = file + ".fst-tmp";
+  fs.writeFileSync(tmp, text, "utf8");
+  fs.renameSync(tmp, file);
+  if (!quiet) console.log(`[FST Sync] Sorgente svuotata dopo il push riuscito: ${file} (backup in ${path.basename(backup)})`);
+}
+
 function commitAndPush(outDir, newSessions, updatedSessions, shouldPush, quiet) {
   try {
     runGit(["rev-parse", "--is-inside-work-tree"]);
@@ -290,18 +362,80 @@ function commitAndPush(outDir, newSessions, updatedSessions, shouldPush, quiet) 
   if (!quiet) console.log(`[FST Sync] Git commit created: ${msg}`);
 
   let pushed = false;
+  let pushError = null;
   if (shouldPush) {
     const remotes = runGit(["remote"]);
     if (!remotes) {
       console.warn("[FST Sync] No git remote configured; commit created locally without pushing.");
     } else {
-      runGit(["push"]);
-      pushed = true;
-      if (!quiet) console.log("[FST Sync] Pushed to git remote (Vercel deployment triggered).");
+      try {
+        runGit(["push"]);
+        pushed = true;
+        if (!quiet) console.log("[FST Sync] Pushed to git remote (Vercel deployment triggered).");
+      } catch (err) {
+        const detail = String((err && (err.stderr || err.message)) || "push failed")
+          .split("\n")
+          .map((l) => l.trim())
+          .filter(Boolean)[0] || "push failed";
+        pushError = detail;
+        console.warn(`[FST Sync] Push NON riuscito: ${detail}`);
+        console.warn("[FST Sync] Il commit resta locale; il file sorgente NON viene svuotato e la sessione sarà ripresa al prossimo giro.");
+      }
     }
   }
 
-  return { committed: true, pushed };
+  return { committed: true, pushed, pushError };
+}
+
+// ---------------------------------------------------------------------------
+// Lettura robusta delle SavedVariables
+// ---------------------------------------------------------------------------
+// WoW riscrive il file per intero al logout e il watcher scatta appena il file
+// cambia: leggendo a metà scrittura il parser vede una tabella troncata e la
+// sessione va persa. Qui si aspetta che dimensione e mtime restino fermi per
+// `quietMs`, si riprova, e si valida la chiusura della tabella prima di fidarsi.
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function readStableText(file, { quietMs = 1200, timeoutMs = 15000 } = {}) {
+  if (quietMs <= 0) return fs.readFileSync(file, "utf8");
+  const deadline = Date.now() + timeoutMs;
+  let prev = null;
+  for (;;) {
+    const stat = fs.statSync(file);
+    const sig = `${stat.size}:${stat.mtimeMs}`;
+    if (sig === prev) return fs.readFileSync(file, "utf8");
+    prev = sig;
+    if (Date.now() > deadline) return fs.readFileSync(file, "utf8");
+    await sleep(quietMs);
+  }
+}
+
+async function parseSavedVariablesFile(file, { attempts = 3, quietMs = 1200, quiet = false } = {}) {
+  let lastErr = null;
+  for (let attempt = 1; attempt <= attempts; attempt++) {
+    const text = await readStableText(file, { quietMs });
+    const trimmed = text.trim();
+    if (!trimmed) {
+      lastErr = new Error("file vuoto");
+    } else if (!trimmed.endsWith("}")) {
+      lastErr = new Error("file incompleto (manca la chiusura della tabella): scrittura in corso");
+    } else {
+      try {
+        const parsed = LuaParser.parseSavedVariables(text);
+        const db = parsed && parsed.ForeverSessionTrackerDB;
+        if (!db || typeof db !== "object") lastErr = new Error("ForeverSessionTrackerDB non trovato");
+        else return db;
+      } catch (err) {
+        lastErr = err;
+      }
+    }
+    if (!quiet) console.warn(`[FST Sync] ${file}: ${lastErr.message} (tentativo ${attempt}/${attempts})`);
+    if (attempt < attempts) await sleep(700 * attempt);
+  }
+  throw lastErr || new Error("parse fallito");
 }
 
 async function main() {
@@ -324,21 +458,27 @@ async function main() {
   const newSessions = [];
   const updatedSessions = [];
 
+  let parsedFiles = 0;
+  const sourceFiles = new Map();  // file -> { db, rawCount, normCount }
+
   for (const luaFile of luaFiles) {
     if (!args.quiet) console.log(`[FST Sync] Reading ${luaFile}`);
-    const luaText = fs.readFileSync(luaFile, "utf8");
-    const parsed = LuaParser.parseSavedVariables(luaText);
-    const db = parsed.ForeverSessionTrackerDB;
-    if (!db || typeof db !== "object") {
-      console.warn(`[FST Sync] Skipping ${luaFile}: ForeverSessionTrackerDB not found.`);
+    let db;
+    try {
+      db = await parseSavedVariablesFile(luaFile, { quietMs: args.waitMs, quiet: args.quiet });
+      parsedFiles++;
+    } catch (err) {
+      console.warn(`[FST Sync] Skipping ${luaFile}: ${err.message} (si riproverà al prossimo evento)`);
       continue;
     }
 
     const incoming = [];
-    for (const rawSession of DataModel.asArray(db.sessions)) {
+    const rawSessions = DataModel.asArray(db.sessions);
+    for (const rawSession of rawSessions) {
       const norm = DataModel.normalizeSession(rawSession, false);
       if (norm) incoming.push(norm);
     }
+    sourceFiles.set(luaFile, { db, rawCount: rawSessions.length, normCount: incoming.length });
 
     if (includeLive && db.activeSession && typeof db.activeSession === "object") {
       const liveNorm = DataModel.normalizeSession(db.activeSession, true);
@@ -363,6 +503,11 @@ async function main() {
         }
       }
     }
+  }
+
+  if (parsedFiles === 0) {
+    console.error("[FST Sync] Nessun file SavedVariables leggibile: nessun dato scritto.");
+    process.exit(1);
   }
 
   const allSessions = Array.from(sessionMap.values()).sort((a, b) => {
@@ -423,7 +568,34 @@ async function main() {
   }
 
   if (args.commit) {
-    commitAndPush(args.outDir, newSessions, updatedSessions, args.push, args.quiet);
+    const result = commitAndPush(args.outDir, newSessions, updatedSessions, args.push, args.quiet);
+    // Svuota il file solo se il push è andato a buon fine: è l'unico momento in
+    // cui sappiamo che lo storico è al sicuro sul remoto.
+    if (result.pushed && !args.keepSource) {
+      for (const [file, state] of sourceFiles) {
+        if (state.rawCount === 0) continue;  // già vuoto
+        if (state.normCount !== state.rawCount) {
+          console.warn(
+            `[FST Sync] ${file}: ${state.rawCount - state.normCount} sessione/i non interpretabili, file NON svuotato.`
+          );
+          continue;
+        }
+        try {
+          clearSourceSessions(file, state.db, args.quiet);
+        } catch (err) {
+          console.warn(`[FST Sync] Impossibile svuotare ${file}: ${err.message}`);
+        }
+      }
+    } else if (result.pushed && args.keepSource && !args.quiet) {
+      console.log("[FST Sync] Sorgente lasciata intatta (--keep-source).");
+    } else if (!args.quiet && !result.pushed && args.push) {
+      console.log("[FST Sync] Push non riuscito: il file sorgente resta intatto (nessun dato perso).");
+    }
+    if (args.push && result.committed && !result.pushed) {
+      // Exit code non zero: il watcher (auto-sync.sh) lo tratta come guasto e
+      // manda la notifica desktop, senza aver perso nessun dato.
+      process.exitCode = 1;
+    }
   }
 }
 

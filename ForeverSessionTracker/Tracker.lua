@@ -4,6 +4,20 @@ local Tracker = CreateFrame("Frame", "ForeverSessionTrackerEventFrame")
 FST.Tracker = Tracker
 FST.registeredEvents = {}
 
+-- Diagnostica transitoria (NON salvata in SavedVariables): si legge con /fst diag.
+-- Serve a distinguere "l'addon non riceve gli eventi" da "li riceve e non li riconosce".
+FST.stats = {
+    startTime = time(),
+    events = {},   -- event -> quante volte è arrivato al frame
+    chat = {
+        death = 0, deathMatched = 0,
+        xp = 0, xpMatched = 0,
+        loot = 0, lootMatched = 0,
+    },
+    kills = { chat = 0, loot = 0 },  -- da dove viene il credito di kill
+    lootWindows = 0,
+}
+
 local playerGUID = FST.SafeCall(UnitGUID, "player")
 
 -- Transient runtime caches (not saved to SavedVariables)
@@ -208,11 +222,13 @@ end
 -- Mobs & Drops per Zone
 -- ---------------------------------------------------------------------------
 
-local function RecordMobKill(mobName, guid, npcID)
+local function RecordMobKill(mobName, guid, npcID, source)
     local session = FST.session
     if not session or not mobName or mobName == "" then
         return
     end
+
+    source = source or "chat"
 
     local zoneName, subZone, mapID = FST.GetPlayerZoneInfo()
     local zoneEntry = EnsureZoneEntry(zoneName, subZone, mapID, false)
@@ -226,7 +242,6 @@ local function RecordMobKill(mobName, guid, npcID)
             name = mobName,
             npcID = npcID,
             kills = 0,
-            copperLooted = 0,
             drops = {},
         }
         zoneEntry.mobs[mobName] = mobEntry
@@ -237,6 +252,7 @@ local function RecordMobKill(mobName, guid, npcID)
     mobEntry.kills = (mobEntry.kills or 0) + 1
     zoneEntry.killsTotal = (zoneEntry.killsTotal or 0) + 1
     session.totals.kills = (session.totals.kills or 0) + 1
+    FST.stats.kills[source] = (FST.stats.kills[source] or 0) + 1
 
     if FST.activeDungeonIndex and session.dungeons[FST.activeDungeonIndex] then
         local dg = session.dungeons[FST.activeDungeonIndex]
@@ -277,7 +293,6 @@ local function RecordMobDrop(mobName, npcID, itemID, itemName, itemLink, quality
             name = mobName,
             npcID = npcID,
             kills = 0,
-            copperLooted = 0,
             drops = {},
         }
         zoneEntry.mobs[mobName] = mobEntry
@@ -368,6 +383,50 @@ local function ResolveFallbackMob(now)
     return nil, nil
 end
 
+local function RecordGathering(srcKind, itemID, itemName, quality, classID, subclassID, count)
+    local session = FST.session
+    if not session or not itemName or itemName == "" then
+        return
+    end
+    if type(session.gathering) ~= "table" then
+        session.gathering = {}
+    end
+
+    local key = itemID and ("item:" .. tostring(itemID)) or ("name:" .. tostring(itemName))
+    local entry = session.gathering[key]
+    if not entry then
+        entry = {
+            itemID = itemID,
+            itemName = itemName,
+            quality = quality or 1,
+            classID = classID,
+            subclassID = subclassID,
+            count = 0,
+            src = {},
+            zones = {},
+        }
+        session.gathering[key] = entry
+    end
+
+    local qty = tonumber(count) or 1
+    if qty <= 0 then qty = 1 end
+
+    entry.count = (entry.count or 0) + qty
+    if quality and (not entry.quality or entry.quality < quality) then
+        entry.quality = quality
+    end
+    if classID and not entry.classID then entry.classID = classID end
+    if subclassID and not entry.subclassID then entry.subclassID = subclassID end
+
+    local srcKey = srcKind or "none"
+    entry.src[srcKey] = (entry.src[srcKey] or 0) + qty
+
+    local zoneName = FST.GetPlayerZoneInfo()
+    if zoneName then
+        entry.zones[zoneName] = (entry.zones[zoneName] or 0) + qty
+    end
+end
+
 local function ProcessLootWindow()
     if not FST.session or type(GetNumLootItems) ~= "function" then
         return
@@ -376,6 +435,7 @@ local function ProcessLootWindow()
     if not numItems or numItems <= 0 then
         return
     end
+    FST.stats.lootWindows = FST.stats.lootWindows + 1
 
     local itemSlotType = (Enum and Enum.LootSlotType and Enum.LootSlotType.Item) or 1
     local changed = false
@@ -393,6 +453,21 @@ local function ProcessLootWindow()
                 local sources = GetSafeLootSources(slot)
                 local totalQty = tonumber(quantity) or 1
 
+                -- Materiali raccolti: la classe dell'oggetto dice se è erba, minerale,
+                -- pelle o pesce; il tipo di sorgente dice se viene da un nodo
+                -- (GameObject), da un cadavere (creature) o da niente (pesca, casse).
+                local srcKind = "none"
+                for _, src0 in ipairs(sources) do
+                    if FST.IsNpcGUID(src0.guid) then
+                        srcKind = "creature"
+                        break
+                    elseif type(src0.guid) == "string" and src0.guid:sub(1, 11) == "GameObject-" then
+                        srcKind = "object"
+                    end
+                end
+                local itemClassID, itemSubclassID = FST.GetItemClassInfo(itemID, itemLink)
+                RecordGathering(srcKind, itemID, itemName, quality, itemClassID, itemSubclassID, totalQty)
+
                 local attributedToNpc = false
                 for _, src in ipairs(sources) do
                     if FST.IsNpcGUID(src.guid) then
@@ -403,7 +478,7 @@ local function ProcessLootWindow()
                             countedKillGUIDs[src.guid] = true
                             local recentChat = recentChatDeathByName[mobName]
                             if not recentChat or (now - recentChat) > 5 then
-                                RecordMobKill(mobName, src.guid, npcID)
+                                RecordMobKill(mobName, src.guid, npcID, "loot")
                             end
                         end
                         local srcQty = src.count or totalQty
@@ -436,6 +511,7 @@ local function OnChatLoot(msg)
     if type(msg) ~= "string" or msg == "" then
         return
     end
+    FST.stats.chat.loot = FST.stats.chat.loot + 1
 
     local matchedLink, matchedQty = nil, 1
     for _, def in ipairs(LOOT_SELF_PATTERNS) do
@@ -459,6 +535,7 @@ local function OnChatLoot(msg)
     if not matchedLink then
         return
     end
+    FST.stats.chat.lootMatched = FST.stats.chat.lootMatched + 1
 
     local itemID = tonumber(matchedLink:match("item:(%d+)"))
     local itemName = matchedLink:match("%[(.+)%]")
@@ -514,7 +591,7 @@ local function RecordChatKillByName(mobName)
     end
 
     recentChatDeathByName[mobName] = now
-    RecordMobKill(mobName, matchedGUID, matchedNpcID)
+    RecordMobKill(mobName, matchedGUID, matchedNpcID, "chat")
 end
 
 local function OnChatHostileDeath(msg)
@@ -525,6 +602,7 @@ local function OnChatHostileDeath(msg)
     if type(msg) ~= "string" or msg == "" then
         return
     end
+    FST.stats.chat.death = FST.stats.chat.death + 1
 
     local mobName = nil
     if HOSTILE_DEATH_PATTERN then
@@ -534,6 +612,7 @@ local function OnChatHostileDeath(msg)
         mobName = msg:match("^(.+) dies[!%.]?$") or msg:match("^(.+) muore[!%.]?$")
     end
     if mobName and mobName ~= "" then
+        FST.stats.chat.deathMatched = FST.stats.chat.deathMatched + 1
         RecordChatKillByName(mobName)
     end
 end
@@ -546,6 +625,7 @@ local function OnChatXpGain(msg)
     if type(msg) ~= "string" or msg == "" then
         return
     end
+    FST.stats.chat.xp = FST.stats.chat.xp + 1
 
     local mobName = nil
     if XP_KILL_PATTERN then
@@ -555,6 +635,7 @@ local function OnChatXpGain(msg)
         mobName = msg:match("^(.+) dies,") or msg:match("^(.+) muore,")
     end
     if mobName and mobName ~= "" then
+        FST.stats.chat.xpMatched = FST.stats.chat.xpMatched + 1
         RecordChatKillByName(mobName)
     end
 end
@@ -739,6 +820,11 @@ end
 -- ---------------------------------------------------------------------------
 
 Tracker:SetScript("OnEvent", function(_, event, ...)
+    -- Contatore per evento: la prima cosa da guardare quando i numeri non tornano.
+    if type(event) == "string" then
+        FST.stats.events[event] = (FST.stats.events[event] or 0) + 1
+    end
+
     if event == "PLAYER_LOGIN" then
         playerGUID = FST.SafeCall(UnitGUID, "player")
 
@@ -747,6 +833,7 @@ Tracker:SetScript("OnEvent", function(_, event, ...)
         local isInitialLogin, isReloadingUi = ...
         playerGUID = FST.SafeCall(UnitGUID, "player")
         FST.InitSession(isInitialLogin, isReloadingUi)
+        FST.RefreshSkills()
         RefreshQuestTitleCache()
         OnZoneChanged()
         CheckInstanceState()
@@ -799,6 +886,9 @@ Tracker:SetScript("OnEvent", function(_, event, ...)
     elseif event == "CHAT_MSG_LOOT" then
         local msg = ...
         OnChatLoot(msg)
+
+    elseif event == "SKILL_LINES_CHANGED" then
+        FST.RefreshSkills()
 
     elseif event == "PLAYER_TARGET_CHANGED" then
         CacheUnitGUID("target")
@@ -872,6 +962,7 @@ local EVENTS_TO_REGISTER = {
     "CHAT_MSG_COMBAT_HOSTILE_DEATH",
     "CHAT_MSG_COMBAT_XP_GAIN",
     "CHAT_MSG_LOOT",
+    "SKILL_LINES_CHANGED",
     "PLAYER_TARGET_CHANGED",
     "UPDATE_MOUSEOVER_UNIT",
     "NAME_PLATE_UNIT_ADDED",

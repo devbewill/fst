@@ -33,6 +33,8 @@
     { id: "quests", label: "Quest", defaultSort: "timestamp" },
     { id: "dungeons", label: "Dungeon", defaultSort: "startTime" },
     { id: "characters", label: "Personaggi", defaultSort: "totalDuration" },
+    { id: "professions", label: "Professioni", defaultSort: "delta" },
+    { id: "gathered", label: "Materiali", defaultSort: "totalCount" },
   ];
 
   var QUERY_SORT_OPTIONS = {
@@ -74,6 +76,18 @@
       { value: "totalGoldDelta", label: "Bilancio Gold" },
       { value: "totalKills", label: "Mob uccisi" },
       { value: "sessionsCount", label: "Sessioni" },
+    ],
+    professions: [
+      { value: "delta", label: "Punti guadagnati" },
+      { value: "rankEnd", label: "Livello attuale" },
+      { value: "sessionsCount", label: "Sessioni" },
+      { value: "name", label: "Nome A-Z" },
+    ],
+    gathered: [
+      { value: "totalCount", label: "Quantita'" },
+      { value: "quality", label: "Qualita'" },
+      { value: "sessionsCount", label: "Sessioni" },
+      { value: "itemName", label: "Nome A-Z" },
     ],
   };
 
@@ -1081,11 +1095,62 @@
       );
     }
 
+    if (entity === "professions") {
+      return (
+        '<table class="table"><thead><tr><th>Professione</th><th>Personaggio</th><th>Inizio</th><th>Ora</th><th>Guadagnato</th><th>Max</th><th>Sessioni</th></tr></thead><tbody>' +
+        rows.map(function (p) {
+          var delta = Number(p.delta) || 0;
+          var deltaTxt = delta > 0 ? "+" + delta : String(delta);
+          return (
+            "<tr>" +
+              "<td><strong>" + escapeHtml(p.name) + "</strong>" +
+                (p.skillID ? '<div style="font-size:11px;color:var(--text-dim)">#' + p.skillID + "</div>" : "") + "</td>" +
+              '<td style="font-size:12px;color:var(--text-muted)">' + escapeHtml(p.character) + "</td>" +
+              "<td>" + (p.rankStart || 0) + "</td>" +
+              "<td><strong style=\"color:var(--ink)\">" + (p.rankEnd || 0) + "</strong></td>" +
+              '<td style="color:' + (delta > 0 ? "#22c55e" : "var(--text-dim)") + '">' + deltaTxt + "</td>" +
+              "<td>" + (p.max || "—") + "</td>" +
+              "<td>" + (p.sessionsCount || 0) + "</td>" +
+            "</tr>"
+          );
+        }).join("") +
+        "</tbody></table>"
+      );
+    }
+
+    if (entity === "gathered") {
+      return (
+        '<table class="table"><thead><tr><th>Materiale</th><th>Categoria</th><th>Qta</th><th>Da nodo</th><th>Da cadavere</th><th>Altro</th><th>Zone</th></tr></thead><tbody>' +
+        rows.map(function (g) {
+          return (
+            "<tr>" +
+              "<td><strong class=\"q-" + (g.quality || 1) + "\">" + escapeHtml(g.itemName) + "</strong>" +
+                (g.itemID ? '<div style="font-size:11px;color:var(--text-dim)">#' + g.itemID + "</div>" : "") + "</td>" +
+              '<td style="font-size:12px">' + escapeHtml(g.category || "—") + "</td>" +
+              '<td><strong style="color:var(--ink)">x' + g.totalCount + "</strong></td>" +
+              "<td>" + (g.fromObject || 0) + "</td>" +
+              "<td>" + (g.fromCreature || 0) + "</td>" +
+              "<td>" + (g.fromNone || 0) + "</td>" +
+              '<td style="color:var(--text-muted);font-size:12px">' + escapeHtml((g.zones || []).join(", ")) + "</td>" +
+            "</tr>"
+          );
+        }).join("") +
+        "</tbody></table>"
+      );
+    }
+
     return "";
   }
 
   function renderQueryView() {
     var q = state.query;
+    // L'ordinamento deve essere valido per l'entita' corrente: se non lo e'
+    // (es. "totalCount" su Professioni) si torna al default di quella tab.
+    var allowedSorts = (QUERY_SORT_OPTIONS[q.entity] || []).map(function (o) { return o.value; });
+    if (allowedSorts.length && allowedSorts.indexOf(q.sort) === -1) {
+      var entityDef = QUERY_ENTITIES.find(function (e) { return e.id === q.entity; });
+      q.sort = (entityDef && entityDef.defaultSort) || allowedSorts[0];
+    }
     var result = DM.queryCatalog(state.catalog, state.manifest, {
       entity: q.entity,
       q: q.q,
