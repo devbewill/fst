@@ -289,7 +289,9 @@ local function RecordMobDrop(mobName, npcID, itemID, itemName, itemLink, quality
         return
     end
 
-    mobName = (mobName and mobName ~= "") and mobName or "Drop Vari"
+    if not mobName or mobName == "" then
+        return
+    end
     local mobEntry = zoneEntry.mobs[mobName]
     if not mobEntry then
         mobEntry = {
@@ -573,7 +575,12 @@ local function OnChatLoot(msg)
     end
 
     local fallbackName, fallbackNpcID = ResolveFallbackMob(now)
-    RecordMobDrop(fallbackName or "Drop Vari", fallbackNpcID, itemID, itemName, matchedLink, quality or 1, remainingQty)
+    if not fallbackName then
+        -- Nessun mob a cui attribuirlo: è raccolta (o pesca), già registrata
+        -- in gathering. Meglio perdere l'attribuzione che inventare un mob.
+        return
+    end
+    RecordMobDrop(fallbackName, fallbackNpcID, itemID, itemName, matchedLink, quality or 1, remainingQty)
     FST.NotifyChanged()
 end
 
