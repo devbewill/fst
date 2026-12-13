@@ -8,6 +8,8 @@
     "sync:push": "node scripts/sync-sessions.js --push",
     "sync:dry": "node scripts/sync-sessions.js --dry-run",
     "dev": "node scripts/dev-server.js",
+    "fixture": "node scripts/make-fixture.js",
+    "check:lua": "node scripts/check-lua-syntax.js",
     "install:auto": "bash scripts/install-automation.sh",
     "uninstall:auto": "bash scripts/uninstall-automation.sh"
   },
