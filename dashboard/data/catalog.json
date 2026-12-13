@@ -12,7 +12,7 @@
       "totalDuration": 2496,
       "totalGoldDelta": 21999,
       "totalKills": 23,
-      "totalDrops": 20,
+      "totalDrops": 12,
       "questsAccepted": 2,
       "questsCompleted": 2,
       "dungeonsCount": 0,
@@ -52,7 +52,7 @@
       "visits": 4,
       "kills": 33,
       "killsPerHour": 73.3,
-      "dropsCount": 22,
+      "dropsCount": 14,
       "sessionsCount": 4,
       "subZones": [
         "Angerfang Encampment",
@@ -190,7 +190,7 @@
       "name": "Maddened Rotclaw",
       "npcID": 271334,
       "totalKills": 3,
-      "totalDrops": 7,
+      "totalDrops": 3,
       "sessionsCount": 2,
       "zones": [
         "Wetlands"
@@ -200,15 +200,6 @@
         "Rog-WoW Forever"
       ],
       "drops": [
-        {
-          "key": "item:3356",
-          "itemID": 3356,
-          "itemName": "Kingsblood",
-          "icon": "inv_misc_herb_03",
-          "quality": 1,
-          "count": 4,
-          "dropRate": 133.3
-        },
         {
           "key": "item:3730",
           "itemID": 3730,
@@ -247,7 +238,7 @@
       "name": "Flamesnorting Whelp",
       "npcID": 1044,
       "totalKills": 2,
-      "totalDrops": 4,
+      "totalDrops": 0,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -255,26 +246,7 @@
       "characters": [
         "Rog-WoW Forever"
       ],
-      "drops": [
-        {
-          "key": "item:268416",
-          "itemID": 268416,
-          "itemName": "Uncommon Herb Seeds",
-          "icon": null,
-          "quality": 2,
-          "count": 1,
-          "dropRate": 50
-        },
-        {
-          "key": "item:785",
-          "itemID": 785,
-          "itemName": "Mageroyal",
-          "icon": "inv_jewelry_talisman_03",
-          "quality": 1,
-          "count": 3,
-          "dropRate": 150
-        }
-      ]
+      "drops": []
     },
     {
       "name": "Succubus Minion",
@@ -458,56 +430,6 @@
   ],
   "items": [
     {
-      "key": "item:268416",
-      "itemID": 268416,
-      "itemName": "Uncommon Herb Seeds",
-      "icon": null,
-      "quality": 2,
-      "totalCount": 1,
-      "bestDropRate": 50,
-      "sessionsCount": 1,
-      "zones": [
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Flamesnorting Whelp",
-          "npcID": 1044,
-          "count": 1,
-          "mobKills": 2,
-          "dropRate": 50
-        }
-      ]
-    },
-    {
-      "key": "item:3356",
-      "itemID": 3356,
-      "itemName": "Kingsblood",
-      "icon": "inv_misc_herb_03",
-      "quality": 1,
-      "totalCount": 4,
-      "bestDropRate": 133.3,
-      "sessionsCount": 1,
-      "zones": [
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Maddened Rotclaw",
-          "npcID": 271334,
-          "count": 4,
-          "mobKills": 3,
-          "dropRate": 133.3
-        }
-      ]
-    },
-    {
       "key": "item:2592",
       "itemID": 2592,
       "itemName": "Wool Cloth",
@@ -536,31 +458,6 @@
           "count": 2,
           "mobKills": 5,
           "dropRate": 40
-        }
-      ]
-    },
-    {
-      "key": "item:785",
-      "itemID": 785,
-      "itemName": "Mageroyal",
-      "icon": "inv_jewelry_talisman_03",
-      "quality": 1,
-      "totalCount": 3,
-      "bestDropRate": 150,
-      "sessionsCount": 1,
-      "zones": [
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Flamesnorting Whelp",
-          "npcID": 1044,
-          "count": 3,
-          "mobKills": 2,
-          "dropRate": 150
         }
       ]
     },
@@ -906,12 +803,12 @@
       "subclassID": 9,
       "category": "Erbe",
       "totalCount": 12,
-      "fromObject": 0,
+      "fromObject": 12,
       "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 2,
       "zones": [
-        "0"
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -926,12 +823,12 @@
       "subclassID": 7,
       "category": "Minerali",
       "totalCount": 8,
-      "fromObject": 0,
+      "fromObject": 8,
       "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 2,
       "zones": [
-        "0"
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -946,12 +843,12 @@
       "subclassID": 9,
       "category": "Erbe",
       "totalCount": 7,
-      "fromObject": 0,
+      "fromObject": 7,
       "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 2,
       "zones": [
-        "0"
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -966,12 +863,12 @@
       "subclassID": 7,
       "category": "Minerali",
       "totalCount": 5,
-      "fromObject": 0,
+      "fromObject": 5,
       "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 2,
       "zones": [
-        "0"
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -986,12 +883,12 @@
       "subclassID": 9,
       "category": "Erbe",
       "totalCount": 5,
-      "fromObject": 0,
+      "fromObject": 5,
       "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 1,
       "zones": [
-        "0"
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1007,11 +904,11 @@
       "category": "Stoffe",
       "totalCount": 4,
       "fromObject": 0,
-      "fromCreature": 0,
+      "fromCreature": 4,
       "fromNone": 0,
       "sessionsCount": 1,
       "zones": [
-        "0"
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1027,11 +924,11 @@
       "category": "Miscellanea",
       "totalCount": 3,
       "fromObject": 0,
-      "fromCreature": 0,
+      "fromCreature": 3,
       "fromNone": 0,
       "sessionsCount": 1,
       "zones": [
-        "0"
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1046,12 +943,12 @@
       "subclassID": 9,
       "category": "Erbe",
       "totalCount": 3,
-      "fromObject": 0,
+      "fromObject": 3,
       "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 1,
       "zones": [
-        "0"
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1066,12 +963,12 @@
       "subclassID": 9,
       "category": "Erbe",
       "totalCount": 2,
-      "fromObject": 0,
+      "fromObject": 2,
       "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 2,
       "zones": [
-        "0"
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1086,12 +983,12 @@
       "subclassID": 9,
       "category": "Erbe",
       "totalCount": 2,
-      "fromObject": 0,
+      "fromObject": 2,
       "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 1,
       "zones": [
-        "0"
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1107,11 +1004,11 @@
       "category": "Cibo e pesce",
       "totalCount": 1,
       "fromObject": 0,
-      "fromCreature": 0,
+      "fromCreature": 1,
       "fromNone": 0,
       "sessionsCount": 1,
       "zones": [
-        "0"
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1127,11 +1024,11 @@
       "category": "Oggetti quest",
       "totalCount": 1,
       "fromObject": 0,
-      "fromCreature": 0,
+      "fromCreature": 1,
       "fromNone": 0,
       "sessionsCount": 1,
       "zones": [
-        "0"
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1147,11 +1044,11 @@
       "category": "Oggetti quest",
       "totalCount": 1,
       "fromObject": 0,
-      "fromCreature": 0,
+      "fromCreature": 1,
       "fromNone": 0,
       "sessionsCount": 1,
       "zones": [
-        "0"
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1167,11 +1064,11 @@
       "category": "Consumabili",
       "totalCount": 1,
       "fromObject": 0,
-      "fromCreature": 0,
+      "fromCreature": 1,
       "fromNone": 0,
       "sessionsCount": 1,
       "zones": [
-        "0"
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1187,11 +1084,11 @@
       "category": "Consumabili",
       "totalCount": 1,
       "fromObject": 0,
-      "fromCreature": 0,
+      "fromCreature": 1,
       "fromNone": 0,
       "sessionsCount": 1,
       "zones": [
-        "0"
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"

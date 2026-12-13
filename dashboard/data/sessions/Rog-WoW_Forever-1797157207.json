@@ -178,11 +178,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 7,
-      "fromObject": 0,
+      "fromObject": 7,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -194,11 +194,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 5,
-      "fromObject": 0,
+      "fromObject": 5,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -210,11 +210,11 @@
       "subclassID": 7,
       "category": "Minerali",
       "count": 5,
-      "fromObject": 0,
+      "fromObject": 5,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -226,11 +226,11 @@
       "subclassID": 7,
       "category": "Minerali",
       "count": 3,
-      "fromObject": 0,
+      "fromObject": 3,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -243,10 +243,10 @@
       "category": "Miscellanea",
       "count": 3,
       "fromObject": 0,
-      "fromCreature": 0,
+      "fromCreature": 3,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -258,11 +258,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 3,
-      "fromObject": 0,
+      "fromObject": 3,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -274,11 +274,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 2,
-      "fromObject": 0,
+      "fromObject": 2,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -290,11 +290,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 1,
-      "fromObject": 0,
+      "fromObject": 1,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -307,10 +307,10 @@
       "category": "Oggetti quest",
       "count": 1,
       "fromObject": 0,
-      "fromCreature": 0,
+      "fromCreature": 1,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -323,10 +323,10 @@
       "category": "Consumabili",
       "count": 1,
       "fromObject": 0,
-      "fromCreature": 0,
+      "fromCreature": 1,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     }
   ],

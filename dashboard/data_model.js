@@ -96,9 +96,28 @@
       if (!g || typeof g !== "object") return;
       var itemName = g.itemName || g.name;
       if (!itemName) return;
-      var src = g.src && typeof g.src === "object" ? g.src : {};
-      var zones = g.zones && typeof g.zones === "object" ? Object.keys(g.zones).sort() : [];
-      var count = Number(g.count) || 0;
+
+      // Idempotenza: il sync rilegge i JSON già normalizzati, quindi i campi
+      // from* devono valere anche senza `src` (altrimenti il secondo passaggio
+      // li azzera e trasforma le zone in ["0"]).
+      var fromObject = Number(g.fromObject) || 0;
+      var fromCreature = Number(g.fromCreature) || 0;
+      var fromNone = Number(g.fromNone) || 0;
+      if (g.src && typeof g.src === "object" && !Array.isArray(g.src)) {
+        fromObject = Number(g.src.object) || fromObject;
+        fromCreature = Number(g.src.creature) || fromCreature;
+        fromNone = Number(g.src.none) || fromNone;
+      }
+
+      var zones = [];
+      if (Array.isArray(g.zones)) {
+        zones = g.zones
+          .filter(function (z) { return typeof z === "string" && !/^\d+$/.test(z); })
+          .sort();
+      } else if (g.zones && typeof g.zones === "object") {
+        zones = Object.keys(g.zones).filter(function (z) { return !/^\d+$/.test(z); }).sort();
+      }
+
       out.push({
         key: g.itemID ? "item:" + g.itemID : "name:" + String(itemName).toLowerCase(),
         itemID: Number(g.itemID) || null,
@@ -107,10 +126,10 @@
         classID: g.classID != null ? Number(g.classID) : null,
         subclassID: g.subclassID != null ? Number(g.subclassID) : null,
         category: materialCategory(g.classID, g.subclassID),
-        count: count,
-        fromObject: Number(src.object) || 0,
-        fromCreature: Number(src.creature) || 0,
-        fromNone: Number(src.none) || 0,
+        count: Number(g.count) || 0,
+        fromObject: fromObject,
+        fromCreature: fromCreature,
+        fromNone: fromNone,
         zones: zones,
       });
     });

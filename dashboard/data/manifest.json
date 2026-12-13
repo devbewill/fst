@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T10:47:07.091Z",
-  "contentHash": "c54da35dc40ea23a",
+  "updatedAt": "2026-12-13T10:52:34.190Z",
+  "contentHash": "8be4160d9c029db0",
   "totals": {
     "sessions": 5,
     "characters": 2,
@@ -10,9 +10,9 @@
     "goldPerHour": 24649,
     "zones": 2,
     "mobs": 16,
-    "items": 11,
+    "items": 8,
     "kills": 33,
-    "drops": 22,
+    "drops": 14,
     "questsAccepted": 2,
     "questsCompleted": 3,
     "dungeons": 0
@@ -84,7 +84,7 @@
       ],
       "totals": {
         "kills": 21,
-        "drops": 15,
+        "drops": 7,
         "questsAccepted": 0,
         "questsCompleted": 0,
         "dungeons": 0

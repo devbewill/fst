@@ -95,22 +95,7 @@
           "name": "Flamesnorting Whelp",
           "npcID": 1044,
           "kills": 2,
-          "drops": [
-            {
-              "itemID": 268416,
-              "itemName": "Uncommon Herb Seeds",
-              "icon": null,
-              "quality": 2,
-              "count": 1
-            },
-            {
-              "itemID": 785,
-              "itemName": "Mageroyal",
-              "icon": "inv_jewelry_talisman_03",
-              "quality": 1,
-              "count": 3
-            }
-          ]
+          "drops": []
         },
         {
           "name": "Succubus Minion",
@@ -129,13 +114,6 @@
           "npcID": 271334,
           "kills": 1,
           "drops": [
-            {
-              "itemID": 3356,
-              "itemName": "Kingsblood",
-              "icon": "inv_misc_herb_03",
-              "quality": 1,
-              "count": 4
-            },
             {
               "itemID": 3730,
               "itemName": "Big Bear Meat",
@@ -223,11 +201,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 5,
-      "fromObject": 0,
+      "fromObject": 5,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -239,11 +217,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 5,
-      "fromObject": 0,
+      "fromObject": 5,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -256,10 +234,10 @@
       "category": "Stoffe",
       "count": 4,
       "fromObject": 0,
-      "fromCreature": 0,
+      "fromCreature": 4,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -271,11 +249,11 @@
       "subclassID": 7,
       "category": "Minerali",
       "count": 3,
-      "fromObject": 0,
+      "fromObject": 3,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -287,11 +265,11 @@
       "subclassID": 7,
       "category": "Minerali",
       "count": 2,
-      "fromObject": 0,
+      "fromObject": 2,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -303,11 +281,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 2,
-      "fromObject": 0,
+      "fromObject": 2,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -320,10 +298,10 @@
       "category": "Cibo e pesce",
       "count": 1,
       "fromObject": 0,
-      "fromCreature": 0,
+      "fromCreature": 1,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -335,11 +313,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 1,
-      "fromObject": 0,
+      "fromObject": 1,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -352,10 +330,10 @@
       "category": "Oggetti quest",
       "count": 1,
       "fromObject": 0,
-      "fromCreature": 0,
+      "fromCreature": 1,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     },
     {
@@ -368,16 +346,16 @@
       "category": "Consumabili",
       "count": 1,
       "fromObject": 0,
-      "fromCreature": 0,
+      "fromCreature": 1,
       "fromNone": 0,
       "zones": [
-        "0"
+        "Wetlands"
       ]
     }
   ],
   "totals": {
     "kills": 21,
-    "drops": 15,
+    "drops": 7,
     "questsAccepted": 0,
     "questsCompleted": 0,
     "dungeons": 0
