@@ -119,6 +119,7 @@
           "icon": "inv_fabric_wool_01",
           "quality": 1,
           "count": 2,
+          "vendor": null,
           "dropRate": 40
         },
         {
@@ -128,6 +129,7 @@
           "icon": null,
           "quality": 1,
           "count": 1,
+          "vendor": null,
           "dropRate": 20
         }
       ]
@@ -166,6 +168,7 @@
           "icon": "inv_fabric_wool_01",
           "quality": 1,
           "count": 2,
+          "vendor": null,
           "dropRate": 50
         }
       ]
@@ -191,6 +194,7 @@
           "icon": "inv_misc_food_14",
           "quality": 1,
           "count": 2,
+          "vendor": null,
           "dropRate": 66.7
         },
         {
@@ -200,6 +204,7 @@
           "icon": "inv_misc_pelt_bear_ruin_05",
           "quality": 1,
           "count": 1,
+          "vendor": null,
           "dropRate": 33.3
         }
       ]
@@ -294,6 +299,7 @@
           "icon": "inv_misc_ear_human_01",
           "quality": 1,
           "count": 1,
+          "vendor": null,
           "dropRate": 100
         }
       ]
@@ -360,6 +366,7 @@
           "icon": null,
           "quality": 1,
           "count": 1,
+          "vendor": null,
           "dropRate": 100
         }
       ]
@@ -384,6 +391,7 @@
           "icon": null,
           "quality": 1,
           "count": 1,
+          "vendor": null,
           "dropRate": 100
         },
         {
@@ -393,6 +401,7 @@
           "icon": "inv_stone_13",
           "quality": 0,
           "count": 3,
+          "vendor": null,
           "dropRate": 300
         }
       ]
@@ -791,6 +800,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "sessionsCount": 2,
       "zones": [
         "Wetlands"
@@ -812,6 +822,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "sessionsCount": 2,
       "zones": [
         "Wetlands"
@@ -833,6 +844,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "sessionsCount": 2,
       "zones": [
         "Wetlands"
@@ -854,6 +866,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "sessionsCount": 2,
       "zones": [
         "Wetlands"
@@ -875,6 +888,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -896,6 +910,7 @@
       "fromCreature": 4,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -917,6 +932,7 @@
       "fromCreature": 3,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -938,6 +954,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -959,6 +976,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "sessionsCount": 2,
       "zones": [
         "Wetlands"
@@ -980,6 +998,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -1001,6 +1020,7 @@
       "fromCreature": 1,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -1022,6 +1042,7 @@
       "fromCreature": 1,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -1043,6 +1064,7 @@
       "fromCreature": 1,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -1064,6 +1086,7 @@
       "fromCreature": 1,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -1085,6 +1108,7 @@
       "fromCreature": 1,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"

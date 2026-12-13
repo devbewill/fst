@@ -1,0 +1,100 @@
+{
+  "source": "umbralmarket",
+  "credit": "Data by Umbral Market",
+  "home": "https://umbralmarket.com/forever",
+  "region": "eu",
+  "set": "B",
+  "faction": "alliance",
+  "house": 111,
+  "res": "1d",
+  "ts": 1797170400,
+  "fetchedAt": "2026-12-13T14:22:33.168Z",
+  "attribution": "Required: wherever these prices are shown, show a visible link \"Data by Umbral Market\" to https://umbralmarket.com/forever (HTML: <a href=\"https://umbralmarket.com/forever\">Data by Umbral Market</a>). Free to use on that condition.",
+  "terms": "https://umbralmarket.com/forever/developers#terms",
+  "items": {
+    "785": {
+      "minp": 50,
+      "mkt": 80,
+      "med": 95,
+      "qty": 8198
+    },
+    "2453": {
+      "minp": 50,
+      "mkt": 101,
+      "med": 115,
+      "qty": 2499
+    },
+    "2592": {
+      "minp": 100,
+      "mkt": 129,
+      "med": 137,
+      "qty": 22032
+    },
+    "2771": {
+      "minp": 150,
+      "mkt": 205,
+      "med": 246,
+      "qty": 3165
+    },
+    "2836": {
+      "minp": 50,
+      "mkt": 95,
+      "med": 102,
+      "qty": 4363
+    },
+    "3355": {
+      "minp": 106,
+      "mkt": 141,
+      "med": 200,
+      "qty": 3460
+    },
+    "3356": {
+      "minp": 235,
+      "mkt": 323,
+      "med": 359,
+      "qty": 3903
+    },
+    "3357": {
+      "minp": 276,
+      "mkt": 342,
+      "med": 412,
+      "qty": 4060
+    },
+    "3730": {
+      "minp": 47,
+      "mkt": 285,
+      "med": 374,
+      "qty": 1666
+    },
+    "4553": {
+      "minp": 405,
+      "mkt": 410,
+      "med": 411,
+      "qty": 179
+    },
+    "11407": {
+      "minp": 150,
+      "mkt": 388,
+      "med": 450,
+      "qty": 941
+    },
+    "248686": {
+      "minp": 3099,
+      "mkt": 3945,
+      "med": 4722,
+      "qty": 524
+    },
+    "248691": {
+      "minp": 1,
+      "mkt": 7,
+      "med": 23,
+      "qty": 4224
+    },
+    "268416": {
+      "minp": 24,
+      "mkt": 29,
+      "med": 53,
+      "qty": 819
+    }
+  }
+}

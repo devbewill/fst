@@ -133,6 +133,7 @@
         fromCreature: fromCreature,
         fromNone: fromNone,
         fromCraft: fromCraft,
+        vendor: g.vendorPrice != null ? Number(g.vendorPrice) : null,
         zones: zones,
       });
     });
@@ -200,6 +201,7 @@
               icon: d.icon || null,
               quality: Number(d.quality != null ? d.quality : 1),
               count: count,
+              vendor: d.vendorPrice != null ? Number(d.vendorPrice) : null,
             };
           });
           dropsList.sort(function (a, b) {
@@ -229,6 +231,7 @@
               icon: d.icon || null,
               quality: Number(d.quality != null ? d.quality : 1),
               count: count,
+              vendor: d.vendorPrice != null ? Number(d.vendorPrice) : null,
             };
           });
           dropsList.sort(function (a, b) {
@@ -663,6 +666,7 @@
           icon: d.icon || null,
           quality: d.quality,
           count: d.count,
+          vendor: d.vendor != null ? d.vendor : null,
           dropRate: m.totalKills > 0 ? Math.round((d.count / m.totalKills) * 1000) / 10 : 0,
         };
       }).sort(function (a, b) {
@@ -794,6 +798,7 @@
             fromCreature: 0,
             fromNone: 0,
             fromCraft: 0,
+            vendor: null,
             zonesSet: {},
             charsSet: {},
             sessionsCount: 0,
@@ -805,6 +810,7 @@
         e.fromCreature += g.fromCreature || 0;
         e.fromNone += g.fromNone || 0;
         e.fromCraft += g.fromCraft || 0;
+        if (e.vendor == null && g.vendor != null) e.vendor = g.vendor;
         if ((g.quality || 0) > e.quality) e.quality = g.quality;
         if (!e.category && g.category) e.category = g.category;
         e.charsSet[charFull] = true;
@@ -838,6 +844,7 @@
         fromCreature: g.fromCreature,
         fromNone: g.fromNone,
         fromCraft: g.fromCraft,
+        vendor: g.vendor,
         sessionsCount: g.sessionsCount,
         zones: Object.keys(g.zonesSet).sort(),
         characters: Object.keys(g.charsSet).sort(),

@@ -123,6 +123,34 @@
   // Formatting Helpers
   // -------------------------------------------------------------------------
 
+  // Prezzi: asta in rame dalla casa del personaggio (data/prices.json, Umbral
+  // Market), vendor dal client (sellPrice salvato dall'addon).
+  function fmtCoin(copper) {
+    var v = Math.round(Number(copper) || 0);
+    var g = Math.floor(v / 10000);
+    var s = Math.floor((v % 10000) / 100);
+    var c = v % 100;
+    if (g > 0) return g + "g" + (s > 0 ? " " + s + "s" : "");
+    if (s > 0) return s + "s" + (c > 0 ? " " + c + "c" : "");
+    return c + "c";
+  }
+
+  function auctionPrice(itemID) {
+    if (!state.prices || !state.prices.items || !itemID) return null;
+    var p = state.prices.items[String(itemID)];
+    return p && p.mkt != null ? p : null;
+  }
+
+  // Badge compatto per i drop: "x3 · a 3,23 s · v 12 c".
+  function priceNoteHtml(itemID, vendor) {
+    var p = auctionPrice(itemID);
+    var parts = [];
+    if (p) parts.push("a " + fmtCoin(p.mkt));
+    if (vendor != null) parts.push("v " + fmtCoin(vendor));
+    if (parts.length === 0) return "";
+    return ' · <span style="color:var(--text-dim);font-size:11px">' + parts.join(" · ") + "</span>";
+  }
+
   function escapeHtml(str) {
     return String(str == null ? "" : str)
       .replace(/&/g, "&amp;")
@@ -298,11 +326,14 @@
       var resArr = await Promise.all([
         fetch("data/manifest.json?" + bust, { cache: "no-store" }),
         fetch("data/catalog.json?" + bust, { cache: "no-store" }),
+        fetch("data/prices.json?" + bust, { cache: "no-store" }).catch(function () { return null; }),
       ]);
       if (!resArr[0].ok || !resArr[1].ok) return false;
 
       var manifest = await resArr[0].json();
       var catalog = await resArr[1].json();
+      // I prezzi sono opzionali: se il file manca la dashboard mostra "—".
+      state.prices = resArr[2] && resArr[2].ok ? await resArr[2].json() : null;
       var sessions = Array.isArray(manifest.sessions) ? manifest.sessions : [];
 
       if (sessions.length === 0 && silentIfEmpty) {
@@ -616,12 +647,12 @@
       "skill:356": { name: "Fishing", id: 356, rankStart: 1, rankEnd: 5, max: 75 },
     };
     demoOlder.gathering = {
-      "item:2447": { itemID: 2447, itemName: "Peacebloom", quality: 1, classID: 7, subclassID: 9, count: 16, src: { object: 16 }, zones: { "Loch Modan": 16 } },
-      "item:2770": { itemID: 2770, itemName: "Copper Ore", quality: 1, classID: 7, subclassID: 7, count: 22, src: { object: 22 }, zones: { "Loch Modan": 22 } },
-      "item:2318": { itemID: 2318, itemName: "Light Leather", quality: 1, classID: 7, subclassID: 6, count: 14, src: { creature: 14 }, zones: { "Loch Modan": 14 } },
-      "item:6291": { itemID: 6291, itemName: "Raw Brilliant Smallfish", quality: 1, classID: 7, subclassID: 8, count: 4, src: { none: 4 }, zones: { "Loch Modan": 4 } },
-      "item:2840": { itemID: 2840, itemName: "Copper Bar", quality: 1, classID: 7, subclassID: 7, count: 6, src: { craft: 6 }, zones: { "Loch Modan": 6 } },
-      "item:3630": { itemID: 3630, itemName: "Kobold Candle", quality: 1, classID: 12, subclassID: 0, count: 5, src: { creature: 5 }, zones: { "Loch Modan": 5 } },
+      "item:2447": { itemID: 2447, itemName: "Peacebloom", quality: 1, classID: 7, subclassID: 9, vendorPrice: 2, count: 16, src: { object: 16 }, zones: { "Loch Modan": 16 } },
+      "item:2770": { itemID: 2770, itemName: "Copper Ore", quality: 1, classID: 7, subclassID: 7, vendorPrice: 2, count: 22, src: { object: 22 }, zones: { "Loch Modan": 22 } },
+      "item:2318": { itemID: 2318, itemName: "Light Leather", quality: 1, classID: 7, subclassID: 6, vendorPrice: 5, count: 14, src: { creature: 14 }, zones: { "Loch Modan": 14 } },
+      "item:6291": { itemID: 6291, itemName: "Raw Brilliant Smallfish", quality: 1, classID: 7, subclassID: 8, vendorPrice: 1, count: 4, src: { none: 4 }, zones: { "Loch Modan": 4 } },
+      "item:2840": { itemID: 2840, itemName: "Copper Bar", quality: 1, classID: 7, subclassID: 7, vendorPrice: 10, count: 6, src: { craft: 6 }, zones: { "Loch Modan": 6 } },
+      "item:3630": { itemID: 3630, itemName: "Kobold Candle", quality: 1, classID: 12, subclassID: 0, vendorPrice: 0, count: 5, src: { creature: 5 }, zones: { "Loch Modan": 5 } },
     };
 
     demoNewer.skills = {
@@ -632,14 +663,14 @@
       "skill:356": { name: "Fishing", id: 356, rankStart: 5, rankEnd: 9, max: 75 },
     };
     demoNewer.gathering = {
-      "item:2447": { itemID: 2447, itemName: "Peacebloom", quality: 1, classID: 7, subclassID: 9, count: 12, src: { object: 11, none: 1 }, zones: { Westfall: 12 } },
-      "item:765": { itemID: 765, itemName: "Silverleaf", quality: 1, classID: 7, subclassID: 9, count: 9, src: { object: 9 }, zones: { Westfall: 9 } },
-      "item:2771": { itemID: 2771, itemName: "Tin Ore", quality: 1, classID: 7, subclassID: 7, count: 9, src: { object: 9 }, zones: { "Loch Modan": 9 } },
-      "item:2589": { itemID: 2589, itemName: "Linen Cloth", quality: 1, classID: 7, subclassID: 5, count: 31, src: { creature: 31 }, zones: { Westfall: 31 } },
-      "item:2997": { itemID: 2997, itemName: "Bolt of Linen Cloth", quality: 1, classID: 7, subclassID: 5, count: 4, src: { craft: 4 }, zones: { Westfall: 4 } },
-      "item:3632": { itemID: 3632, itemName: "Defias Bandana", quality: 1, classID: 12, subclassID: 0, count: 7, src: { creature: 7 }, zones: { Westfall: 7 } },
-      "item:2318": { itemID: 2318, itemName: "Light Leather", quality: 1, classID: 7, subclassID: 6, count: 8, src: { creature: 8 }, zones: { Westfall: 8 } },
-      "item:6291": { itemID: 6291, itemName: "Raw Brilliant Smallfish", quality: 1, classID: 7, subclassID: 8, count: 7, src: { none: 7 }, zones: { Westfall: 7 } },
+      "item:2447": { itemID: 2447, itemName: "Peacebloom", quality: 1, classID: 7, subclassID: 9, vendorPrice: 2, count: 12, src: { object: 11, none: 1 }, zones: { Westfall: 12 } },
+      "item:765": { itemID: 765, itemName: "Silverleaf", quality: 1, classID: 7, subclassID: 9, vendorPrice: 2, count: 9, src: { object: 9 }, zones: { Westfall: 9 } },
+      "item:2771": { itemID: 2771, itemName: "Tin Ore", quality: 1, classID: 7, subclassID: 7, vendorPrice: 5, count: 9, src: { object: 9 }, zones: { "Loch Modan": 9 } },
+      "item:2589": { itemID: 2589, itemName: "Linen Cloth", quality: 1, classID: 7, subclassID: 5, vendorPrice: 6, count: 31, src: { creature: 31 }, zones: { Westfall: 31 } },
+      "item:2997": { itemID: 2997, itemName: "Bolt of Linen Cloth", quality: 1, classID: 7, subclassID: 5, vendorPrice: 12, count: 4, src: { craft: 4 }, zones: { Westfall: 4 } },
+      "item:3632": { itemID: 3632, itemName: "Defias Bandana", quality: 1, classID: 12, subclassID: 0, vendorPrice: 0, count: 7, src: { creature: 7 }, zones: { Westfall: 7 } },
+      "item:2318": { itemID: 2318, itemName: "Light Leather", quality: 1, classID: 7, subclassID: 6, vendorPrice: 5, count: 8, src: { creature: 8 }, zones: { Westfall: 8 } },
+      "item:6291": { itemID: 6291, itemName: "Raw Brilliant Smallfish", quality: 1, classID: 7, subclassID: 8, vendorPrice: 1, count: 7, src: { none: 7 }, zones: { Westfall: 7 } },
     };
 
     var normalized = demoSessions.map(function (s) { return DM.normalizeSession(s, false); });
@@ -918,15 +949,18 @@
       if (list.length === 0) {
         body = '<p style="color:var(--text-dim);font-size:13px;margin:6px 0 0">Nessuna voce.</p>';
       } else {
-        body = '<table class="table" style="margin-top:6px"><thead><tr><th>Oggetto</th><th>Categoria</th><th>Qta</th>' +
+        body = '<table class="table" style="margin-top:6px"><thead><tr><th>Oggetto</th><th>Categoria</th><th>Qta</th><th>Asta</th><th>Vendor</th>' +
           (opts.showZones ? "<th>Zone</th>" : "") +
           "</tr></thead><tbody>" +
           list.slice(0, limit).map(function (r) {
             var g = r.item;
+            var pr = auctionPrice(g.itemID);
             return "<tr>" +
               '<td><strong class="q-' + (g.quality || 1) + '">' + escapeHtml(g.itemName) + "</strong></td>" +
               '<td style="font-size:12px">' + escapeHtml(g.category || "—") + "</td>" +
               '<td><strong style="color:var(--ink)">x' + r.qty + "</strong></td>" +
+              '<td style="font-size:12px;white-space:nowrap">' + (pr ? "<strong>" + fmtCoin(pr.mkt) + "</strong>" : '<span style="color:var(--text-dim)">—</span>') + "</td>" +
+              '<td style="font-size:12px;white-space:nowrap;color:var(--text-muted)">' + (g.vendor != null ? fmtCoin(g.vendor) : '<span style="color:var(--text-dim)">—</span>') + "</td>" +
               (opts.showZones ? '<td style="color:var(--text-muted);font-size:12px">' + escapeHtml((g.zones || []).join(", ")) + "</td>" : "") +
             "</tr>";
           }).join("") + "</tbody></table>" +
@@ -1124,7 +1158,7 @@
 
     if (entity === "items") {
       return (
-        '<table class="table"><thead><tr><th>Oggetto</th><th>Qta</th><th>Drop Rate Max</th><th>Droppato da</th><th>Zone</th></tr></thead><tbody>' +
+        '<table class="table"><thead><tr><th>Oggetto</th><th>Qta</th><th>Asta</th><th>Vendor</th><th>Drop Rate Max</th><th>Droppato da</th><th>Zone</th></tr></thead><tbody>' +
         rows.map(function (it) {
           var srcHtml = (it.sources || []).slice(0, 4).map(function (s) {
             return '<span class="pill">' + escapeHtml(s.mobName) + " · x" + s.count + " (" + s.dropRate + "%)</span>";
@@ -1138,6 +1172,8 @@
                   (it.itemID ? " · #" + it.itemID : "") + "</div></div>" +
               "</div></td>" +
               '<td><strong style="color:var(--ink)">x' + it.totalCount + "</strong></td>" +
+              '<td style="font-size:12px;white-space:nowrap">' + (auctionPrice(it.itemID) ? "<strong>" + fmtCoin(auctionPrice(it.itemID).mkt) + "</strong>" : '<span style="color:var(--text-dim)">—</span>') + "</td>" +
+              '<td style="font-size:12px;white-space:nowrap;color:var(--text-muted)">' + (it.vendor != null ? fmtCoin(it.vendor) : '<span style="color:var(--text-dim)">—</span>') + "</td>" +
               "<td>" + it.bestDropRate + "%</td>" +
               '<td><div class="drop-list">' + (srcHtml || "—") + "</div></td>" +
               '<td style="color:var(--text-muted);font-size:12px">' + escapeHtml((it.zones || []).join(", ")) + "</td>" +
@@ -1160,7 +1196,8 @@
                 return '<span class="drop-badge q-' + d.quality + '">' +
                   renderItemIconHtml(d.icon, d.quality, false) +
                   "<span>" + escapeHtml(d.itemName) + " <strong>x" + d.count + "</strong>" +
-                  '<span style="color:var(--text-dim);font-size:11px"> (' + d.dropRate + "%)</span></span></span>";
+                  '<span style="color:var(--text-dim);font-size:11px"> (' + d.dropRate + "%)</span>" +
+                  priceNoteHtml(d.itemID, d.vendor) + "</span></span>";
               }).join("") + "</div>";
           return (
             "<tr>" +
@@ -1595,7 +1632,8 @@
                     return '<span class="drop-badge q-' + d.quality + '">' +
                       renderItemIconHtml(d.icon, d.quality, false) +
                       "<span>" + escapeHtml(d.itemName) + " <strong>x" + d.count + "</strong>" +
-                      '<span style="color:var(--text-dim);font-size:11px">' + rate + "</span></span></span>";
+                      '<span style="color:var(--text-dim);font-size:11px">' + rate + "</span>" +
+                      priceNoteHtml(d.itemID, d.vendor) + "</span></span>";
                   }).join("") + "</div>";
 
               return (
@@ -1655,6 +1693,7 @@
       "</div>" +
       '<div class="panel">' +
         '<div class="panel-title"><span>Mob Uccisi &amp; Drop per Zona</span></div>' +
+        '<p style="color:var(--text-dim);font-size:11px;margin:-4px 0 8px">a = prezzo all\'asta · v = prezzo al vendor</p>' +
         '<div class="filter-row">' + qualityBtns + "</div>" +
         (zoneCardsHtml || '<p style="color:var(--text-muted)">Nessun dato registrato.</p>') +
       "</div>" +

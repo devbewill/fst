@@ -12,6 +12,7 @@
     "stamp": "node scripts/stamp-build.js",
     "check:lua": "node scripts/check-lua-syntax.js",
     "check:model": "node scripts/check-model.js",
+    "prices": "node scripts/fetch-prices.js",
     "install:auto": "bash scripts/install-automation.sh",
     "uninstall:auto": "bash scripts/uninstall-automation.sh"
   },

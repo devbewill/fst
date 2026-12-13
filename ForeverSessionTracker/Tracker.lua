@@ -318,6 +318,7 @@ local function RecordMobDrop(mobName, npcID, itemID, itemName, itemLink, quality
             itemLink = itemLink,
             quality = quality or 1,
             count = 0,
+            vendorPrice = FST.GetItemSellPrice(itemLink, itemID),
         }
         mobEntry.drops[dropKey] = dropEntry
     else
@@ -327,6 +328,9 @@ local function RecordMobDrop(mobName, npcID, itemID, itemName, itemLink, quality
         if quality and (not dropEntry.quality or dropEntry.quality < quality) then
             dropEntry.quality = quality
         end
+    end
+    if dropEntry.vendorPrice == nil then
+        dropEntry.vendorPrice = FST.GetItemSellPrice(itemLink, itemID)
     end
 
     dropEntry.count = (dropEntry.count or 0) + qty
@@ -415,6 +419,7 @@ local function RecordGathering(srcKind, itemID, itemName, quality, classID, subc
             count = 0,
             src = {},
             zones = {},
+            vendorPrice = FST.GetItemSellPrice(nil, itemID),
         }
         session.gathering[key] = entry
     end
@@ -428,6 +433,9 @@ local function RecordGathering(srcKind, itemID, itemName, quality, classID, subc
     end
     if classID and not entry.classID then entry.classID = classID end
     if subclassID and not entry.subclassID then entry.subclassID = subclassID end
+    if entry.vendorPrice == nil then
+        entry.vendorPrice = FST.GetItemSellPrice(nil, itemID)
+    end
 
     local srcKey = srcKind or "none"
     entry.src[srcKey] = (entry.src[srcKey] or 0) + qty

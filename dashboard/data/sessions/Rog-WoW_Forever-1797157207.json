@@ -48,7 +48,8 @@
               "itemName": "Waylaid Crate: Journeyman Herbs",
               "icon": null,
               "quality": 1,
-              "count": 1
+              "count": 1,
+              "vendor": null
             }
           ]
         },
@@ -62,14 +63,16 @@
               "itemName": "Heart of Golm",
               "icon": null,
               "quality": 1,
-              "count": 1
+              "count": 1,
+              "vendor": null
             },
             {
               "itemID": 4553,
               "itemName": "Jagged Piece of Stone",
               "icon": "inv_stone_13",
               "quality": 0,
-              "count": 3
+              "count": 3,
+              "vendor": null
             }
           ]
         }
@@ -172,6 +175,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -189,6 +193,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -206,6 +211,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -223,6 +229,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -240,6 +247,7 @@
       "fromCreature": 3,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -257,6 +265,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -274,6 +283,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -291,6 +301,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -308,6 +319,7 @@
       "fromCreature": 1,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -325,6 +337,7 @@
       "fromCreature": 1,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]

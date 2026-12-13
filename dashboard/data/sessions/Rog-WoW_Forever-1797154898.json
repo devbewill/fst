@@ -50,14 +50,16 @@
               "itemName": "Wool Cloth",
               "icon": "inv_fabric_wool_01",
               "quality": 1,
-              "count": 2
+              "count": 2,
+              "vendor": null
             },
             {
               "itemID": 248691,
               "itemName": "Waylaid Crate: Flowering Expert Herbs",
               "icon": null,
               "quality": 1,
-              "count": 1
+              "count": 1,
+              "vendor": null
             }
           ]
         },
@@ -77,7 +79,8 @@
               "itemName": "Wool Cloth",
               "icon": "inv_fabric_wool_01",
               "quality": 1,
-              "count": 2
+              "count": 2,
+              "vendor": null
             }
           ]
         },
@@ -109,14 +112,16 @@
               "itemName": "Big Bear Meat",
               "icon": "inv_misc_food_14",
               "quality": 1,
-              "count": 1
+              "count": 1,
+              "vendor": null
             },
             {
               "itemID": 11407,
               "itemName": "Torn Bear Pelt",
               "icon": "inv_misc_pelt_bear_ruin_05",
               "quality": 1,
-              "count": 1
+              "count": 1,
+              "vendor": null
             }
           ]
         },
@@ -195,6 +200,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -212,6 +218,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -229,6 +236,7 @@
       "fromCreature": 4,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -246,6 +254,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -263,6 +272,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -280,6 +290,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -297,6 +308,7 @@
       "fromCreature": 1,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -314,6 +326,7 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -331,6 +344,7 @@
       "fromCreature": 1,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]
@@ -348,6 +362,7 @@
       "fromCreature": 1,
       "fromNone": 0,
       "fromCraft": 0,
+      "vendor": null,
       "zones": [
         "Wetlands"
       ]

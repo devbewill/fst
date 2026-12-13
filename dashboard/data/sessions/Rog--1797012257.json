@@ -52,7 +52,8 @@
               "itemName": "Big Bear Meat",
               "icon": "inv_misc_food_14",
               "quality": 1,
-              "count": 1
+              "count": 1,
+              "vendor": null
             }
           ]
         },
@@ -72,7 +73,8 @@
               "itemName": "Ear of Balgaras",
               "icon": "inv_misc_ear_human_01",
               "quality": 1,
-              "count": 1
+              "count": 1,
+              "vendor": null
             }
           ]
         },

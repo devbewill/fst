@@ -17,6 +17,33 @@ FST.MAX_ARCHIVED_SESSIONS = 5
 -- Secret-value & cross-version API safety helpers (WoW Forever / 12.0+ / 16001)
 -- ---------------------------------------------------------------------------
 
+-- Prezzo di vendita al vendor di un oggetto, in rame. Nil se il client non ha
+-- ancora in cache la voce (capita al primo avvio): il chiamante lascia il campo
+-- vuoto invece di salvare uno zero che sembrerebbe "vale niente".
+function FST.GetItemSellPrice(itemLink, itemID)
+    local link = itemLink
+    if (not link or link == "") and itemID then
+        link = "item:" .. tostring(itemID)
+    end
+    if not link or type(GetItemInfo) ~= "function" then
+        return nil
+    end
+    -- SafeCall tronca a 10 valori: sellPrice è l'11°, quindi pcall diretto.
+    local ok, name, _, _, _, _, _, _, _, _, _, sellPrice = pcall(GetItemInfo, link)
+    if not ok then
+        return nil
+    end
+    name = FST.SafeValue(name)
+    if not name then
+        return nil
+    end
+    sellPrice = FST.SafeValue(sellPrice)
+    if type(sellPrice) ~= "number" then
+        return nil
+    end
+    return sellPrice
+end
+
 function FST.SafeValue(val)
     if val == nil then
         return nil

@@ -1,3 +1,12 @@
+.app-footer {
+  padding: 14px 24px 26px;
+  color: var(--text-dim);
+  font-size: 11px;
+  border-top: 1px solid var(--border);
+  margin-top: 18px;
+}
+.app-footer a { color: var(--text-muted); }
+
 :root {
   --paper: #ededed;
   --paper-2: #fafafa;
