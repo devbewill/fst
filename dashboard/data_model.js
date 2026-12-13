@@ -103,10 +103,12 @@
       var fromObject = Number(g.fromObject) || 0;
       var fromCreature = Number(g.fromCreature) || 0;
       var fromNone = Number(g.fromNone) || 0;
+      var fromCraft = Number(g.fromCraft) || 0;
       if (g.src && typeof g.src === "object" && !Array.isArray(g.src)) {
         fromObject = Number(g.src.object) || fromObject;
         fromCreature = Number(g.src.creature) || fromCreature;
         fromNone = Number(g.src.none) || fromNone;
+        fromCraft = Number(g.src.craft) || fromCraft;
       }
 
       var zones = [];
@@ -130,6 +132,7 @@
         fromObject: fromObject,
         fromCreature: fromCreature,
         fromNone: fromNone,
+        fromCraft: fromCraft,
         zones: zones,
       });
     });
@@ -145,6 +148,19 @@
       .replace(/^_+|_+$/g, "");
     if (!safe) safe = "session";
     return safe + ".json";
+  }
+
+  // Continenti e mappe di primo livello: il client li manda come zona al
+  // passaggio di mappa ("Eastern Kingdoms" invece di "Wetlands").
+  var CONTINENT_NAMES = {
+    "eastern kingdoms": 1, "kalimdor": 1, "azeroth": 1, "regni orientali": 1,
+    "regni dell'est": 1, "northrend": 1, "outland": 1, "pandaria": 1,
+    "broken isles": 1, "zandalar": 1, "kul tiras": 1, "dragon isles": 1,
+    "khaz algar": 1, "cosmic": 1,
+  };
+
+  function isContinentName(name) {
+    return Boolean(name) && Boolean(CONTINENT_NAMES[String(name).trim().toLowerCase()]);
   }
 
   function normalizeSession(raw, isLive) {
@@ -255,6 +271,17 @@
       };
     });
 
+    // Continenti ("Eastern Kingdoms", "Kalimdor"…): il client li manda come zona
+    // al passaggio di mappa. Non sono zone di gioco e non vanno mostrati: si
+    // scartano qui, così valgono anche per le sessioni già salvate.
+    var hasContinents = zonesOrder.some(isContinentName);
+    if (hasContinents) {
+      zonesOrder = zonesOrder.filter(function (n) { return !isContinentName(n); });
+      Object.keys(normalizedZones).forEach(function (n) {
+        if (isContinentName(n)) delete normalizedZones[n];
+      });
+    }
+
     var questsObj = asDict(raw.quests);
     var accepted = asArray(questsObj.accepted).map(function (q) {
       return {
@@ -330,7 +357,9 @@
       goldEnd: goldEnd,
       goldDelta: goldDelta,
       goldPerHour: duration > 0 ? Math.round((goldDelta / duration) * 3600) : 0,
-      currentZone: raw.currentZone || (zonesOrder[zonesOrder.length - 1] || "—"),
+      currentZone: (raw.currentZone && !isContinentName(raw.currentZone))
+        ? raw.currentZone
+        : (zonesOrder[zonesOrder.length - 1] || "—"),
       zonesOrder: zonesOrder,
       zones: normalizedZones,
       quests: { accepted: accepted, completed: completed },
@@ -764,6 +793,7 @@
             fromObject: 0,
             fromCreature: 0,
             fromNone: 0,
+            fromCraft: 0,
             zonesSet: {},
             charsSet: {},
             sessionsCount: 0,
@@ -774,6 +804,7 @@
         e.fromObject += g.fromObject || 0;
         e.fromCreature += g.fromCreature || 0;
         e.fromNone += g.fromNone || 0;
+        e.fromCraft += g.fromCraft || 0;
         if ((g.quality || 0) > e.quality) e.quality = g.quality;
         if (!e.category && g.category) e.category = g.category;
         e.charsSet[charFull] = true;
@@ -806,6 +837,7 @@
         fromObject: g.fromObject,
         fromCreature: g.fromCreature,
         fromNone: g.fromNone,
+        fromCraft: g.fromCraft,
         sessionsCount: g.sessionsCount,
         zones: Object.keys(g.zonesSet).sort(),
         characters: Object.keys(g.charsSet).sort(),

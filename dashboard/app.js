@@ -620,6 +620,8 @@
       "item:2770": { itemID: 2770, itemName: "Copper Ore", quality: 1, classID: 7, subclassID: 7, count: 22, src: { object: 22 }, zones: { "Loch Modan": 22 } },
       "item:2318": { itemID: 2318, itemName: "Light Leather", quality: 1, classID: 7, subclassID: 6, count: 14, src: { creature: 14 }, zones: { "Loch Modan": 14 } },
       "item:6291": { itemID: 6291, itemName: "Raw Brilliant Smallfish", quality: 1, classID: 7, subclassID: 8, count: 4, src: { none: 4 }, zones: { "Loch Modan": 4 } },
+      "item:2840": { itemID: 2840, itemName: "Copper Bar", quality: 1, classID: 7, subclassID: 7, count: 6, src: { craft: 6 }, zones: { "Loch Modan": 6 } },
+      "item:3630": { itemID: 3630, itemName: "Kobold Candle", quality: 1, classID: 12, subclassID: 0, count: 5, src: { creature: 5 }, zones: { "Loch Modan": 5 } },
     };
 
     demoNewer.skills = {
@@ -634,6 +636,8 @@
       "item:765": { itemID: 765, itemName: "Silverleaf", quality: 1, classID: 7, subclassID: 9, count: 9, src: { object: 9 }, zones: { Westfall: 9 } },
       "item:2771": { itemID: 2771, itemName: "Tin Ore", quality: 1, classID: 7, subclassID: 7, count: 9, src: { object: 9 }, zones: { "Loch Modan": 9 } },
       "item:2589": { itemID: 2589, itemName: "Linen Cloth", quality: 1, classID: 7, subclassID: 5, count: 31, src: { creature: 31 }, zones: { Westfall: 31 } },
+      "item:2997": { itemID: 2997, itemName: "Bolt of Linen Cloth", quality: 1, classID: 7, subclassID: 5, count: 4, src: { craft: 4 }, zones: { Westfall: 4 } },
+      "item:3632": { itemID: 3632, itemName: "Defias Bandana", quality: 1, classID: 12, subclassID: 0, count: 7, src: { creature: 7 }, zones: { Westfall: 7 } },
       "item:2318": { itemID: 2318, itemName: "Light Leather", quality: 1, classID: 7, subclassID: 6, count: 8, src: { creature: 8 }, zones: { Westfall: 8 } },
       "item:6291": { itemID: 6291, itemName: "Raw Brilliant Smallfish", quality: 1, classID: 7, subclassID: 8, count: 7, src: { none: 7 }, zones: { Westfall: 7 } },
     };
@@ -867,6 +871,77 @@
     );
   }
 
+  // Le fonti di un materiale: quattro secchi separati invece di colonne
+  // "nodo/cadavere/altro" che su sessioni lunghe diventano illeggibili.
+  // Un oggetto puo' stare in piu' secchi (stoffa presa da un cadavere e' sia
+  // drop sia materiale), ma la quantita' e' quella della fonte, non il totale.
+  function gatherBuckets(rows, countKey) {
+    var buckets = { drop: [], gather: [], quest: [], craft: [] };
+    rows.forEach(function (g) {
+      var total = Number(g[countKey] != null ? g[countKey] : g.count) || 0;
+      var fromCreature = Number(g.fromCreature) || 0;
+      var fromGather = (Number(g.fromObject) || 0) + (Number(g.fromNone) || 0);
+      var fromCraft = Number(g.fromCraft) || 0;
+      // Gli oggetti di quest si riconoscono dalla classe (12) e restano
+      // insieme anche se il mob li ha droppati.
+      if (Number(g.classID) === 12) {
+        buckets.quest.push({ item: g, qty: total });
+        return;
+      }
+      if (fromCraft > 0) buckets.craft.push({ item: g, qty: fromCraft });
+      if (fromGather > 0) buckets.gather.push({ item: g, qty: fromGather });
+      if (fromCreature > 0) buckets.drop.push({ item: g, qty: fromCreature });
+    });
+    Object.keys(buckets).forEach(function (k) {
+      buckets[k].sort(function (a, b) {
+        if (b.qty !== a.qty) return b.qty - a.qty;
+        return a.item.itemName.localeCompare(b.item.itemName);
+      });
+    });
+    return buckets;
+  }
+
+  function sourceSectionsHtml(rows, countKey, opts) {
+    opts = opts || {};
+    var limit = opts.limit || 12;
+    var buckets = gatherBuckets(rows, countKey);
+    var defs = [
+      { key: "drop", label: "Drop", hint: "da cadaveri" },
+      { key: "gather", label: "Gather", hint: "nodi e pesca" },
+      { key: "quest", label: "Quests", hint: "oggetti di quest" },
+      { key: "craft", label: "Crafting", hint: "creati con le professioni" },
+    ];
+    return defs.map(function (d) {
+      var list = buckets[d.key];
+      var totalQty = list.reduce(function (acc, r) { return acc + r.qty; }, 0);
+      var body;
+      if (list.length === 0) {
+        body = '<p style="color:var(--text-dim);font-size:13px;margin:6px 0 0">Nessuna voce.</p>';
+      } else {
+        body = '<table class="table" style="margin-top:6px"><thead><tr><th>Oggetto</th><th>Categoria</th><th>Qta</th>' +
+          (opts.showZones ? "<th>Zone</th>" : "") +
+          "</tr></thead><tbody>" +
+          list.slice(0, limit).map(function (r) {
+            var g = r.item;
+            return "<tr>" +
+              '<td><strong class="q-' + (g.quality || 1) + '">' + escapeHtml(g.itemName) + "</strong></td>" +
+              '<td style="font-size:12px">' + escapeHtml(g.category || "—") + "</td>" +
+              '<td><strong style="color:var(--ink)">x' + r.qty + "</strong></td>" +
+              (opts.showZones ? '<td style="color:var(--text-muted);font-size:12px">' + escapeHtml((g.zones || []).join(", ")) + "</td>" : "") +
+            "</tr>";
+          }).join("") + "</tbody></table>" +
+          (list.length > limit ? '<p style="color:var(--text-dim);font-size:12px;margin:4px 0 0">… e altre ' + (list.length - limit) + " voci</p>" : "");
+      }
+      return '<div style="margin-top:12px">' +
+        '<div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap">' +
+          '<strong style="font-size:14px">' + d.label + "</strong>" +
+          '<span style="color:var(--text-dim);font-size:12px">' + d.hint + "</span>" +
+          (totalQty > 0 ? '<span class="pill">x' + totalQty + "</span>" : "") +
+        "</div>" + body +
+      "</div>";
+    }).join("");
+  }
+
   function renderGlobalView(filtered) {
     var totalDuration = 0;
     var totalGoldDelta = 0;
@@ -981,19 +1056,7 @@
     var gatheredHtml = gatheredRows.length === 0
       ? '<p style="color:var(--text-muted)">Nessun materiale registrato. Le quantita&#39; arrivano dall&#39;addon mentre raccogli in gioco; DEMO mostra un esempio.</p>'
       : '<div style="margin-bottom:8px">' + categoryChips + "</div>" +
-        '<table class="table"><thead><tr><th>Materiale</th><th>Categoria</th><th>Qta</th><th>Nodo</th><th>Cadavere</th><th>Altro</th></tr></thead><tbody>' +
-        gatheredRows.slice(0, 10).map(function (g) {
-          return (
-            "<tr>" +
-              '<td><strong class="q-' + (g.quality || 1) + '">' + escapeHtml(g.itemName) + "</strong></td>" +
-              '<td style="font-size:12px">' + escapeHtml(g.category || "—") + "</td>" +
-              '<td><strong style="color:var(--ink)">x' + g.totalCount + "</strong></td>" +
-              "<td>" + (g.fromObject || 0) + "</td>" +
-              "<td>" + (g.fromCreature || 0) + "</td>" +
-              "<td>" + (g.fromNone || 0) + "</td>" +
-            "</tr>"
-          );
-        }).join("") + "</tbody></table>";
+        sourceSectionsHtml(gatheredRows, "totalCount", { limit: 8 });
 
     return (
       '<div class="session-header">' +
@@ -1228,17 +1291,20 @@
 
     if (entity === "gathered") {
       return (
-        '<table class="table"><thead><tr><th>Materiale</th><th>Categoria</th><th>Qta</th><th>Da nodo</th><th>Da cadavere</th><th>Altro</th><th>Zone</th></tr></thead><tbody>' +
+        '<table class="table"><thead><tr><th>Materiale</th><th>Categoria</th><th>Qta</th><th>Fonte</th><th>Zone</th></tr></thead><tbody>' +
         rows.map(function (g) {
+          var src = [];
+          if (Number(g.fromCreature) > 0) src.push("drop " + g.fromCreature);
+          if ((Number(g.fromObject) || 0) + (Number(g.fromNone) || 0) > 0) src.push("gather " + ((Number(g.fromObject) || 0) + (Number(g.fromNone) || 0)));
+          if (Number(g.fromCraft) > 0) src.push("craft " + g.fromCraft);
+          if (Number(g.classID) === 12) src = ["quest"];
           return (
             "<tr>" +
               "<td><strong class=\"q-" + (g.quality || 1) + "\">" + escapeHtml(g.itemName) + "</strong>" +
                 (g.itemID ? '<div style="font-size:11px;color:var(--text-dim)">#' + g.itemID + "</div>" : "") + "</td>" +
               '<td style="font-size:12px">' + escapeHtml(g.category || "—") + "</td>" +
               '<td><strong style="color:var(--ink)">x' + g.totalCount + "</strong></td>" +
-              "<td>" + (g.fromObject || 0) + "</td>" +
-              "<td>" + (g.fromCreature || 0) + "</td>" +
-              "<td>" + (g.fromNone || 0) + "</td>" +
+              '<td style="color:var(--text-muted);font-size:12px">' + escapeHtml(src.join(" · ") || "—") + "</td>" +
               '<td style="color:var(--text-muted);font-size:12px">' + escapeHtml((g.zones || []).join(", ")) + "</td>" +
             "</tr>"
           );
@@ -1580,21 +1646,8 @@
     var gatherTotalQty = sessionGather.reduce(function (acc, g) { return acc + (Number(g.count) || 0); }, 0);
     var gatherHtml = sessionGather.length === 0
       ? '<p style="color:var(--text-muted)">Nessun materiale raccolto in questa sessione.</p>'
-      : '<p style="color:var(--text-muted);margin:0 0 8px">' + gatherTotalQty + " oggetti in " + sessionGather.length + " tipi</p>" +
-        '<table class="table"><thead><tr><th>Materiale</th><th>Categoria</th><th>Qta</th><th>Nodo</th><th>Cadavere</th><th>Altro</th><th>Zone</th></tr></thead><tbody>' +
-        sessionGather.map(function (g) {
-          return (
-            "<tr>" +
-              '<td><strong class="q-' + (g.quality || 1) + '">' + escapeHtml(g.itemName) + "</strong></td>" +
-              '<td style="font-size:12px">' + escapeHtml(g.category || "—") + "</td>" +
-              '<td><strong style="color:var(--ink)">x' + g.count + "</strong></td>" +
-              "<td>" + (g.fromObject || 0) + "</td>" +
-              "<td>" + (g.fromCreature || 0) + "</td>" +
-              "<td>" + (g.fromNone || 0) + "</td>" +
-              '<td style="color:var(--text-muted);font-size:12px">' + escapeHtml((g.zones || []).join(", ")) + "</td>" +
-            "</tr>"
-          );
-        }).join("") + "</tbody></table>";
+      : '<p style="color:var(--text-muted);margin:0 0 8px">' + gatherTotalQty + " oggetti in " + sessionGather.length + " tipi, divisi per fonte</p>" +
+        sourceSectionsHtml(sessionGather, "count", { limit: 25, showZones: true });
 
     return (
       '<div class="panel"><h3 class="panel-title">Ripartizione Tempo per Zona</h3>' +

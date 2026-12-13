@@ -22,19 +22,9 @@
   "goldPerHour": 2222,
   "currentZone": "Wetlands",
   "zonesOrder": [
-    "Eastern Kingdoms",
     "Wetlands"
   ],
   "zones": {
-    "Eastern Kingdoms": {
-      "name": "Eastern Kingdoms",
-      "mapID": 1415,
-      "subZones": [],
-      "visits": 1,
-      "timeSpent": 3,
-      "killsTotal": 0,
-      "mobs": []
-    },
     "Wetlands": {
       "name": "Wetlands",
       "mapID": 1437,
@@ -204,6 +194,7 @@
       "fromObject": 5,
       "fromCreature": 0,
       "fromNone": 0,
+      "fromCraft": 0,
       "zones": [
         "Wetlands"
       ]
@@ -220,6 +211,7 @@
       "fromObject": 5,
       "fromCreature": 0,
       "fromNone": 0,
+      "fromCraft": 0,
       "zones": [
         "Wetlands"
       ]
@@ -236,6 +228,7 @@
       "fromObject": 0,
       "fromCreature": 4,
       "fromNone": 0,
+      "fromCraft": 0,
       "zones": [
         "Wetlands"
       ]
@@ -252,6 +245,7 @@
       "fromObject": 3,
       "fromCreature": 0,
       "fromNone": 0,
+      "fromCraft": 0,
       "zones": [
         "Wetlands"
       ]
@@ -268,6 +262,7 @@
       "fromObject": 2,
       "fromCreature": 0,
       "fromNone": 0,
+      "fromCraft": 0,
       "zones": [
         "Wetlands"
       ]
@@ -284,6 +279,7 @@
       "fromObject": 2,
       "fromCreature": 0,
       "fromNone": 0,
+      "fromCraft": 0,
       "zones": [
         "Wetlands"
       ]
@@ -300,6 +296,7 @@
       "fromObject": 0,
       "fromCreature": 1,
       "fromNone": 0,
+      "fromCraft": 0,
       "zones": [
         "Wetlands"
       ]
@@ -316,6 +313,7 @@
       "fromObject": 1,
       "fromCreature": 0,
       "fromNone": 0,
+      "fromCraft": 0,
       "zones": [
         "Wetlands"
       ]
@@ -332,6 +330,7 @@
       "fromObject": 0,
       "fromCreature": 1,
       "fromNone": 0,
+      "fromCraft": 0,
       "zones": [
         "Wetlands"
       ]
@@ -348,6 +347,7 @@
       "fromObject": 0,
       "fromCreature": 1,
       "fromNone": 0,
+      "fromCraft": 0,
       "zones": [
         "Wetlands"
       ]

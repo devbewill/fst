@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T10:52:34.190Z",
-  "contentHash": "8be4160d9c029db0",
+  "updatedAt": "2026-12-13T11:20:33.612Z",
+  "contentHash": "e2b353b2e7c6dec0",
   "totals": {
     "sessions": 5,
     "characters": 2,
     "duration": 3286,
     "goldDelta": 22499,
     "goldPerHour": 24649,
-    "zones": 2,
+    "zones": 1,
     "mobs": 16,
     "items": 8,
     "kills": 33,
@@ -45,7 +45,6 @@
       "goldPerHour": 72508,
       "currentZone": "Wetlands",
       "zonesOrder": [
-        "Eastern Kingdoms",
         "Wetlands"
       ],
       "totals": {
@@ -79,7 +78,6 @@
       "goldPerHour": 2222,
       "currentZone": "Wetlands",
       "zonesOrder": [
-        "Eastern Kingdoms",
         "Wetlands"
       ],
       "totals": {
@@ -113,7 +111,6 @@
       "goldPerHour": 0,
       "currentZone": "Wetlands",
       "zonesOrder": [
-        "Eastern Kingdoms",
         "Wetlands"
       ],
       "totals": {
@@ -147,7 +144,6 @@
       "goldPerHour": 2281,
       "currentZone": "Wetlands",
       "zonesOrder": [
-        "Eastern Kingdoms",
         "Wetlands"
       ],
       "totals": {
@@ -179,10 +175,8 @@
       "goldEnd": 619552,
       "goldDelta": 0,
       "goldPerHour": 0,
-      "currentZone": "Eastern Kingdoms",
-      "zonesOrder": [
-        "Eastern Kingdoms"
-      ],
+      "currentZone": "—",
+      "zonesOrder": [],
       "totals": {
         "kills": 0,
         "drops": 0,

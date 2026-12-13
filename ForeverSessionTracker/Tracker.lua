@@ -156,6 +156,12 @@ local function EnsureZoneEntry(zoneName, subZone, mapID, isTransition)
         return nil
     end
 
+    -- I continenti non sono zone di gioco: ignorarli senza toccare currentZone
+    -- né il timer, così il tempo resta attribuito all'ultima zona vera.
+    if FST.IsContinentZone and FST.IsContinentZone(mapID, zoneName) then
+        return nil
+    end
+
     local now = time()
     if isTransition and session.currentZone and session.currentZone ~= zoneName then
         FST.FlushTimeAccumulators(now)
@@ -911,6 +917,25 @@ Tracker:SetScript("OnEvent", function(_, event, ...)
     elseif event == "SKILL_LINES_CHANGED" then
         FST.RefreshSkills()
 
+    elseif event == "UNIT_SPELLCAST_SUCCEEDED" then
+        -- Oggetti creati con le professioni: non passano dalla finestra di loot.
+        -- GetSpellTradeSkillLink collega l'incantesimo di craft all'oggetto prodotto.
+        local unit, _, spellID = ...
+        if unit == "player" and type(GetSpellTradeSkillLink) == "function" then
+            local link = FST.SafeCall(GetSpellTradeSkillLink, spellID)
+            if type(link) == "string" and link ~= "" then
+                local itemID = tonumber(link:match("item:(%d+)"))
+                local itemName = link:match("%[(.+)%]")
+                if itemName and itemName ~= "" then
+                    local quality = ParseItemQualityFromLink and ParseItemQualityFromLink(link) or 1
+                    local classID, subclassID = FST.GetItemClassInfo(itemID, link)
+                    RecordGathering("craft", itemID, itemName, quality, classID, subclassID, 1)
+                    FST.stats.crafts = (FST.stats.crafts or 0) + 1
+                    FST.NotifyChanged()
+                end
+            end
+        end
+
     elseif event == "PLAYER_TARGET_CHANGED" then
         CacheUnitGUID("target")
 
@@ -984,6 +1009,7 @@ local EVENTS_TO_REGISTER = {
     "CHAT_MSG_COMBAT_XP_GAIN",
     "CHAT_MSG_LOOT",
     "SKILL_LINES_CHANGED",
+    "UNIT_SPELLCAST_SUCCEEDED",
     "PLAYER_TARGET_CHANGED",
     "UPDATE_MOUSEOVER_UNIT",
     "NAME_PLATE_UNIT_ADDED",

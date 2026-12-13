@@ -96,22 +96,6 @@
           "kills": 2
         }
       ]
-    },
-    {
-      "name": "Eastern Kingdoms",
-      "mapID": 1415,
-      "timeSpent": 8,
-      "visits": 5,
-      "kills": 0,
-      "killsPerHour": 0,
-      "dropsCount": 0,
-      "sessionsCount": 5,
-      "subZones": [],
-      "characters": [
-        "Rog-",
-        "Rog-WoW Forever"
-      ],
-      "topMobs": []
     }
   ],
   "mobs": [
@@ -806,6 +790,7 @@
       "fromObject": 12,
       "fromCreature": 0,
       "fromNone": 0,
+      "fromCraft": 0,
       "sessionsCount": 2,
       "zones": [
         "Wetlands"
@@ -826,6 +811,7 @@
       "fromObject": 8,
       "fromCreature": 0,
       "fromNone": 0,
+      "fromCraft": 0,
       "sessionsCount": 2,
       "zones": [
         "Wetlands"
@@ -846,6 +832,7 @@
       "fromObject": 7,
       "fromCreature": 0,
       "fromNone": 0,
+      "fromCraft": 0,
       "sessionsCount": 2,
       "zones": [
         "Wetlands"
@@ -866,6 +853,7 @@
       "fromObject": 5,
       "fromCreature": 0,
       "fromNone": 0,
+      "fromCraft": 0,
       "sessionsCount": 2,
       "zones": [
         "Wetlands"
@@ -886,6 +874,7 @@
       "fromObject": 5,
       "fromCreature": 0,
       "fromNone": 0,
+      "fromCraft": 0,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -906,6 +895,7 @@
       "fromObject": 0,
       "fromCreature": 4,
       "fromNone": 0,
+      "fromCraft": 0,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -926,6 +916,7 @@
       "fromObject": 0,
       "fromCreature": 3,
       "fromNone": 0,
+      "fromCraft": 0,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -946,6 +937,7 @@
       "fromObject": 3,
       "fromCreature": 0,
       "fromNone": 0,
+      "fromCraft": 0,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -966,6 +958,7 @@
       "fromObject": 2,
       "fromCreature": 0,
       "fromNone": 0,
+      "fromCraft": 0,
       "sessionsCount": 2,
       "zones": [
         "Wetlands"
@@ -986,6 +979,7 @@
       "fromObject": 2,
       "fromCreature": 0,
       "fromNone": 0,
+      "fromCraft": 0,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -1006,6 +1000,7 @@
       "fromObject": 0,
       "fromCreature": 1,
       "fromNone": 0,
+      "fromCraft": 0,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -1026,6 +1021,7 @@
       "fromObject": 0,
       "fromCreature": 1,
       "fromNone": 0,
+      "fromCraft": 0,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -1046,6 +1042,7 @@
       "fromObject": 0,
       "fromCreature": 1,
       "fromNone": 0,
+      "fromCraft": 0,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -1066,6 +1063,7 @@
       "fromObject": 0,
       "fromCreature": 1,
       "fromNone": 0,
+      "fromCraft": 0,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -1086,6 +1084,7 @@
       "fromObject": 0,
       "fromCreature": 1,
       "fromNone": 0,
+      "fromCraft": 0,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"

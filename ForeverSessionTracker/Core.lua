@@ -247,6 +247,34 @@ function FST.GetSkillSnapshot()
     return snapshot
 end
 
+-- Continenti: il client li segnala come zona quando si attraversa il confine di
+-- una mappa grande ("Eastern Kingdoms", "Kalimdor"). Non servono nel tracciamento:
+-- il mapID cambia da client a client (qui 1415 invece di 13), quindi si guarda il
+-- mapType di C_Map quando c'è, con una lista di nomi come riserva.
+local CONTINENT_NAMES = {
+    ["eastern kingdoms"] = true, ["kalimdor"] = true, ["azeroth"] = true,
+    ["regni orientali"] = true, ["regni dell'est"] = true,
+    ["northrend"] = true, ["outland"] = true, ["pandaria"] = true,
+    ["broken isles"] = true, ["zandalar"] = true, ["kul tiras"] = true,
+    ["dragon isles"] = true, ["khaz algar"] = true, ["cosmic"] = true,
+}
+
+function FST.IsContinentZone(mapID, zoneName)
+    if zoneName then
+        local key = tostring(zoneName):lower()
+        if CONTINENT_NAMES[key] then
+            return true
+        end
+    end
+    if mapID and C_Map and type(C_Map.GetMapInfo) == "function" then
+        local info = FST.SafeCall(C_Map.GetMapInfo, mapID)
+        if type(info) == "table" and tonumber(info.mapType) == 2 then
+            return true
+        end
+    end
+    return false
+end
+
 -- Aggiorna la sessione con i livelli correnti: rankStart = primo valore visto,
 -- rankEnd = ultimo (il delta racconta quanto hai salito durante la sessione).
 function FST.RefreshSkills()

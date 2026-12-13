@@ -20,21 +20,9 @@
   "goldEnd": 619552,
   "goldDelta": 0,
   "goldPerHour": 0,
-  "currentZone": "Eastern Kingdoms",
-  "zonesOrder": [
-    "Eastern Kingdoms"
-  ],
-  "zones": {
-    "Eastern Kingdoms": {
-      "name": "Eastern Kingdoms",
-      "mapID": 1415,
-      "subZones": [],
-      "visits": 1,
-      "timeSpent": 0,
-      "killsTotal": 0,
-      "mobs": []
-    }
-  },
+  "currentZone": "—",
+  "zonesOrder": [],
+  "zones": {},
   "quests": {
     "accepted": [],
     "completed": []

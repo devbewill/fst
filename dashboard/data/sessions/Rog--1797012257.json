@@ -22,19 +22,9 @@
   "goldPerHour": 2281,
   "currentZone": "Wetlands",
   "zonesOrder": [
-    "Eastern Kingdoms",
     "Wetlands"
   ],
   "zones": {
-    "Eastern Kingdoms": {
-      "name": "Eastern Kingdoms",
-      "mapID": 1415,
-      "subZones": [],
-      "visits": 1,
-      "timeSpent": 1,
-      "killsTotal": 0,
-      "mobs": []
-    },
     "Wetlands": {
       "name": "Wetlands",
       "mapID": 1437,
