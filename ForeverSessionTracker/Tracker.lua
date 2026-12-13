@@ -191,9 +191,12 @@ local function EnsureZoneEntry(zoneName, subZone, mapID, isTransition)
     end
 
     if isTransition or not session.currentZone then
+        -- Rientrare in un edificio genera ZONE_CHANGED_INDOORS nella stessa zona:
+        -- azzerare qui il timer perdeva tutto il tempo dall'evento precedente
+        -- (una sessione da 23 minuti risultava di 4).
+        local sameZone = (session.currentZone == zoneName)
         session.currentZone = zoneName
-        FST.lastZoneEnterTime = FST.lastZoneEnterTime or now
-        if isTransition then
+        if not FST.lastZoneEnterTime or not sameZone then
             FST.lastZoneEnterTime = now
         end
     end

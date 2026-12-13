@@ -32,7 +32,11 @@
   function materialCategory(classID, subclassID) {
     if (classID == null) return null;
     var key = Number(classID) + ":" + (subclassID == null ? "" : Number(subclassID));
-    return MATERIAL_CATEGORIES[key] || null;
+    if (MATERIAL_CATEGORIES[key]) return MATERIAL_CATEGORIES[key];
+    // Classi che non sono materiali da professione ma che vale la pena nominare
+    // invece di lasciare "—" (pelli di quest, casse, ricette).
+    var byClass = { 0: "Consumabili", 5: "Reagenti", 9: "Ricette", 12: "Oggetti quest" };
+    return byClass[Number(classID)] || null;
   }
 
   function normalizeSkills(raw) {
