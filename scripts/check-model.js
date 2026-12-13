@@ -28,7 +28,7 @@ const raw = {
       timeSpent: 3600,
       killsTotal: 3,
       mobs: {
-        "Mob Test": { name: "Mob Test", npcID: 1, kills: 3, drops: { "item:2592": { itemID: 2592, itemName: "Wool Cloth", quality: 1, count: 4 } } },
+        "Mob Test": { name: "Mob Test", npcID: 1, kills: 3, drops: { "item:2592": { itemID: 2592, itemName: "Wool Cloth", quality: 1, count: 4, vendorPrice: 12 } } },
       },
     },
   },
@@ -36,7 +36,7 @@ const raw = {
   dungeons: [],
   skills: { "skill:182": { name: "Herbalism", id: 182, rankStart: 100, rankEnd: 110, max: 225 } },
   gathering: {
-    "item:3356": { itemID: 3356, itemName: "Kingsblood", quality: 1, classID: 7, subclassID: 9, count: 7, src: { object: 7 }, zones: { Wetlands: 7 } },
+    "item:3356": { itemID: 3356, itemName: "Kingsblood", quality: 1, classID: 7, subclassID: 9, count: 7, src: { object: 7 }, zones: { Wetlands: 7 }, vendorPrice: 15 },
   },
   totals: { kills: 3, drops: 4, questsAccepted: 0, questsCompleted: 0, dungeons: 0 },
 };
@@ -52,6 +52,10 @@ function main() {
   if (b.fromObject !== 7) problems.push(`2° passaggio: fromObject ${b.fromObject} (atteso 7) — normalizzatore non idempotente`);
   if (JSON.stringify(b.zones) !== JSON.stringify(["Wetlands"])) problems.push(`2° passaggio: zones ${JSON.stringify(b.zones)} (atteso ["Wetlands"])`);
   if (JSON.stringify(once.gathering) !== JSON.stringify(twice.gathering)) problems.push("gathering diverso dopo la seconda normalizzazione");
+  if (a.vendor !== 15) problems.push(`1° passaggio: vendor materiale ${a.vendor} (atteso 15)`);
+  if (b.vendor !== 15) problems.push(`2° passaggio: vendor materiale ${b.vendor} (atteso 15) — prezzo perso`);
+  if (once.zones.Wetlands.mobs[0].drops[0].vendor !== 12) problems.push("vendor del drop non salvato");
+  if (twice.zones.Wetlands.mobs[0].drops[0].vendor !== 12) problems.push("vendor del drop perso alla seconda normalizzazione");
   if (JSON.stringify(once.skills) !== JSON.stringify(twice.skills)) problems.push("skills diverse dopo la seconda normalizzazione");
   if (JSON.stringify(once.zones) !== JSON.stringify(twice.zones)) problems.push("zones della sessione diverse dopo la seconda normalizzazione");
 

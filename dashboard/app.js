@@ -126,13 +126,44 @@
   // Prezzi: asta in rame dalla casa del personaggio (data/prices.json, Umbral
   // Market), vendor dal client (sellPrice salvato dall'addon).
   function fmtCoin(copper) {
-    var v = Math.round(Number(copper) || 0);
-    var g = Math.floor(v / 10000);
-    var s = Math.floor((v % 10000) / 100);
-    var c = v % 100;
-    if (g > 0) return g + "g" + (s > 0 ? " " + s + "s" : "");
-    if (s > 0) return s + "s" + (c > 0 ? " " + c + "c" : "");
-    return c + "c";
+    var v = Math.round(Number(copper));
+    if (!isFinite(v)) return "—";
+    var neg = v < 0;
+    var abs = Math.abs(v);
+    var g = Math.floor(abs / 10000);
+    var s = Math.floor((abs % 10000) / 100);
+    var c = abs % 100;
+    var out;
+    if (g > 0) {
+      out = g + "g" + (s > 0 || c > 0 ? " " + s + "s" : "") + (c > 0 ? " " + c + "c" : "");
+    } else if (s > 0) {
+      out = s + "s" + (c > 0 ? " " + c + "c" : "");
+    } else {
+      out = c + "c";
+    }
+    return (neg ? "-" : "") + out;
+  }
+
+  // Riga del footer: dice per quale casa e quanto sono freschi i prezzi, cosi'
+  // non resta un'etichetta statica che mente se i dati cambiano casa o invecchiano.
+  function updatePriceMeta() {
+    var el = document.getElementById("priceMeta");
+    if (!el) return;
+    var p = state.prices;
+    if (!p || !p.items) {
+      el.textContent = "· prezzi all'asta non disponibili";
+      return;
+    }
+    var label = (p.region || "eu").toUpperCase() + " " + (p.faction || "");
+    if (p.set) label += " · set " + p.set;
+    var txt = "· " + label + " · casa " + p.house;
+    var when = p.fetchedAt ? new Date(p.fetchedAt) : null;
+    if (when && !isNaN(when.getTime())) {
+      var hours = Math.floor((Date.now() - when.getTime()) / 3600000);
+      txt += hours <= 0 ? " · aggiornati ora" : " · aggiornati " + hours + "h fa";
+      if (hours > 48) txt += " (da rinfrescare)";
+    }
+    el.textContent = txt;
   }
 
   function auctionPrice(itemID) {
@@ -332,8 +363,15 @@
 
       var manifest = await resArr[0].json();
       var catalog = await resArr[1].json();
-      // I prezzi sono opzionali: se il file manca la dashboard mostra "—".
-      state.prices = resArr[2] && resArr[2].ok ? await resArr[2].json() : null;
+      // I prezzi sono opzionali: se il file manca o e' corrotto la dashboard
+      // mostra "—", ma manifest e catalogo devono restare utilizzabili.
+      state.prices = null;
+      try {
+        if (resArr[2] && resArr[2].ok) state.prices = await resArr[2].json();
+      } catch (err) {
+        state.prices = null;
+        console.warn("prices.json non leggibile:", err);
+      }
       var sessions = Array.isArray(manifest.sessions) ? manifest.sessions : [];
 
       if (sessions.length === 0 && silentIfEmpty) {
@@ -1328,7 +1366,7 @@
 
     if (entity === "gathered") {
       return (
-        '<table class="table"><thead><tr><th>Materiale</th><th>Categoria</th><th>Qta</th><th>Fonte</th><th>Zone</th></tr></thead><tbody>' +
+        '<table class="table"><thead><tr><th>Materiale</th><th>Categoria</th><th>Qta</th><th>Asta</th><th>Vendor</th><th>Fonte</th><th>Zone</th></tr></thead><tbody>' +
         rows.map(function (g) {
           var src = [];
           if (Number(g.fromCreature) > 0) src.push("drop " + g.fromCreature);
@@ -1341,6 +1379,8 @@
                 (g.itemID ? '<div style="font-size:11px;color:var(--text-dim)">#' + g.itemID + "</div>" : "") + "</td>" +
               '<td style="font-size:12px">' + escapeHtml(g.category || "—") + "</td>" +
               '<td><strong style="color:var(--ink)">x' + g.totalCount + "</strong></td>" +
+              '<td style="font-size:12px;white-space:nowrap">' + (auctionPrice(g.itemID) ? "<strong>" + fmtCoin(auctionPrice(g.itemID).mkt) + "</strong>" : '<span style="color:var(--text-dim)">—</span>') + "</td>" +
+              '<td style="font-size:12px;white-space:nowrap;color:var(--text-muted)">' + (g.vendor != null ? fmtCoin(g.vendor) : '<span style="color:var(--text-dim)">—</span>') + "</td>" +
               '<td style="color:var(--text-muted);font-size:12px">' + escapeHtml(src.join(" · ") || "—") + "</td>" +
               '<td style="color:var(--text-muted);font-size:12px">' + escapeHtml((g.zones || []).join(", ")) + "</td>" +
             "</tr>"
@@ -1917,6 +1957,7 @@
     var filtered = getFilteredSessions();
     renderSidebar(filtered);
     renderMain(filtered);
+    updatePriceMeta();
   }
 
   // -------------------------------------------------------------------------

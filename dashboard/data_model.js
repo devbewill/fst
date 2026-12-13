@@ -104,6 +104,9 @@
       var fromCreature = Number(g.fromCreature) || 0;
       var fromNone = Number(g.fromNone) || 0;
       var fromCraft = Number(g.fromCraft) || 0;
+      // come i from*, il prezzo vendor deve sopravvivere alla seconda normalizzazione
+      var vendor = g.vendorPrice != null ? Number(g.vendorPrice)
+        : (g.vendor != null ? Number(g.vendor) : null);
       if (g.src && typeof g.src === "object" && !Array.isArray(g.src)) {
         fromObject = Number(g.src.object) || fromObject;
         fromCreature = Number(g.src.creature) || fromCreature;
@@ -133,7 +136,7 @@
         fromCreature: fromCreature,
         fromNone: fromNone,
         fromCraft: fromCraft,
-        vendor: g.vendorPrice != null ? Number(g.vendorPrice) : null,
+        vendor: vendor,
         zones: zones,
       });
     });
@@ -201,7 +204,8 @@
               icon: d.icon || null,
               quality: Number(d.quality != null ? d.quality : 1),
               count: count,
-              vendor: d.vendorPrice != null ? Number(d.vendorPrice) : null,
+              vendor: d.vendorPrice != null ? Number(d.vendorPrice)
+                : (d.vendor != null ? Number(d.vendor) : null),
             };
           });
           dropsList.sort(function (a, b) {
@@ -231,7 +235,8 @@
               icon: d.icon || null,
               quality: Number(d.quality != null ? d.quality : 1),
               count: count,
-              vendor: d.vendorPrice != null ? Number(d.vendorPrice) : null,
+              vendor: d.vendorPrice != null ? Number(d.vendorPrice)
+                : (d.vendor != null ? Number(d.vendor) : null),
             };
           });
           dropsList.sort(function (a, b) {
@@ -524,9 +529,11 @@
                 icon: d.icon || null,
                 quality: quality,
                 count: 0,
+                vendor: d.vendor != null ? d.vendor : null,
               };
             }
             if (!ma.dropsMap[itemKey].icon && d.icon) ma.dropsMap[itemKey].icon = d.icon;
+            if (ma.dropsMap[itemKey].vendor == null && d.vendor != null) ma.dropsMap[itemKey].vendor = d.vendor;
             ma.dropsMap[itemKey].count += count;
 
             if (!itemMap[itemKey]) {
@@ -541,12 +548,14 @@
                 zonesSet: {},
                 charsSet: {},
                 sourcesMap: {},
+                vendor: null,
               };
             }
             var ia = itemMap[itemKey];
             if (!ia.icon && d.icon) ia.icon = d.icon;
             if (quality > ia.quality) ia.quality = quality;
             if (!ia.itemID && d.itemID) ia.itemID = d.itemID;
+            if (ia.vendor == null && d.vendor != null) ia.vendor = d.vendor;
             ia.totalCount += count;
             ia.zonesSet[zName] = true;
             ia.charsSet[charFull] = true;
@@ -716,6 +725,7 @@
         icon: it.icon || null,
         quality: it.quality,
         totalCount: it.totalCount,
+        vendor: it.vendor != null ? it.vendor : null,
         bestDropRate: bestRate,
         sessionsCount: it.sessionsCount,
         zones: Object.keys(it.zonesSet).sort(),

@@ -40,7 +40,14 @@ function arg(name, fallback) {
   const i = process.argv.indexOf("--" + name);
   if (i === -1) return fallback;
   const v = process.argv[i + 1];
-  return v && !v.startsWith("--") ? v : true;
+  // Un flag che vuole un valore e non lo ha non deve diventare `true`
+  // (`Number(true)` = 1: si interrogherebbe la casa 1).
+  if (!v || v.startsWith("--")) return null;
+  return v;
+}
+
+function flag(name) {
+  return process.argv.includes("--" + name);
 }
 
 function collectItemIDs() {
@@ -48,7 +55,13 @@ function collectItemIDs() {
   const sessionsDir = path.join(DATA_DIR, "sessions");
   if (!fs.existsSync(sessionsDir)) return ids;
   for (const file of fs.readdirSync(sessionsDir).filter((f) => f.endsWith(".json"))) {
-    const s = JSON.parse(fs.readFileSync(path.join(sessionsDir, file), "utf8"));
+    let s;
+    try {
+      s = JSON.parse(fs.readFileSync(path.join(DATA_DIR, "sessions", file), "utf8"));
+    } catch (err) {
+      console.warn(`[FST Prices] salto ${file}: JSON non valido`);
+      continue;
+    }
     for (const g of s.gathering || []) {
       if (g.itemID) ids.add(Number(g.itemID));
     }
@@ -81,7 +94,8 @@ function newestFaction() {
 }
 
 async function main() {
-  const dryRun = Boolean(arg("dry-run", false));
+  const dryRun = flag("dry-run");
+  const force = flag("force");
   const set = String(arg("set", "B")).toUpperCase();
   const factionOverride = arg("faction", null);
   const houseOverride = arg("house", null);
@@ -102,12 +116,33 @@ async function main() {
     return;
   }
 
+  // Licenza Umbral: al massimo una richiesta all'ora per casa. Se il file e'
+  // fresco si salta, a meno che non si chieda esplicitamente --force.
+  if (!force && fs.existsSync(OUT)) {
+    try {
+      const prev = JSON.parse(fs.readFileSync(OUT, "utf8"));
+      const age = Date.now() - new Date(prev.fetchedAt || 0).getTime();
+      if (prev.house === house && age >= 0 && age < 55 * 60 * 1000) {
+        console.log(`[FST Prices] aggiornato ${Math.round(age / 60000)} minuti fa: salto (usa --force per forzare)`);
+        return;
+      }
+    } catch (err) {
+      // file illeggibile: si scarica di nuovo
+    }
+  }
+
   const url = `${API}/history?region=${REGION}&house=${house}&res=1d`;
-  const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json" } });
+  const res = await fetch(url, {
+    headers: { "User-Agent": UA, Accept: "application/json" },
+    signal: AbortSignal.timeout(60000),
+  });
   if (!res.ok) throw new Error(`history ${res.status} ${res.statusText}`);
   const payload = await res.json();
 
   const fields = payload.fields || [];     // ts, minp, mkt, med, qty
+  if (fields.indexOf("mkt") === -1 || !payload.items) {
+    throw new Error("schema dell'API inatteso (manca 'mkt' o 'items'): prezzi esistenti non toccati");
+  }
   const iMin = fields.indexOf("minp");
   const iMkt = fields.indexOf("mkt");
   const iMed = fields.indexOf("med");
@@ -124,11 +159,15 @@ async function main() {
       if (p && p[iMkt] != null) { chosen = p; break; }
     }
     if (!chosen) continue;
+    const iTs = points.indexOf(chosen);
     items[id] = {
       minp: chosen[iMin],
       mkt: chosen[iMkt],
       med: chosen[iMed],
       qty: chosen[iQty],
+      // giorno del punto usato: un oggetto senza aste da giorni non deve
+      // sembrare fresco quanto lo scan globale
+      day: Array.isArray(payload.days) && payload.days[iTs] ? payload.days[iTs] : null,
     };
     found += 1;
   }
@@ -148,6 +187,10 @@ async function main() {
     terms: payload.terms || null,
     items,
   };
+
+  if (found === 0) {
+    throw new Error("nessun prezzo trovato: file esistente lasciato com'era");
+  }
 
   fs.writeFileSync(OUT, JSON.stringify(out, null, 2) + "\n", "utf8");
   console.log(`[FST Prices] ${found}/${wanted.size} prezzi scritti in ${path.relative(process.cwd(), OUT)}`);

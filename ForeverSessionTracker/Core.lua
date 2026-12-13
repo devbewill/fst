@@ -21,15 +21,27 @@ FST.MAX_ARCHIVED_SESSIONS = 5
 -- ancora in cache la voce (capita al primo avvio): il chiamante lascia il campo
 -- vuoto invece di salvare uno zero che sembrerebbe "vale niente".
 function FST.GetItemSellPrice(itemLink, itemID)
+    -- Gli argomenti possono arrivare da API che restituiscono valori secret:
+    -- si passano da SafeValue prima di confrontarli o concatenarli.
+    itemLink = FST.SafeValue(itemLink)
+    itemID = FST.SafeValue(itemID)
     local link = itemLink
     if (not link or link == "") and itemID then
         link = "item:" .. tostring(itemID)
     end
-    if not link or type(GetItemInfo) ~= "function" then
+    if not link then
+        return nil
+    end
+    -- Preferisce il globale storico; su un motore che lo rimuove usa C_Item.
+    local getter = GetItemInfo
+    if type(getter) ~= "function" and C_Item and type(C_Item.GetItemInfo) == "function" then
+        getter = C_Item.GetItemInfo
+    end
+    if type(getter) ~= "function" then
         return nil
     end
     -- SafeCall tronca a 10 valori: sellPrice è l'11°, quindi pcall diretto.
-    local ok, name, _, _, _, _, _, _, _, _, _, sellPrice = pcall(GetItemInfo, link)
+    local ok, name, _, _, _, _, _, _, _, _, _, sellPrice = pcall(getter, link)
     if not ok then
         return nil
     end

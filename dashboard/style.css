@@ -2,7 +2,7 @@
   padding: 14px 24px 26px;
   color: var(--text-dim);
   font-size: 11px;
-  border-top: 1px solid var(--border);
+  border-top: 1px solid var(--rule);
   margin-top: 18px;
 }
 .app-footer a { color: var(--text-muted); }

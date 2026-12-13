@@ -318,7 +318,6 @@ local function RecordMobDrop(mobName, npcID, itemID, itemName, itemLink, quality
             itemLink = itemLink,
             quality = quality or 1,
             count = 0,
-            vendorPrice = FST.GetItemSellPrice(itemLink, itemID),
         }
         mobEntry.drops[dropKey] = dropEntry
     else
@@ -419,7 +418,6 @@ local function RecordGathering(srcKind, itemID, itemName, quality, classID, subc
             count = 0,
             src = {},
             zones = {},
-            vendorPrice = FST.GetItemSellPrice(nil, itemID),
         }
         session.gathering[key] = entry
     end

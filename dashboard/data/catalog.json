@@ -429,6 +429,7 @@
       "icon": "inv_fabric_wool_01",
       "quality": 1,
       "totalCount": 4,
+      "vendor": null,
       "bestDropRate": 50,
       "sessionsCount": 1,
       "zones": [
@@ -461,6 +462,7 @@
       "icon": "inv_misc_food_14",
       "quality": 1,
       "totalCount": 2,
+      "vendor": null,
       "bestDropRate": 66.7,
       "sessionsCount": 2,
       "zones": [
@@ -487,6 +489,7 @@
       "icon": "inv_misc_ear_human_01",
       "quality": 1,
       "totalCount": 1,
+      "vendor": null,
       "bestDropRate": 100,
       "sessionsCount": 1,
       "zones": [
@@ -512,6 +515,7 @@
       "icon": null,
       "quality": 1,
       "totalCount": 1,
+      "vendor": null,
       "bestDropRate": 100,
       "sessionsCount": 1,
       "zones": [
@@ -537,6 +541,7 @@
       "icon": "inv_misc_pelt_bear_ruin_05",
       "quality": 1,
       "totalCount": 1,
+      "vendor": null,
       "bestDropRate": 33.3,
       "sessionsCount": 1,
       "zones": [
@@ -562,6 +567,7 @@
       "icon": null,
       "quality": 1,
       "totalCount": 1,
+      "vendor": null,
       "bestDropRate": 20,
       "sessionsCount": 1,
       "zones": [
@@ -587,6 +593,7 @@
       "icon": null,
       "quality": 1,
       "totalCount": 1,
+      "vendor": null,
       "bestDropRate": 100,
       "sessionsCount": 1,
       "zones": [
@@ -612,6 +619,7 @@
       "icon": "inv_stone_13",
       "quality": 0,
       "totalCount": 3,
+      "vendor": null,
       "bestDropRate": 300,
       "sessionsCount": 1,
       "zones": [
