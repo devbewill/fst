@@ -281,11 +281,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 5,
-      "fromObject": 5,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -297,11 +297,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 5,
-      "fromObject": 5,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -314,10 +314,10 @@
       "category": "Stoffe",
       "count": 4,
       "fromObject": 0,
-      "fromCreature": 4,
+      "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -329,11 +329,11 @@
       "subclassID": 7,
       "category": "Minerali",
       "count": 3,
-      "fromObject": 3,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -345,11 +345,11 @@
       "subclassID": 7,
       "category": "Minerali",
       "count": 2,
-      "fromObject": 2,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -361,11 +361,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 2,
-      "fromObject": 2,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -378,10 +378,10 @@
       "category": "Cibo e pesce",
       "count": 1,
       "fromObject": 0,
-      "fromCreature": 1,
+      "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -393,11 +393,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 1,
-      "fromObject": 1,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -407,13 +407,13 @@
       "quality": 1,
       "classID": 12,
       "subclassID": 0,
-      "category": null,
+      "category": "Oggetti quest",
       "count": 1,
       "fromObject": 0,
-      "fromCreature": 1,
+      "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -423,13 +423,13 @@
       "quality": 1,
       "classID": 0,
       "subclassID": 8,
-      "category": null,
+      "category": "Consumabili",
       "count": 1,
       "fromObject": 0,
-      "fromCreature": 1,
+      "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     }
   ],
