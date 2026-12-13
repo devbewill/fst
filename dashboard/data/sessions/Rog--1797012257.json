@@ -103,27 +103,6 @@
           "npcID": 1053,
           "kills": 1,
           "drops": []
-        },
-        {
-          "name": "Drop Vari",
-          "npcID": null,
-          "kills": 0,
-          "drops": [
-            {
-              "itemID": 2836,
-              "itemName": "Coarse Stone",
-              "icon": "inv_stone_09",
-              "quality": 1,
-              "count": 2
-            },
-            {
-              "itemID": 2771,
-              "itemName": "Tin Ore",
-              "icon": "inv_ore_tin_01",
-              "quality": 1,
-              "count": 2
-            }
-          ]
         }
       ]
     }
@@ -146,7 +125,7 @@
   "gathering": [],
   "totals": {
     "kills": 10,
-    "drops": 6,
+    "drops": 2,
     "questsAccepted": 0,
     "questsCompleted": 1,
     "dungeons": 0

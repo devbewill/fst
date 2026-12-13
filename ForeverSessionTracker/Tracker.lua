@@ -471,32 +471,43 @@ local function ProcessLootWindow()
                 local itemClassID, itemSubclassID = FST.GetItemClassInfo(itemID, itemLink)
                 RecordGathering(srcKind, itemID, itemName, quality, itemClassID, itemSubclassID, totalQty)
 
-                local attributedToNpc = false
-                for _, src in ipairs(sources) do
-                    if FST.IsNpcGUID(src.guid) then
-                        attributedToNpc = true
-                        local mobName, npcID = ResolveMobName(src.guid)
-                        -- Fallback kill credit if CLEU/chat missed it
-                        if not countedKillGUIDs[src.guid] then
-                            countedKillGUIDs[src.guid] = true
-                            local recentChat = recentChatDeathByName[mobName]
-                            if not recentChat or (now - recentChat) > 5 then
-                                RecordMobKill(mobName, src.guid, npcID, "loot")
+                -- Solo il loot da cadavere è un "drop di mob". Quello dei nodi (o
+                -- senza sorgente: pesca, casse) è raccolta e basta: registrarlo come
+                -- drop creava il finto mob "Drop Vari", che poi compariva nelle
+                -- classifiche e gonfiava il KPI dei drop.
+                if srcKind == "creature" then
+                    local attributedToNpc = false
+                    for _, src in ipairs(sources) do
+                        if FST.IsNpcGUID(src.guid) then
+                            attributedToNpc = true
+                            local mobName, npcID = ResolveMobName(src.guid)
+                            -- Fallback kill credit if CLEU/chat missed it
+                            if not countedKillGUIDs[src.guid] then
+                                countedKillGUIDs[src.guid] = true
+                                local recentChat = recentChatDeathByName[mobName]
+                                if not recentChat or (now - recentChat) > 5 then
+                                    RecordMobKill(mobName, src.guid, npcID, "loot")
+                                end
                             end
+                            local srcQty = src.count or totalQty
+                            RecordMobDrop(mobName, npcID, itemID, itemName, itemLink, quality, srcQty)
+                            MarkWindowLoot(itemID, itemName, srcQty, now)
                         end
-                        local srcQty = src.count or totalQty
-                        RecordMobDrop(mobName, npcID, itemID, itemName, itemLink, quality, srcQty)
-                        MarkWindowLoot(itemID, itemName, srcQty, now)
-                        changed = true
                     end
-                end
 
-                if not attributedToNpc then
-                    local fallbackName, fallbackNpcID = ResolveFallbackMob(now)
-                    RecordMobDrop(fallbackName or "Drop Vari", fallbackNpcID, itemID, itemName, itemLink, quality, totalQty)
+                    if not attributedToNpc then
+                        local fallbackName, fallbackNpcID = ResolveFallbackMob(now)
+                        if fallbackName then
+                            RecordMobDrop(fallbackName, fallbackNpcID, itemID, itemName, itemLink, quality, totalQty)
+                            MarkWindowLoot(itemID, itemName, totalQty, now)
+                        end
+                    end
+                else
+                    -- Marca comunque la finestra: così il messaggio di chat
+                    -- ("You receive loot: …") non lo registra come drop una seconda volta.
                     MarkWindowLoot(itemID, itemName, totalQty, now)
-                    changed = true
                 end
+                changed = true
             end
         end
     end

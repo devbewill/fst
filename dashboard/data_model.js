@@ -29,14 +29,20 @@
     "7:12": "Incanti",
   };
 
+  // Classi oggetto (non solo Trade Goods): serve a dare un nome anche a quest,
+  // casse, consumabili, invece di lasciare la categoria vuota.
+  var ITEM_CLASS_LABELS = {
+    0: "Consumabili", 1: "Contenitori", 2: "Armi", 3: "Gemme", 4: "Armature",
+    5: "Reagenti", 6: "Munizioni", 7: "Beni commerciali", 8: "Generici",
+    9: "Ricette", 10: "Denaro", 11: "Farette", 12: "Oggetti quest", 13: "Chiavi",
+    14: "Permanenti", 15: "Miscellanea",
+  };
+
   function materialCategory(classID, subclassID) {
     if (classID == null) return null;
     var key = Number(classID) + ":" + (subclassID == null ? "" : Number(subclassID));
     if (MATERIAL_CATEGORIES[key]) return MATERIAL_CATEGORIES[key];
-    // Classi che non sono materiali da professione ma che vale la pena nominare
-    // invece di lasciare "—" (pelli di quest, casse, ricette).
-    var byClass = { 0: "Consumabili", 5: "Reagenti", 9: "Ricette", 12: "Oggetti quest" };
-    return byClass[Number(classID)] || null;
+    return ITEM_CLASS_LABELS[Number(classID)] || null;
   }
 
   function normalizeSkills(raw) {

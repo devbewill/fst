@@ -82,62 +82,6 @@
               "count": 3
             }
           ]
-        },
-        {
-          "name": "Drop Vari",
-          "npcID": null,
-          "kills": 0,
-          "drops": [
-            {
-              "itemID": 3356,
-              "itemName": "Kingsblood",
-              "icon": "inv_misc_herb_03",
-              "quality": 1,
-              "count": 7
-            },
-            {
-              "itemID": 3357,
-              "itemName": "Liferoot",
-              "icon": "inv_misc_root_02",
-              "quality": 1,
-              "count": 5
-            },
-            {
-              "itemID": 2771,
-              "itemName": "Tin Ore",
-              "icon": "inv_ore_tin_01",
-              "quality": 1,
-              "count": 5
-            },
-            {
-              "itemID": 2836,
-              "itemName": "Coarse Stone",
-              "icon": "inv_stone_09",
-              "quality": 1,
-              "count": 3
-            },
-            {
-              "itemID": 3355,
-              "itemName": "Wild Steelbloom",
-              "icon": "inv_misc_flower_01",
-              "quality": 1,
-              "count": 3
-            },
-            {
-              "itemID": 785,
-              "itemName": "Mageroyal",
-              "icon": "inv_jewelry_talisman_03",
-              "quality": 1,
-              "count": 2
-            },
-            {
-              "itemID": 2453,
-              "itemName": "Bruiseweed",
-              "icon": "inv_misc_herb_01",
-              "quality": 1,
-              "count": 1
-            }
-          ]
         }
       ]
     }
@@ -243,11 +187,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 7,
-      "fromObject": 7,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -259,11 +203,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 5,
-      "fromObject": 5,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -275,11 +219,11 @@
       "subclassID": 7,
       "category": "Minerali",
       "count": 5,
-      "fromObject": 5,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -291,11 +235,11 @@
       "subclassID": 7,
       "category": "Minerali",
       "count": 3,
-      "fromObject": 3,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -305,13 +249,13 @@
       "quality": 0,
       "classID": 15,
       "subclassID": 0,
-      "category": null,
+      "category": "Miscellanea",
       "count": 3,
       "fromObject": 0,
-      "fromCreature": 3,
+      "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -323,11 +267,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 3,
-      "fromObject": 3,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -339,11 +283,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 2,
-      "fromObject": 2,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -355,11 +299,11 @@
       "subclassID": 9,
       "category": "Erbe",
       "count": 1,
-      "fromObject": 1,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -372,10 +316,10 @@
       "category": "Oggetti quest",
       "count": 1,
       "fromObject": 0,
-      "fromCreature": 1,
+      "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     },
     {
@@ -388,16 +332,16 @@
       "category": "Consumabili",
       "count": 1,
       "fromObject": 0,
-      "fromCreature": 1,
+      "fromCreature": 0,
       "fromNone": 0,
       "zones": [
-        "Wetlands"
+        "0"
       ]
     }
   ],
   "totals": {
     "kills": 2,
-    "drops": 31,
+    "drops": 5,
     "questsAccepted": 2,
     "questsCompleted": 2,
     "dungeons": 0

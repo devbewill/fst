@@ -12,7 +12,7 @@
       "totalDuration": 2496,
       "totalGoldDelta": 21999,
       "totalKills": 23,
-      "totalDrops": 56,
+      "totalDrops": 20,
       "questsAccepted": 2,
       "questsCompleted": 2,
       "dungeonsCount": 0,
@@ -33,7 +33,7 @@
       "totalDuration": 790,
       "totalGoldDelta": 500,
       "totalKills": 10,
-      "totalDrops": 6,
+      "totalDrops": 2,
       "questsAccepted": 0,
       "questsCompleted": 1,
       "dungeonsCount": 0,
@@ -52,7 +52,7 @@
       "visits": 4,
       "kills": 33,
       "killsPerHour": 73.3,
-      "dropsCount": 62,
+      "dropsCount": 22,
       "sessionsCount": 4,
       "subZones": [
         "Angerfang Encampment",
@@ -454,94 +454,6 @@
         "Rog-WoW Forever"
       ],
       "drops": []
-    },
-    {
-      "name": "Drop Vari",
-      "npcID": null,
-      "totalKills": 0,
-      "totalDrops": 40,
-      "sessionsCount": 3,
-      "zones": [
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-",
-        "Rog-WoW Forever"
-      ],
-      "drops": [
-        {
-          "key": "item:268416",
-          "itemID": 268416,
-          "itemName": "Uncommon Herb Seeds",
-          "icon": null,
-          "quality": 2,
-          "count": 1,
-          "dropRate": 0
-        },
-        {
-          "key": "item:2771",
-          "itemID": 2771,
-          "itemName": "Tin Ore",
-          "icon": "inv_ore_tin_01",
-          "quality": 1,
-          "count": 10,
-          "dropRate": 0
-        },
-        {
-          "key": "item:3356",
-          "itemID": 3356,
-          "itemName": "Kingsblood",
-          "icon": "inv_misc_herb_03",
-          "quality": 1,
-          "count": 8,
-          "dropRate": 0
-        },
-        {
-          "key": "item:2836",
-          "itemID": 2836,
-          "itemName": "Coarse Stone",
-          "icon": "inv_stone_09",
-          "quality": 1,
-          "count": 7,
-          "dropRate": 0
-        },
-        {
-          "key": "item:3357",
-          "itemID": 3357,
-          "itemName": "Liferoot",
-          "icon": "inv_misc_root_02",
-          "quality": 1,
-          "count": 5,
-          "dropRate": 0
-        },
-        {
-          "key": "item:785",
-          "itemID": 785,
-          "itemName": "Mageroyal",
-          "icon": "inv_jewelry_talisman_03",
-          "quality": 1,
-          "count": 4,
-          "dropRate": 0
-        },
-        {
-          "key": "item:3355",
-          "itemID": 3355,
-          "itemName": "Wild Steelbloom",
-          "icon": "inv_misc_flower_01",
-          "quality": 1,
-          "count": 3,
-          "dropRate": 0
-        },
-        {
-          "key": "item:2453",
-          "itemID": 2453,
-          "itemName": "Bruiseweed",
-          "icon": "inv_misc_herb_01",
-          "quality": 1,
-          "count": 2,
-          "dropRate": 0
-        }
-      ]
     }
   ],
   "items": [
@@ -551,7 +463,7 @@
       "itemName": "Uncommon Herb Seeds",
       "icon": null,
       "quality": 2,
-      "totalCount": 2,
+      "totalCount": 1,
       "bestDropRate": 50,
       "sessionsCount": 1,
       "zones": [
@@ -561,13 +473,6 @@
         "Rog-WoW Forever"
       ],
       "sources": [
-        {
-          "mobName": "Drop Vari",
-          "npcID": null,
-          "count": 1,
-          "mobKills": 0,
-          "dropRate": 0
-        },
         {
           "mobName": "Flamesnorting Whelp",
           "npcID": 1044,
@@ -583,124 +488,8 @@
       "itemName": "Kingsblood",
       "icon": "inv_misc_herb_03",
       "quality": 1,
-      "totalCount": 12,
+      "totalCount": 4,
       "bestDropRate": 133.3,
-      "sessionsCount": 2,
-      "zones": [
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Drop Vari",
-          "npcID": null,
-          "count": 8,
-          "mobKills": 0,
-          "dropRate": 0
-        },
-        {
-          "mobName": "Maddened Rotclaw",
-          "npcID": 271334,
-          "count": 4,
-          "mobKills": 3,
-          "dropRate": 133.3
-        }
-      ]
-    },
-    {
-      "key": "item:2771",
-      "itemID": 2771,
-      "itemName": "Tin Ore",
-      "icon": "inv_ore_tin_01",
-      "quality": 1,
-      "totalCount": 10,
-      "bestDropRate": 0,
-      "sessionsCount": 3,
-      "zones": [
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-",
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Drop Vari",
-          "npcID": null,
-          "count": 10,
-          "mobKills": 0,
-          "dropRate": 0
-        }
-      ]
-    },
-    {
-      "key": "item:2836",
-      "itemID": 2836,
-      "itemName": "Coarse Stone",
-      "icon": "inv_stone_09",
-      "quality": 1,
-      "totalCount": 7,
-      "bestDropRate": 0,
-      "sessionsCount": 3,
-      "zones": [
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-",
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Drop Vari",
-          "npcID": null,
-          "count": 7,
-          "mobKills": 0,
-          "dropRate": 0
-        }
-      ]
-    },
-    {
-      "key": "item:785",
-      "itemID": 785,
-      "itemName": "Mageroyal",
-      "icon": "inv_jewelry_talisman_03",
-      "quality": 1,
-      "totalCount": 7,
-      "bestDropRate": 150,
-      "sessionsCount": 2,
-      "zones": [
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Drop Vari",
-          "npcID": null,
-          "count": 4,
-          "mobKills": 0,
-          "dropRate": 0
-        },
-        {
-          "mobName": "Flamesnorting Whelp",
-          "npcID": 1044,
-          "count": 3,
-          "mobKills": 2,
-          "dropRate": 150
-        }
-      ]
-    },
-    {
-      "key": "item:3357",
-      "itemID": 3357,
-      "itemName": "Liferoot",
-      "icon": "inv_misc_root_02",
-      "quality": 1,
-      "totalCount": 5,
-      "bestDropRate": 0,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -710,11 +499,11 @@
       ],
       "sources": [
         {
-          "mobName": "Drop Vari",
-          "npcID": null,
-          "count": 5,
-          "mobKills": 0,
-          "dropRate": 0
+          "mobName": "Maddened Rotclaw",
+          "npcID": 271334,
+          "count": 4,
+          "mobKills": 3,
+          "dropRate": 133.3
         }
       ]
     },
@@ -751,13 +540,13 @@
       ]
     },
     {
-      "key": "item:3355",
-      "itemID": 3355,
-      "itemName": "Wild Steelbloom",
-      "icon": "inv_misc_flower_01",
+      "key": "item:785",
+      "itemID": 785,
+      "itemName": "Mageroyal",
+      "icon": "inv_jewelry_talisman_03",
       "quality": 1,
       "totalCount": 3,
-      "bestDropRate": 0,
+      "bestDropRate": 150,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
@@ -767,11 +556,11 @@
       ],
       "sources": [
         {
-          "mobName": "Drop Vari",
-          "npcID": null,
+          "mobName": "Flamesnorting Whelp",
+          "npcID": 1044,
           "count": 3,
-          "mobKills": 0,
-          "dropRate": 0
+          "mobKills": 2,
+          "dropRate": 150
         }
       ]
     },
@@ -798,31 +587,6 @@
           "count": 2,
           "mobKills": 3,
           "dropRate": 66.7
-        }
-      ]
-    },
-    {
-      "key": "item:2453",
-      "itemID": 2453,
-      "itemName": "Bruiseweed",
-      "icon": "inv_misc_herb_01",
-      "quality": 1,
-      "totalCount": 2,
-      "bestDropRate": 0,
-      "sessionsCount": 2,
-      "zones": [
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Drop Vari",
-          "npcID": null,
-          "count": 2,
-          "mobKills": 0,
-          "dropRate": 0
         }
       ]
     },
@@ -1159,13 +923,12 @@
       "subclassID": 9,
       "category": "Erbe",
       "totalCount": 12,
-      "fromObject": 7,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 2,
       "zones": [
-        "0",
-        "Wetlands"
+        "0"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1180,13 +943,12 @@
       "subclassID": 7,
       "category": "Minerali",
       "totalCount": 8,
-      "fromObject": 5,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 2,
       "zones": [
-        "0",
-        "Wetlands"
+        "0"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1201,13 +963,12 @@
       "subclassID": 9,
       "category": "Erbe",
       "totalCount": 7,
-      "fromObject": 2,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 2,
       "zones": [
-        "0",
-        "Wetlands"
+        "0"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1222,13 +983,12 @@
       "subclassID": 7,
       "category": "Minerali",
       "totalCount": 5,
-      "fromObject": 3,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 2,
       "zones": [
-        "0",
-        "Wetlands"
+        "0"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1243,12 +1003,12 @@
       "subclassID": 9,
       "category": "Erbe",
       "totalCount": 5,
-      "fromObject": 5,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 1,
       "zones": [
-        "Wetlands"
+        "0"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1281,14 +1041,14 @@
       "quality": 0,
       "classID": 15,
       "subclassID": 0,
-      "category": null,
+      "category": "Miscellanea",
       "totalCount": 3,
       "fromObject": 0,
-      "fromCreature": 3,
+      "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 1,
       "zones": [
-        "Wetlands"
+        "0"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1303,12 +1063,12 @@
       "subclassID": 9,
       "category": "Erbe",
       "totalCount": 3,
-      "fromObject": 3,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 1,
       "zones": [
-        "Wetlands"
+        "0"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1323,13 +1083,12 @@
       "subclassID": 9,
       "category": "Erbe",
       "totalCount": 2,
-      "fromObject": 1,
+      "fromObject": 0,
       "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 2,
       "zones": [
-        "0",
-        "Wetlands"
+        "0"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1385,11 +1144,11 @@
       "category": "Oggetti quest",
       "totalCount": 1,
       "fromObject": 0,
-      "fromCreature": 1,
+      "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 1,
       "zones": [
-        "Wetlands"
+        "0"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -1445,11 +1204,11 @@
       "category": "Consumabili",
       "totalCount": 1,
       "fromObject": 0,
-      "fromCreature": 1,
+      "fromCreature": 0,
       "fromNone": 0,
       "sessionsCount": 1,
       "zones": [
-        "Wetlands"
+        "0"
       ],
       "characters": [
         "Rog-WoW Forever"

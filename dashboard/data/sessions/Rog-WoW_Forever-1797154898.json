@@ -157,55 +157,6 @@
           "npcID": 271373,
           "kills": 1,
           "drops": []
-        },
-        {
-          "name": "Drop Vari",
-          "npcID": null,
-          "kills": 0,
-          "drops": [
-            {
-              "itemID": 268416,
-              "itemName": "Uncommon Herb Seeds",
-              "icon": null,
-              "quality": 2,
-              "count": 1
-            },
-            {
-              "itemID": 2771,
-              "itemName": "Tin Ore",
-              "icon": "inv_ore_tin_01",
-              "quality": 1,
-              "count": 3
-            },
-            {
-              "itemID": 2836,
-              "itemName": "Coarse Stone",
-              "icon": "inv_stone_09",
-              "quality": 1,
-              "count": 2
-            },
-            {
-              "itemID": 785,
-              "itemName": "Mageroyal",
-              "icon": "inv_jewelry_talisman_03",
-              "quality": 1,
-              "count": 2
-            },
-            {
-              "itemID": 2453,
-              "itemName": "Bruiseweed",
-              "icon": "inv_misc_herb_01",
-              "quality": 1,
-              "count": 1
-            },
-            {
-              "itemID": 3356,
-              "itemName": "Kingsblood",
-              "icon": "inv_misc_herb_03",
-              "quality": 1,
-              "count": 1
-            }
-          ]
         }
       ]
     }
@@ -435,7 +386,7 @@
   ],
   "totals": {
     "kills": 21,
-    "drops": 25,
+    "drops": 15,
     "questsAccepted": 0,
     "questsCompleted": 0,
     "dungeons": 0
