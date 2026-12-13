@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T14:41:51.359Z",
-  "contentHash": "ffbb66a96d1908f1",
+  "updatedAt": "2026-12-13T20:51:55.141Z",
+  "contentHash": "d8b1232fb439a2c6",
   "totals": {
-    "sessions": 5,
+    "sessions": 6,
     "characters": 2,
-    "duration": 3286,
-    "goldDelta": 22499,
-    "goldPerHour": 24649,
-    "zones": 1,
-    "mobs": 16,
-    "items": 8,
-    "kills": 33,
-    "drops": 14,
-    "questsAccepted": 2,
+    "duration": 5422,
+    "goldDelta": 28458,
+    "goldPerHour": 18895,
+    "zones": 2,
+    "mobs": 23,
+    "items": 25,
+    "kills": 61,
+    "drops": 58,
+    "questsAccepted": 3,
     "questsCompleted": 3,
     "dungeons": 0
   },
@@ -22,6 +22,40 @@
     "Rog-"
   ],
   "sessions": [
+    {
+      "id": "Rog-WoW Forever-1797192974",
+      "file": "Rog-WoW_Forever-1797192974.json",
+      "isLive": false,
+      "character": {
+        "name": "Rog",
+        "realm": "WoW Forever",
+        "fullName": "Rog-WoW Forever",
+        "class": "ROGUE",
+        "classLocalized": "Rogue",
+        "levelStart": 33,
+        "levelEnd": 33,
+        "faction": "Alliance"
+      },
+      "startTime": 1797192974,
+      "endTime": 1797195110,
+      "duration": 2136,
+      "goldStart": 642051,
+      "goldEnd": 648010,
+      "goldDelta": 5959,
+      "goldPerHour": 10043,
+      "currentZone": "Wetlands",
+      "zonesOrder": [
+        "Wetlands",
+        "Arathi Highlands"
+      ],
+      "totals": {
+        "kills": 28,
+        "drops": 44,
+        "questsAccepted": 1,
+        "questsCompleted": 0,
+        "dungeons": 0
+      }
+    },
     {
       "id": "Rog-WoW Forever-1797157207",
       "file": "Rog-WoW_Forever-1797157207.json",
