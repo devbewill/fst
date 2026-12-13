@@ -983,7 +983,14 @@
 
   function renderQueryResultsTable(entity, rows) {
     if (rows.length === 0) {
-      return '<p style="color:var(--text-muted);margin:8px 0">Nessun risultato corrispondente ai filtri selezionati.</p>';
+      // Le due entità nuove restano vuote finché l'addon non gira in gioco:
+      // dirlo, invece di sembrare un deploy rotto.
+      var emptyHints = {
+        gathered: "Nessun materiale registrato: le quantita' arrivano dall'addon mentre raccogli in gioco. Il pulsante DEMO mostra un esempio con dati finti.",
+        professions: "Nessun livello di professione registrato: i livelli arrivano dall'addon in gioco. Il pulsante DEMO mostra un esempio con dati finti.",
+      };
+      return '<p style="color:var(--text-muted);margin:8px 0">' +
+        (emptyHints[entity] || "Nessun risultato corrispondente ai filtri selezionati.") + "</p>";
     }
 
     if (entity === "items") {
