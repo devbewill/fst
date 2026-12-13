@@ -45,15 +45,36 @@
     return ITEM_CLASS_LABELS[Number(classID)] || null;
   }
 
+  // Professioni "vere": crafting + raccolta + secondarie. Tutto il resto che
+  // compare nelle skill line (Poisons, Lockpicking, Riding…) è una skill di
+  // classe, non una professione: resta nei dati ma non nel pannello.
+  var PROFESSION_IDS = {
+    129: "First Aid", 164: "Blacksmithing", 165: "Leatherworking", 171: "Alchemy",
+    182: "Herbalism", 185: "Cooking", 186: "Mining", 197: "Tailoring",
+    202: "Engineering", 333: "Enchanting", 356: "Fishing", 393: "Skinning",
+    755: "Jewelcrafting", 773: "Inscription", 794: "Archaeology",
+  };
+
+  function isProfession(skillId, name) {
+    if (skillId != null && PROFESSION_IDS[Number(skillId)]) return true;
+    if (skillId != null) return false;
+    // Senza id non posso decidere: tengo solo i nomi noti.
+    var wanted = String(name || "").toLowerCase();
+    return Object.keys(PROFESSION_IDS).some(function (k) {
+      return PROFESSION_IDS[k].toLowerCase() === wanted;
+    });
+  }
+
   function normalizeSkills(raw) {
     var out = [];
+    var classSkills = [];
     asArray(raw).forEach(function (s) {
       if (!s || typeof s !== "object") return;
       var name = s.name || s.skillName;
       if (!name) return;
       var rankStart = Number(s.rankStart != null ? s.rankStart : s.rank) || 0;
       var rankEnd = Number(s.rankEnd != null ? s.rankEnd : s.rank) || 0;
-      out.push({
+      var entry = {
         key: s.id ? "skill:" + s.id : "name:" + name,
         name: name,
         id: Number(s.id) || null,
@@ -61,8 +82,11 @@
         rankEnd: rankEnd,
         delta: rankEnd - rankStart,
         max: Number(s.max) || 0,
-      });
+      };
+      if (isProfession(s.id, name)) out.push(entry);
+      else classSkills.push(entry);
     });
+    out.classSkills = classSkills;  // proprietà non enumerata nei JSON, solo runtime
     return out.sort(function (a, b) { return a.name.localeCompare(b.name); });
   }
 
@@ -673,6 +697,9 @@
       var t = s.startTime || 0;
 
       (s.skills || []).forEach(function (sk) {
+        // Le sessioni già salvate contengono tutte le skill line: qui si tengono
+        // solo le professioni vere (Poisons e simili restano nei dati, fuori dai pannelli).
+        if (!isProfession(sk.id, sk.name)) return;
         var key = charFull + "|" + sk.key;
         if (!professionMap[key]) {
           professionMap[key] = {
@@ -1024,6 +1051,7 @@
     normalizeSession: normalizeSession,
     buildSessionSummary: buildSessionSummary,
     buildCatalog: buildCatalog,
+    isProfession: isProfession,
     buildManifest: buildManifest,
     queryCatalog: queryCatalog,
   };

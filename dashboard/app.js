@@ -1559,7 +1559,7 @@
       );
     }).join("");
 
-    var sessionSkills = session.skills || [];
+    var sessionSkills = (session.skills || []).filter(function (sk) { return DM.isProfession(sk.id, sk.name); });
     var skillsHtml = sessionSkills.length === 0
       ? '<p style="color:var(--text-muted)">Nessun livello di professione in questa sessione.</p>'
       : '<table class="table"><thead><tr><th>Professione</th><th>Inizio</th><th>Fine</th><th>Guadagnato</th><th>Max</th></tr></thead><tbody>' +

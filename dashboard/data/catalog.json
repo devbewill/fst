@@ -894,23 +894,6 @@
       "sessionsCount": 2,
       "firstSeen": 1797154898,
       "lastSeen": 1797158256
-    },
-    {
-      "key": "Rog-WoW Forever|skill:40",
-      "skillKey": "skill:40",
-      "name": "Poisons",
-      "skillID": 40,
-      "character": "Rog-WoW Forever",
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "rankStart": 35,
-      "rankEnd": 35,
-      "max": 165,
-      "delta": 0,
-      "sessionsCount": 2,
-      "firstSeen": 1797154898,
-      "lastSeen": 1797158256
     }
   ],
   "gathered": [

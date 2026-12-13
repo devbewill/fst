@@ -211,15 +211,6 @@
       "rankEnd": 102,
       "delta": 0,
       "max": 150
-    },
-    {
-      "key": "skill:40",
-      "name": "Poisons",
-      "id": 40,
-      "rankStart": 35,
-      "rankEnd": 35,
-      "delta": 0,
-      "max": 165
     }
   ],
   "gathering": [
