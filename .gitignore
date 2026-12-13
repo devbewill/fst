@@ -6,6 +6,9 @@ scripts/sync.config.json
 node_modules
 *.log
 
+# Generato da scripts/stamp-build.js (a build time su Vercel, in locale con 'npm run stamp')
+dashboard/build.js
+
 # OS files
 .DS_Store
 Thumbs.db

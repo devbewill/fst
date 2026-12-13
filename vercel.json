@@ -1,6 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
+  "buildCommand": "node scripts/stamp-build.js",
   "outputDirectory": "dashboard",
   "functions": {
     "api/query.js": {

@@ -8,6 +8,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;700&family=Geist:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>
+    // Se un errore JS impedisce alla pagina di aggiornarsi, va visto: senza,
+    // l'utente vede la schermata vecchia e pensa che il deploy non sia passato.
+    window.addEventListener("error", function (ev) {
+      try {
+        var bar = document.getElementById("jsErrorBar");
+        if (!bar) {
+          bar = document.createElement("div");
+          bar.id = "jsErrorBar";
+          bar.style.cssText = "position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#7f1d1d;color:#fff;" +
+            "font:12px/1.45 system-ui,sans-serif;padding:8px 12px;white-space:pre-wrap";
+          (document.body || document.documentElement).appendChild(bar);
+        }
+        var where = (ev.filename || "").split("/").pop();
+        bar.textContent = "Errore JS: " + (ev.message || ev.error) + " @ " + where + ":" + ev.lineno;
+      } catch (_) {}
+    });
+  </script>
 </head>
 <body>
   <header class="topbar">
@@ -59,6 +77,7 @@
     <main id="mainContent" class="main"></main>
   </div>
 
+  <script src="build.js"></script>
   <script src="lua_parser.js"></script>
   <script src="data_model.js"></script>
   <script src="app.js"></script>

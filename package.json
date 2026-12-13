@@ -9,6 +9,7 @@
     "sync:dry": "node scripts/sync-sessions.js --dry-run",
     "dev": "node scripts/dev-server.js",
     "fixture": "node scripts/make-fixture.js",
+    "stamp": "node scripts/stamp-build.js",
     "check:lua": "node scripts/check-lua-syntax.js",
     "install:auto": "bash scripts/install-automation.sh",
     "uninstall:auto": "bash scripts/uninstall-automation.sh"

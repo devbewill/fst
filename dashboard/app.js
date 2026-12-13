@@ -1709,7 +1709,11 @@
   }
 
   function render() {
-    document.getElementById("fileStatus").textContent = state.sourceLabel;
+    var statusText = state.sourceLabel;
+    if (window.FST_BUILD && window.FST_BUILD.sha) {
+      statusText += " · build " + window.FST_BUILD.sha;
+    }
+    document.getElementById("fileStatus").textContent = statusText;
     document.getElementById("reloadFileBtn").style.display = state.fileHandle ? "inline-flex" : "none";
     document.getElementById("refreshHostedBtn").style.display = state.isHttp ? "inline-flex" : "none";
 
