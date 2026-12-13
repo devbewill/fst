@@ -931,6 +931,70 @@
       );
     }).join("");
 
+    // Professioni e materiali: stanno anche nella Panoramica, non solo in Esplora,
+    // perche' e' la prima schermata che si guarda.
+    var professionsRes = DM.queryCatalog(state.catalog, state.manifest, {
+      entity: "professions",
+      character: state.characterFilter,
+      q: state.searchQuery,
+      sort: "delta",
+      dir: "desc",
+    });
+    var professionsRows = professionsRes.items || [];
+
+    var professionsHtml = professionsRows.length === 0
+      ? '<p style="color:var(--text-muted)">Nessun livello di professione registrato. I livelli arrivano dall&#39;addon in gioco; DEMO mostra un esempio.</p>'
+      : '<table class="table"><thead><tr><th>Professione</th><th>Personaggio</th><th>Inizio</th><th>Ora</th><th>Guadagnato</th><th>Max</th></tr></thead><tbody>' +
+        professionsRows.slice(0, 12).map(function (p) {
+          var delta = Number(p.delta) || 0;
+          return (
+            "<tr>" +
+              "<td><strong>" + escapeHtml(p.name) + "</strong></td>" +
+              '<td style="font-size:12px;color:var(--text-muted)">' + escapeHtml(p.character) + "</td>" +
+              "<td>" + (p.rankStart || 0) + "</td>" +
+              '<td><strong style="color:var(--ink)">' + (p.rankEnd || 0) + "</strong></td>" +
+              '<td style="color:' + (delta > 0 ? "#22c55e" : "var(--text-dim)") + '">' + (delta > 0 ? "+" + delta : "0") + "</td>" +
+              "<td>" + (p.max || "—") + "</td>" +
+            "</tr>"
+          );
+        }).join("") + "</tbody></table>";
+
+    var gatheredRes = DM.queryCatalog(state.catalog, state.manifest, {
+      entity: "gathered",
+      character: state.characterFilter,
+      q: state.searchQuery,
+      sort: "totalCount",
+      dir: "desc",
+    });
+    var gatheredRows = gatheredRes.items || [];
+    var categoryTotals = {};
+    gatheredRows.forEach(function (g) {
+      var cat = g.category || "Altro";
+      categoryTotals[cat] = (categoryTotals[cat] || 0) + (Number(g.totalCount) || 0);
+    });
+    var categoryChips = Object.keys(categoryTotals)
+      .sort(function (a, b) { return categoryTotals[b] - categoryTotals[a]; })
+      .map(function (cat) {
+        return '<span class="pill">' + escapeHtml(cat) + " · x" + categoryTotals[cat] + "</span>";
+      }).join(" ");
+
+    var gatheredHtml = gatheredRows.length === 0
+      ? '<p style="color:var(--text-muted)">Nessun materiale registrato. Le quantita&#39; arrivano dall&#39;addon mentre raccogli in gioco; DEMO mostra un esempio.</p>'
+      : '<div style="margin-bottom:8px">' + categoryChips + "</div>" +
+        '<table class="table"><thead><tr><th>Materiale</th><th>Categoria</th><th>Qta</th><th>Nodo</th><th>Cadavere</th><th>Altro</th></tr></thead><tbody>' +
+        gatheredRows.slice(0, 10).map(function (g) {
+          return (
+            "<tr>" +
+              '<td><strong class="q-' + (g.quality || 1) + '">' + escapeHtml(g.itemName) + "</strong></td>" +
+              '<td style="font-size:12px">' + escapeHtml(g.category || "—") + "</td>" +
+              '<td><strong style="color:var(--ink)">x' + g.totalCount + "</strong></td>" +
+              "<td>" + (g.fromObject || 0) + "</td>" +
+              "<td>" + (g.fromCreature || 0) + "</td>" +
+              "<td>" + (g.fromNone || 0) + "</td>" +
+            "</tr>"
+          );
+        }).join("") + "</tbody></table>";
+
     return (
       '<div class="session-header">' +
         "<div>" +
@@ -950,6 +1014,8 @@
       "</div>" +
       renderGoldChart(filtered) +
       '<div class="panel"><h3 class="panel-title">Tempo &amp; Kill per Zona (Top 12)</h3>' + zoneBarsHtml + "</div>" +
+      '<div class="panel"><h3 class="panel-title">Professioni</h3>' + professionsHtml + "</div>" +
+      '<div class="panel"><h3 class="panel-title">Materiali Raccolti</h3>' + gatheredHtml + "</div>" +
       '<div class="panel"><h3 class="panel-title">Storico Dungeon</h3>' +
         (dungeonRuns.length === 0
           ? '<p style="color:var(--text-muted)">Nessun dungeon registrato nelle sessioni selezionate.</p>'
@@ -1493,6 +1559,43 @@
       );
     }).join("");
 
+    var sessionSkills = session.skills || [];
+    var skillsHtml = sessionSkills.length === 0
+      ? '<p style="color:var(--text-muted)">Nessun livello di professione in questa sessione.</p>'
+      : '<table class="table"><thead><tr><th>Professione</th><th>Inizio</th><th>Fine</th><th>Guadagnato</th><th>Max</th></tr></thead><tbody>' +
+        sessionSkills.map(function (sk) {
+          var d = Number(sk.delta) || 0;
+          return (
+            "<tr>" +
+              "<td><strong>" + escapeHtml(sk.name) + "</strong></td>" +
+              "<td>" + (sk.rankStart || 0) + "</td>" +
+              '<td><strong style="color:var(--ink)">' + (sk.rankEnd || 0) + "</strong></td>" +
+              '<td style="color:' + (d > 0 ? "#22c55e" : "var(--text-dim)") + '">' + (d > 0 ? "+" + d : "0") + "</td>" +
+              "<td>" + (sk.max || "—") + "</td>" +
+            "</tr>"
+          );
+        }).join("") + "</tbody></table>";
+
+    var sessionGather = session.gathering || [];
+    var gatherTotalQty = sessionGather.reduce(function (acc, g) { return acc + (Number(g.count) || 0); }, 0);
+    var gatherHtml = sessionGather.length === 0
+      ? '<p style="color:var(--text-muted)">Nessun materiale raccolto in questa sessione.</p>'
+      : '<p style="color:var(--text-muted);margin:0 0 8px">' + gatherTotalQty + " oggetti in " + sessionGather.length + " tipi</p>" +
+        '<table class="table"><thead><tr><th>Materiale</th><th>Categoria</th><th>Qta</th><th>Nodo</th><th>Cadavere</th><th>Altro</th><th>Zone</th></tr></thead><tbody>' +
+        sessionGather.map(function (g) {
+          return (
+            "<tr>" +
+              '<td><strong class="q-' + (g.quality || 1) + '">' + escapeHtml(g.itemName) + "</strong></td>" +
+              '<td style="font-size:12px">' + escapeHtml(g.category || "—") + "</td>" +
+              '<td><strong style="color:var(--ink)">x' + g.count + "</strong></td>" +
+              "<td>" + (g.fromObject || 0) + "</td>" +
+              "<td>" + (g.fromCreature || 0) + "</td>" +
+              "<td>" + (g.fromNone || 0) + "</td>" +
+              '<td style="color:var(--text-muted);font-size:12px">' + escapeHtml((g.zones || []).join(", ")) + "</td>" +
+            "</tr>"
+          );
+        }).join("") + "</tbody></table>";
+
     return (
       '<div class="panel"><h3 class="panel-title">Ripartizione Tempo per Zona</h3>' +
         (barsHtml || '<p style="color:var(--text-muted)">Nessuna zona visitata.</p>') +
@@ -1501,7 +1604,9 @@
         '<div class="panel-title"><span>Mob Uccisi &amp; Drop per Zona</span></div>' +
         '<div class="filter-row">' + qualityBtns + "</div>" +
         (zoneCardsHtml || '<p style="color:var(--text-muted)">Nessun dato registrato.</p>') +
-      "</div>"
+      "</div>" +
+      '<div class="panel"><h3 class="panel-title">Professioni</h3>' + skillsHtml + "</div>" +
+      '<div class="panel"><h3 class="panel-title">Materiali Raccolti</h3>' + gatherHtml + "</div>"
     );
   }
 
