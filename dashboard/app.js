@@ -603,6 +603,41 @@
       },
     ];
 
+    // Professioni e materiali nella demo: senza questi due blocchi le tab
+    // Professione/Materiali restano vuote (in gioco li produce l'addon).
+    var demoOlder = demoSessions[1];
+    var demoNewer = demoSessions[0];
+
+    demoOlder.skills = {
+      "skill:182": { name: "Herbalism", id: 182, rankStart: 42, rankEnd: 50, max: 150 },
+      "skill:186": { name: "Mining", id: 186, rankStart: 58, rankEnd: 64, max: 150 },
+      "skill:129": { name: "First Aid", id: 129, rankStart: 45, rankEnd: 48, max: 225 },
+      "skill:185": { name: "Cooking", id: 185, rankStart: 8, rankEnd: 12, max: 150 },
+      "skill:356": { name: "Fishing", id: 356, rankStart: 1, rankEnd: 5, max: 75 },
+    };
+    demoOlder.gathering = {
+      "item:2447": { itemID: 2447, itemName: "Peacebloom", quality: 1, classID: 7, subclassID: 9, count: 16, src: { object: 16 }, zones: { "Loch Modan": 16 } },
+      "item:2770": { itemID: 2770, itemName: "Copper Ore", quality: 1, classID: 7, subclassID: 7, count: 22, src: { object: 22 }, zones: { "Loch Modan": 22 } },
+      "item:2318": { itemID: 2318, itemName: "Light Leather", quality: 1, classID: 7, subclassID: 6, count: 14, src: { creature: 14 }, zones: { "Loch Modan": 14 } },
+      "item:6291": { itemID: 6291, itemName: "Raw Brilliant Smallfish", quality: 1, classID: 7, subclassID: 8, count: 4, src: { none: 4 }, zones: { "Loch Modan": 4 } },
+    };
+
+    demoNewer.skills = {
+      "skill:182": { name: "Herbalism", id: 182, rankStart: 50, rankEnd: 58, max: 150 },
+      "skill:186": { name: "Mining", id: 186, rankStart: 64, rankEnd: 70, max: 150 },
+      "skill:129": { name: "First Aid", id: 129, rankStart: 48, rankEnd: 51, max: 225 },
+      "skill:185": { name: "Cooking", id: 185, rankStart: 12, rankEnd: 15, max: 150 },
+      "skill:356": { name: "Fishing", id: 356, rankStart: 5, rankEnd: 9, max: 75 },
+    };
+    demoNewer.gathering = {
+      "item:2447": { itemID: 2447, itemName: "Peacebloom", quality: 1, classID: 7, subclassID: 9, count: 12, src: { object: 11, none: 1 }, zones: { Westfall: 12 } },
+      "item:765": { itemID: 765, itemName: "Silverleaf", quality: 1, classID: 7, subclassID: 9, count: 9, src: { object: 9 }, zones: { Westfall: 9 } },
+      "item:2771": { itemID: 2771, itemName: "Tin Ore", quality: 1, classID: 7, subclassID: 7, count: 9, src: { object: 9 }, zones: { "Loch Modan": 9 } },
+      "item:2589": { itemID: 2589, itemName: "Linen Cloth", quality: 1, classID: 7, subclassID: 5, count: 31, src: { creature: 31 }, zones: { Westfall: 31 } },
+      "item:2318": { itemID: 2318, itemName: "Light Leather", quality: 1, classID: 7, subclassID: 6, count: 8, src: { creature: 8 }, zones: { Westfall: 8 } },
+      "item:6291": { itemID: 6291, itemName: "Raw Brilliant Smallfish", quality: 1, classID: 7, subclassID: 8, count: 7, src: { none: 7 }, zones: { Westfall: 7 } },
+    };
+
     var normalized = demoSessions.map(function (s) { return DM.normalizeSession(s, false); });
     setLocalSessions(normalized, "Dati Demo (Esempio)", "demo", false);
   }
