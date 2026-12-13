@@ -53,6 +53,8 @@
     "completed": []
   },
   "dungeons": [],
+  "skills": [],
+  "gathering": [],
   "totals": {
     "kills": 0,
     "drops": 0,

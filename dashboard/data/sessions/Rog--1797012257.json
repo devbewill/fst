@@ -142,6 +142,8 @@
     ]
   },
   "dungeons": [],
+  "skills": [],
+  "gathering": [],
   "totals": {
     "kills": 10,
     "drops": 6,

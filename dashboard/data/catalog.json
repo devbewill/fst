@@ -1,6 +1,27 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "characters": [
+    {
+      "fullName": "Rog-WoW Forever",
+      "name": "Rog",
+      "realm": "WoW Forever",
+      "class": "ROGUE",
+      "classLocalized": "Rogue",
+      "faction": "Alliance",
+      "sessionsCount": 2,
+      "totalDuration": 1447,
+      "totalGoldDelta": 871,
+      "totalKills": 21,
+      "totalDrops": 25,
+      "questsAccepted": 0,
+      "questsCompleted": 0,
+      "dungeonsCount": 0,
+      "levelMin": 33,
+      "levelMax": 33,
+      "firstSeen": 1797013693,
+      "lastSeen": 1797156309,
+      "goldPerHour": 2167
+    },
     {
       "fullName": "Rog-",
       "name": "Rog",
@@ -21,42 +42,25 @@
       "firstSeen": 1797012234,
       "lastSeen": 1797013046,
       "goldPerHour": 2278
-    },
-    {
-      "fullName": "Rog-WoW Forever",
-      "name": "Rog",
-      "realm": "WoW Forever",
-      "class": "ROGUE",
-      "classLocalized": "Rogue",
-      "faction": "Alliance",
-      "sessionsCount": 1,
-      "totalDuration": 36,
-      "totalGoldDelta": 0,
-      "totalKills": 0,
-      "totalDrops": 0,
-      "questsAccepted": 0,
-      "questsCompleted": 0,
-      "dungeonsCount": 0,
-      "levelMin": 33,
-      "levelMax": 33,
-      "firstSeen": 1797013693,
-      "lastSeen": 1797013729,
-      "goldPerHour": 0
     }
   ],
   "zones": [
     {
       "name": "Wetlands",
       "mapID": 1437,
-      "timeSpent": 306,
-      "visits": 2,
-      "kills": 10,
-      "killsPerHour": 117.6,
-      "dropsCount": 6,
-      "sessionsCount": 2,
+      "timeSpent": 573,
+      "visits": 3,
+      "kills": 31,
+      "killsPerHour": 194.8,
+      "dropsCount": 31,
+      "sessionsCount": 3,
       "subZones": [
         "Direforge Hill",
+        "Dragonmaw Gates",
+        "Dragonmaw Retreat",
         "Dun Modr",
+        "Mosshide Fen",
+        "Raptor Ridge",
         "The Green Belt"
       ],
       "characters": [
@@ -65,40 +69,40 @@
       ],
       "topMobs": [
         {
+          "name": "Dragonmaw Reclaimer",
+          "kills": 5
+        },
+        {
+          "name": "Dragonmaw Soulbinder",
+          "kills": 5
+        },
+        {
+          "name": "Dragonmaw Infiltrator",
+          "kills": 4
+        },
+        {
+          "name": "Maddened Rotclaw",
+          "kills": 3
+        },
+        {
           "name": "Dark Iron Saboteur",
           "kills": 2
         },
         {
-          "name": "Maddened Rotclaw",
+          "name": "Flamesnorting Whelp",
           "kills": 2
-        },
-        {
-          "name": "Voidwalker Minion",
-          "kills": 2
-        },
-        {
-          "name": "Balgaras the Foul",
-          "kills": 1
-        },
-        {
-          "name": "Dark Iron Demolitionist",
-          "kills": 1
-        },
-        {
-          "name": "Dark Iron Dwarf",
-          "kills": 1
         }
       ]
     },
     {
       "name": "Eastern Kingdoms",
       "mapID": 1415,
-      "timeSpent": 3,
-      "visits": 3,
+      "timeSpent": 6,
+      "visits": 4,
       "kills": 0,
       "killsPerHour": 0,
       "dropsCount": 0,
-      "sessionsCount": 3,
+      "sessionsCount": 4,
       "subZones": [],
       "characters": [
         "Rog-",
@@ -108,6 +112,120 @@
     }
   ],
   "mobs": [
+    {
+      "name": "Dragonmaw Reclaimer",
+      "npcID": 271351,
+      "totalKills": 5,
+      "totalDrops": 3,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:2592",
+          "itemID": 2592,
+          "itemName": "Wool Cloth",
+          "icon": "inv_fabric_wool_01",
+          "quality": 1,
+          "count": 2,
+          "dropRate": 40
+        },
+        {
+          "key": "item:248691",
+          "itemID": 248691,
+          "itemName": "Waylaid Crate: Flowering Expert Herbs",
+          "icon": null,
+          "quality": 1,
+          "count": 1,
+          "dropRate": 20
+        }
+      ]
+    },
+    {
+      "name": "Dragonmaw Soulbinder",
+      "npcID": 271348,
+      "totalKills": 5,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Dragonmaw Infiltrator",
+      "npcID": 271346,
+      "totalKills": 4,
+      "totalDrops": 2,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:2592",
+          "itemID": 2592,
+          "itemName": "Wool Cloth",
+          "icon": "inv_fabric_wool_01",
+          "quality": 1,
+          "count": 2,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
+      "name": "Maddened Rotclaw",
+      "npcID": 271334,
+      "totalKills": 3,
+      "totalDrops": 7,
+      "sessionsCount": 2,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-",
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:3356",
+          "itemID": 3356,
+          "itemName": "Kingsblood",
+          "icon": "inv_misc_herb_03",
+          "quality": 1,
+          "count": 4,
+          "dropRate": 133.3
+        },
+        {
+          "key": "item:3730",
+          "itemID": 3730,
+          "itemName": "Big Bear Meat",
+          "icon": "inv_misc_food_14",
+          "quality": 1,
+          "count": 2,
+          "dropRate": 66.7
+        },
+        {
+          "key": "item:11407",
+          "itemID": 11407,
+          "itemName": "Torn Bear Pelt",
+          "icon": "inv_misc_pelt_bear_ruin_05",
+          "quality": 1,
+          "count": 1,
+          "dropRate": 33.3
+        }
+      ]
+    },
     {
       "name": "Dark Iron Saboteur",
       "npcID": 1052,
@@ -123,28 +241,51 @@
       "drops": []
     },
     {
-      "name": "Maddened Rotclaw",
-      "npcID": 271334,
+      "name": "Flamesnorting Whelp",
+      "npcID": 1044,
       "totalKills": 2,
-      "totalDrops": 1,
+      "totalDrops": 4,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
       ],
       "characters": [
-        "Rog-"
+        "Rog-WoW Forever"
       ],
       "drops": [
         {
-          "key": "item:3730",
-          "itemID": 3730,
-          "itemName": "Big Bear Meat",
-          "icon": "inv_misc_food_14",
-          "quality": 1,
+          "key": "item:268416",
+          "itemID": 268416,
+          "itemName": "Uncommon Herb Seeds",
+          "icon": null,
+          "quality": 2,
           "count": 1,
           "dropRate": 50
+        },
+        {
+          "key": "item:785",
+          "itemID": 785,
+          "itemName": "Mageroyal",
+          "icon": "inv_jewelry_talisman_03",
+          "quality": 1,
+          "count": 3,
+          "dropRate": 150
         }
       ]
+    },
+    {
+      "name": "Succubus Minion",
+      "npcID": 10928,
+      "totalKills": 2,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
     },
     {
       "name": "Voidwalker Minion",
@@ -157,6 +298,20 @@
       ],
       "characters": [
         "Rog-"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Ados",
+      "npcID": 271338,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
       ],
       "drops": []
     },
@@ -227,25 +382,40 @@
       "drops": []
     },
     {
-      "name": "Drop Vari",
-      "npcID": null,
-      "totalKills": 0,
-      "totalDrops": 4,
+      "name": "Subdued Dragonspawn",
+      "npcID": 271373,
+      "totalKills": 1,
+      "totalDrops": 0,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
       ],
       "characters": [
-        "Rog-"
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Drop Vari",
+      "npcID": null,
+      "totalKills": 0,
+      "totalDrops": 14,
+      "sessionsCount": 2,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-",
+        "Rog-WoW Forever"
       ],
       "drops": [
         {
-          "key": "item:2836",
-          "itemID": 2836,
-          "itemName": "Coarse Stone",
-          "icon": "inv_stone_09",
-          "quality": 1,
-          "count": 2,
+          "key": "item:268416",
+          "itemID": 268416,
+          "itemName": "Uncommon Herb Seeds",
+          "icon": null,
+          "quality": 2,
+          "count": 1,
           "dropRate": 0
         },
         {
@@ -254,7 +424,43 @@
           "itemName": "Tin Ore",
           "icon": "inv_ore_tin_01",
           "quality": 1,
+          "count": 5,
+          "dropRate": 0
+        },
+        {
+          "key": "item:2836",
+          "itemID": 2836,
+          "itemName": "Coarse Stone",
+          "icon": "inv_stone_09",
+          "quality": 1,
+          "count": 4,
+          "dropRate": 0
+        },
+        {
+          "key": "item:785",
+          "itemID": 785,
+          "itemName": "Mageroyal",
+          "icon": "inv_jewelry_talisman_03",
+          "quality": 1,
           "count": 2,
+          "dropRate": 0
+        },
+        {
+          "key": "item:2453",
+          "itemID": 2453,
+          "itemName": "Bruiseweed",
+          "icon": "inv_misc_herb_01",
+          "quality": 1,
+          "count": 1,
+          "dropRate": 0
+        },
+        {
+          "key": "item:3356",
+          "itemID": 3356,
+          "itemName": "Kingsblood",
+          "icon": "inv_misc_herb_03",
+          "quality": 1,
+          "count": 1,
           "dropRate": 0
         }
       ]
@@ -262,21 +468,92 @@
   ],
   "items": [
     {
-      "key": "item:2836",
-      "itemID": 2836,
-      "itemName": "Coarse Stone",
-      "icon": "inv_stone_09",
-      "quality": 1,
+      "key": "item:268416",
+      "itemID": 268416,
+      "itemName": "Uncommon Herb Seeds",
+      "icon": null,
+      "quality": 2,
       "totalCount": 2,
-      "bestDropRate": 0,
+      "bestDropRate": 50,
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
       ],
       "characters": [
-        "Rog-"
+        "Rog-WoW Forever"
       ],
       "sources": [
+        {
+          "mobName": "Drop Vari",
+          "npcID": null,
+          "count": 1,
+          "mobKills": 0,
+          "dropRate": 0
+        },
+        {
+          "mobName": "Flamesnorting Whelp",
+          "npcID": 1044,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
+      "key": "item:3356",
+      "itemID": 3356,
+      "itemName": "Kingsblood",
+      "icon": "inv_misc_herb_03",
+      "quality": 1,
+      "totalCount": 5,
+      "bestDropRate": 133.3,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Maddened Rotclaw",
+          "npcID": 271334,
+          "count": 4,
+          "mobKills": 3,
+          "dropRate": 133.3
+        },
+        {
+          "mobName": "Drop Vari",
+          "npcID": null,
+          "count": 1,
+          "mobKills": 0,
+          "dropRate": 0
+        }
+      ]
+    },
+    {
+      "key": "item:785",
+      "itemID": 785,
+      "itemName": "Mageroyal",
+      "icon": "inv_jewelry_talisman_03",
+      "quality": 1,
+      "totalCount": 5,
+      "bestDropRate": 150,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Flamesnorting Whelp",
+          "npcID": 1044,
+          "count": 3,
+          "mobKills": 2,
+          "dropRate": 150
+        },
         {
           "mobName": "Drop Vari",
           "npcID": null,
@@ -292,22 +569,81 @@
       "itemName": "Tin Ore",
       "icon": "inv_ore_tin_01",
       "quality": 1,
-      "totalCount": 2,
+      "totalCount": 5,
       "bestDropRate": 0,
-      "sessionsCount": 1,
+      "sessionsCount": 2,
       "zones": [
         "Wetlands"
       ],
       "characters": [
-        "Rog-"
+        "Rog-",
+        "Rog-WoW Forever"
       ],
       "sources": [
         {
           "mobName": "Drop Vari",
           "npcID": null,
-          "count": 2,
+          "count": 5,
           "mobKills": 0,
           "dropRate": 0
+        }
+      ]
+    },
+    {
+      "key": "item:2836",
+      "itemID": 2836,
+      "itemName": "Coarse Stone",
+      "icon": "inv_stone_09",
+      "quality": 1,
+      "totalCount": 4,
+      "bestDropRate": 0,
+      "sessionsCount": 2,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-",
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Drop Vari",
+          "npcID": null,
+          "count": 4,
+          "mobKills": 0,
+          "dropRate": 0
+        }
+      ]
+    },
+    {
+      "key": "item:2592",
+      "itemID": 2592,
+      "itemName": "Wool Cloth",
+      "icon": "inv_fabric_wool_01",
+      "quality": 1,
+      "totalCount": 4,
+      "bestDropRate": 50,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Dragonmaw Infiltrator",
+          "npcID": 271346,
+          "count": 2,
+          "mobKills": 4,
+          "dropRate": 50
+        },
+        {
+          "mobName": "Dragonmaw Reclaimer",
+          "npcID": 271351,
+          "count": 2,
+          "mobKills": 5,
+          "dropRate": 40
         }
       ]
     },
@@ -317,22 +653,48 @@
       "itemName": "Big Bear Meat",
       "icon": "inv_misc_food_14",
       "quality": 1,
-      "totalCount": 1,
-      "bestDropRate": 50,
-      "sessionsCount": 1,
+      "totalCount": 2,
+      "bestDropRate": 66.7,
+      "sessionsCount": 2,
       "zones": [
         "Wetlands"
       ],
       "characters": [
-        "Rog-"
+        "Rog-",
+        "Rog-WoW Forever"
       ],
       "sources": [
         {
           "mobName": "Maddened Rotclaw",
           "npcID": 271334,
+          "count": 2,
+          "mobKills": 3,
+          "dropRate": 66.7
+        }
+      ]
+    },
+    {
+      "key": "item:2453",
+      "itemID": 2453,
+      "itemName": "Bruiseweed",
+      "icon": "inv_misc_herb_01",
+      "quality": 1,
+      "totalCount": 1,
+      "bestDropRate": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Drop Vari",
+          "npcID": null,
           "count": 1,
-          "mobKills": 2,
-          "dropRate": 50
+          "mobKills": 0,
+          "dropRate": 0
         }
       ]
     },
@@ -360,6 +722,56 @@
           "dropRate": 100
         }
       ]
+    },
+    {
+      "key": "item:11407",
+      "itemID": 11407,
+      "itemName": "Torn Bear Pelt",
+      "icon": "inv_misc_pelt_bear_ruin_05",
+      "quality": 1,
+      "totalCount": 1,
+      "bestDropRate": 33.3,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Maddened Rotclaw",
+          "npcID": 271334,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
+        }
+      ]
+    },
+    {
+      "key": "item:248691",
+      "itemID": 248691,
+      "itemName": "Waylaid Crate: Flowering Expert Herbs",
+      "icon": null,
+      "quality": 1,
+      "totalCount": 1,
+      "bestDropRate": 20,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Dragonmaw Reclaimer",
+          "npcID": 271351,
+          "count": 1,
+          "mobKills": 5,
+          "dropRate": 20
+        }
+      ]
     }
   ],
   "quests": [
@@ -377,5 +789,311 @@
       "sessionId": "Rog--1797012257"
     }
   ],
-  "dungeons": []
+  "dungeons": [],
+  "professions": [
+    {
+      "key": "Rog-WoW Forever|skill:182",
+      "skillKey": "skill:182",
+      "name": "Herbalism",
+      "skillID": 182,
+      "character": "Rog-WoW Forever",
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "rankStart": 178,
+      "rankEnd": 181,
+      "max": 225,
+      "delta": 3,
+      "sessionsCount": 1,
+      "firstSeen": 1797154898,
+      "lastSeen": 1797156309
+    },
+    {
+      "key": "Rog-WoW Forever|skill:185",
+      "skillKey": "skill:185",
+      "name": "Cooking",
+      "skillID": 185,
+      "character": "Rog-WoW Forever",
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "rankStart": 27,
+      "rankEnd": 27,
+      "max": 75,
+      "delta": 0,
+      "sessionsCount": 1,
+      "firstSeen": 1797154898,
+      "lastSeen": 1797156309
+    },
+    {
+      "key": "Rog-WoW Forever|skill:129",
+      "skillKey": "skill:129",
+      "name": "First Aid",
+      "skillID": 129,
+      "character": "Rog-WoW Forever",
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "rankStart": 150,
+      "rankEnd": 150,
+      "max": 225,
+      "delta": 0,
+      "sessionsCount": 1,
+      "firstSeen": 1797154898,
+      "lastSeen": 1797156309
+    },
+    {
+      "key": "Rog-WoW Forever|skill:356",
+      "skillKey": "skill:356",
+      "name": "Fishing",
+      "skillID": 356,
+      "character": "Rog-WoW Forever",
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "rankStart": 1,
+      "rankEnd": 1,
+      "max": 75,
+      "delta": 0,
+      "sessionsCount": 1,
+      "firstSeen": 1797154898,
+      "lastSeen": 1797156309
+    },
+    {
+      "key": "Rog-WoW Forever|skill:186",
+      "skillKey": "skill:186",
+      "name": "Mining",
+      "skillID": 186,
+      "character": "Rog-WoW Forever",
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "rankStart": 102,
+      "rankEnd": 102,
+      "max": 150,
+      "delta": 0,
+      "sessionsCount": 1,
+      "firstSeen": 1797154898,
+      "lastSeen": 1797156309
+    },
+    {
+      "key": "Rog-WoW Forever|skill:40",
+      "skillKey": "skill:40",
+      "name": "Poisons",
+      "skillID": 40,
+      "character": "Rog-WoW Forever",
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "rankStart": 35,
+      "rankEnd": 35,
+      "max": 165,
+      "delta": 0,
+      "sessionsCount": 1,
+      "firstSeen": 1797154898,
+      "lastSeen": 1797156309
+    }
+  ],
+  "gathered": [
+    {
+      "key": "item:3356",
+      "itemID": 3356,
+      "itemName": "Kingsblood",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 5,
+      "fromObject": 5,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:785",
+      "itemID": 785,
+      "itemName": "Mageroyal",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 5,
+      "fromObject": 5,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2592",
+      "itemID": 2592,
+      "itemName": "Wool Cloth",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 5,
+      "category": "Stoffe",
+      "totalCount": 4,
+      "fromObject": 0,
+      "fromCreature": 4,
+      "fromNone": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2771",
+      "itemID": 2771,
+      "itemName": "Tin Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "totalCount": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2836",
+      "itemID": 2836,
+      "itemName": "Coarse Stone",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "totalCount": 2,
+      "fromObject": 2,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:268416",
+      "itemID": 268416,
+      "itemName": "Uncommon Herb Seeds",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 2,
+      "fromObject": 2,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3730",
+      "itemID": 3730,
+      "itemName": "Big Bear Meat",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2453",
+      "itemID": 2453,
+      "itemName": "Bruiseweed",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:11407",
+      "itemID": 11407,
+      "itemName": "Torn Bear Pelt",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": null,
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:248691",
+      "itemID": 248691,
+      "itemName": "Waylaid Crate: Flowering Expert Herbs",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 8,
+      "category": null,
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    }
+  ]
 }

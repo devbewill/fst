@@ -1,6 +1,11 @@
 {
+  "785": "inv_jewelry_talisman_03",
+  "2453": "inv_misc_herb_01",
+  "2592": "inv_fabric_wool_01",
   "2771": "inv_ore_tin_01",
   "2836": "inv_stone_09",
+  "3356": "inv_misc_herb_03",
   "3639": "inv_misc_ear_human_01",
-  "3730": "inv_misc_food_14"
+  "3730": "inv_misc_food_14",
+  "11407": "inv_misc_pelt_bear_ruin_05"
 }
