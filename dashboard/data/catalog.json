@@ -1,5 +1,1314 @@
 {
   "schemaVersion": 2,
+  "farming": [
+    {
+      "id": "Rog-WoW Forever-1797255567",
+      "zones": [
+        {
+          "name": "Wetlands",
+          "seconds": 202,
+          "mobs": []
+        },
+        {
+          "name": "Arathi Highlands",
+          "seconds": 4651,
+          "mobs": [
+            {
+              "name": "Plains Creeper",
+              "kills": 10,
+              "drops": [
+                {
+                  "itemID": 7416,
+                  "itemName": "Phalanx Bracers of Strength",
+                  "count": 1,
+                  "vendor": 1442
+                },
+                {
+                  "itemID": 1081,
+                  "itemName": "Crisp Spider Meat",
+                  "count": 3,
+                  "vendor": 50
+                },
+                {
+                  "itemID": 2251,
+                  "itemName": "Gooey Spider Leg",
+                  "count": 1,
+                  "vendor": 12
+                },
+                {
+                  "itemID": 5637,
+                  "itemName": "Large Fang",
+                  "count": 1,
+                  "vendor": 75
+                },
+                {
+                  "itemID": 3182,
+                  "itemName": "Spider's Silk",
+                  "count": 1,
+                  "vendor": 387
+                },
+                {
+                  "itemID": 4337,
+                  "itemName": "Thick Spider's Silk",
+                  "count": 1,
+                  "vendor": 750
+                },
+                {
+                  "itemID": 1074,
+                  "itemName": "Hard Spider Leg Tip",
+                  "count": 5,
+                  "vendor": 491
+                },
+                {
+                  "itemID": 878,
+                  "itemName": "Fist-sized Spinneret",
+                  "count": 2,
+                  "vendor": 56
+                }
+              ]
+            },
+            {
+              "name": "Syndicate Mercenary",
+              "kills": 10,
+              "drops": [
+                {
+                  "itemID": 6986,
+                  "itemName": "Crimson Lotus",
+                  "count": 1,
+                  "vendor": 50
+                }
+              ]
+            },
+            {
+              "name": "Syndicate Pathstalker",
+              "kills": 7,
+              "drops": [
+                {
+                  "itemID": 1529,
+                  "itemName": "Jade",
+                  "count": 1,
+                  "vendor": 700
+                },
+                {
+                  "itemID": 5113,
+                  "itemName": "Mark of the Syndicate",
+                  "count": 1,
+                  "vendor": 250
+                }
+              ]
+            },
+            {
+              "name": "Syndicate Highwayman",
+              "kills": 6,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 5,
+                  "vendor": 150
+                },
+                {
+                  "itemID": 6986,
+                  "itemName": "Crimson Lotus",
+                  "count": 1,
+                  "vendor": 50
+                }
+              ]
+            },
+            {
+              "name": "Highland Thrasher",
+              "kills": 5,
+              "drops": [
+                {
+                  "itemID": 3685,
+                  "itemName": "Raptor Egg",
+                  "count": 3,
+                  "vendor": 71
+                },
+                {
+                  "itemID": 4461,
+                  "itemName": "Raptor Hide",
+                  "count": 2,
+                  "vendor": 208
+                },
+                {
+                  "itemID": 5637,
+                  "itemName": "Large Fang",
+                  "count": 1,
+                  "vendor": 75
+                },
+                {
+                  "itemID": 12184,
+                  "itemName": "Raptor Flesh",
+                  "count": 1,
+                  "vendor": 87
+                }
+              ]
+            },
+            {
+              "name": "Syndicate Smuggler",
+              "kills": 2,
+              "drops": [
+                {
+                  "itemID": 17124,
+                  "itemName": "Syndicate Emblem",
+                  "count": 2,
+                  "vendor": 0
+                }
+              ]
+            },
+            {
+              "name": "Witherbark Axe Thrower",
+              "kills": 2,
+              "drops": [
+                {
+                  "itemID": 216483,
+                  "itemName": "Witherbark Mallet",
+                  "count": 1,
+                  "vendor": 0
+                }
+              ]
+            },
+            {
+              "name": "Witherbark Headhunter",
+              "kills": 2,
+              "drops": [
+                {
+                  "itemID": 216483,
+                  "itemName": "Witherbark Mallet",
+                  "count": 1,
+                  "vendor": 0
+                }
+              ]
+            },
+            {
+              "name": "Drywhisker Kobold",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Highland Strider",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 3685,
+                  "itemName": "Raptor Egg",
+                  "count": 1,
+                  "vendor": 71
+                }
+              ]
+            },
+            {
+              "name": "Witherbark Witch Doctor",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 4718,
+                  "itemName": "Nightsky Mantle",
+                  "count": 1,
+                  "vendor": 2223
+                },
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 2,
+                  "vendor": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Dun Morogh",
+          "seconds": 50,
+          "mobs": []
+        },
+        {
+          "name": "Ironforge",
+          "seconds": 51,
+          "mobs": []
+        }
+      ],
+      "nodes": [
+        {
+          "key": "item:2771",
+          "itemID": 2771,
+          "itemName": "Tin Ore",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 33,
+          "fromObject": 33,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 25,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:2836",
+          "itemID": 2836,
+          "itemName": "Coarse Stone",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 20,
+          "fromObject": 20,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 15,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:3821",
+          "itemID": 3821,
+          "itemName": "Goldthorn",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 12,
+          "fromObject": 12,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 150,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:3358",
+          "itemID": 3358,
+          "itemName": "Khadgar's Whisker",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 8,
+          "fromObject": 8,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 175,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:3357",
+          "itemID": 3357,
+          "itemName": "Liferoot",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 4,
+          "fromObject": 4,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 75,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:2453",
+          "itemID": 2453,
+          "itemName": "Bruiseweed",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 25,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:3356",
+          "itemID": 3356,
+          "itemName": "Kingsblood",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 30,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:1529",
+          "itemID": 1529,
+          "itemName": "Jade",
+          "quality": 2,
+          "classID": 7,
+          "subclassID": 11,
+          "category": "Beni commerciali",
+          "count": 2,
+          "fromObject": 1,
+          "fromCreature": 1,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 700,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:3385",
+          "itemID": 3385,
+          "itemName": "Lesser Mana Potion",
+          "quality": 1,
+          "classID": 0,
+          "subclassID": 1,
+          "category": "Consumabili",
+          "count": 2,
+          "fromObject": 2,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 30,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:249391",
+          "itemID": 249391,
+          "itemName": "Pyrite",
+          "quality": 2,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 2,
+          "fromObject": 2,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 100,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:3818",
+          "itemID": 3818,
+          "itemName": "Fadeleaf",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 125,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:1206",
+          "itemID": 1206,
+          "itemName": "Moss Agate",
+          "quality": 2,
+          "classID": 7,
+          "subclassID": 11,
+          "category": "Beni commerciali",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 400,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:1707",
+          "itemID": 1707,
+          "itemName": "Stormwind Brie",
+          "quality": 1,
+          "classID": 0,
+          "subclassID": 5,
+          "category": "Consumabili",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 62,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:1708",
+          "itemID": 1708,
+          "itemName": "Sweet Nectar",
+          "quality": 1,
+          "classID": 0,
+          "subclassID": 5,
+          "category": "Consumabili",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 50,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:3771",
+          "itemID": 3771,
+          "itemName": "Wild Hog Shank",
+          "quality": 1,
+          "classID": 0,
+          "subclassID": 5,
+          "category": "Consumabili",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 50,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:3355",
+          "itemID": 3355,
+          "itemName": "Wild Steelbloom",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 50,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Rog-WoW Forever-1797192974",
+      "zones": [
+        {
+          "name": "Wetlands",
+          "seconds": 154,
+          "mobs": []
+        },
+        {
+          "name": "Arathi Highlands",
+          "seconds": 1980,
+          "mobs": [
+            {
+              "name": "Giant Plains Creeper",
+              "kills": 7,
+              "drops": [
+                {
+                  "itemID": 1207,
+                  "itemName": "Murphstar of Spirit",
+                  "count": 1,
+                  "vendor": 9892
+                },
+                {
+                  "itemID": 2251,
+                  "itemName": "Gooey Spider Leg",
+                  "count": 3,
+                  "vendor": 12
+                },
+                {
+                  "itemID": 1081,
+                  "itemName": "Crisp Spider Meat",
+                  "count": 2,
+                  "vendor": 50
+                },
+                {
+                  "itemID": 878,
+                  "itemName": "Fist-sized Spinneret",
+                  "count": 3,
+                  "vendor": 56
+                },
+                {
+                  "itemID": 1074,
+                  "itemName": "Hard Spider Leg Tip",
+                  "count": 3,
+                  "vendor": 491
+                },
+                {
+                  "itemID": 4585,
+                  "itemName": "Dripping Spider Mandible",
+                  "count": 1,
+                  "vendor": 583
+                }
+              ]
+            },
+            {
+              "name": "Plains Creeper",
+              "kills": 7,
+              "drops": [
+                {
+                  "itemID": 2251,
+                  "itemName": "Gooey Spider Leg",
+                  "count": 4,
+                  "vendor": 12
+                },
+                {
+                  "itemID": 1081,
+                  "itemName": "Crisp Spider Meat",
+                  "count": 2,
+                  "vendor": 50
+                },
+                {
+                  "itemID": 3182,
+                  "itemName": "Spider's Silk",
+                  "count": 2,
+                  "vendor": 387
+                },
+                {
+                  "itemID": 878,
+                  "itemName": "Fist-sized Spinneret",
+                  "count": 3,
+                  "vendor": 56
+                },
+                {
+                  "itemID": 1074,
+                  "itemName": "Hard Spider Leg Tip",
+                  "count": 3,
+                  "vendor": 491
+                },
+                {
+                  "itemID": 4585,
+                  "itemName": "Dripping Spider Mandible",
+                  "count": 1,
+                  "vendor": 583
+                }
+              ]
+            },
+            {
+              "name": "Highland Thrasher",
+              "kills": 5,
+              "drops": [
+                {
+                  "itemID": 10289,
+                  "itemName": "Durable Hat of the Sorcerer",
+                  "count": 1,
+                  "vendor": 1557
+                },
+                {
+                  "itemID": 3685,
+                  "itemName": "Raptor Egg",
+                  "count": 1,
+                  "vendor": 71
+                },
+                {
+                  "itemID": 4461,
+                  "itemName": "Raptor Hide",
+                  "count": 1,
+                  "vendor": 208
+                }
+              ]
+            },
+            {
+              "name": "Syndicate Highwayman",
+              "kills": 4,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 5,
+                  "vendor": 150
+                },
+                {
+                  "itemID": 1710,
+                  "itemName": "Greater Healing Potion",
+                  "count": 1,
+                  "vendor": 125
+                },
+                {
+                  "itemID": 5113,
+                  "itemName": "Mark of the Syndicate",
+                  "count": 1,
+                  "vendor": 250
+                }
+              ]
+            },
+            {
+              "name": "Syndicate Mercenary",
+              "kills": 3,
+              "drops": [
+                {
+                  "itemID": 4338,
+                  "itemName": "Mageweave Cloth",
+                  "count": 1,
+                  "vendor": 250
+                },
+                {
+                  "itemID": 5113,
+                  "itemName": "Mark of the Syndicate",
+                  "count": 1,
+                  "vendor": 250
+                }
+              ]
+            },
+            {
+              "name": "Highland Strider",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 4461,
+                  "itemName": "Raptor Hide",
+                  "count": 1,
+                  "vendor": 208
+                }
+              ]
+            },
+            {
+              "name": "Mesa Buzzard",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 1529,
+                  "itemName": "Jade",
+                  "count": 1,
+                  "vendor": 700
+                },
+                {
+                  "itemID": 5636,
+                  "itemName": "Delicate Feather",
+                  "count": 1,
+                  "vendor": 75
+                },
+                {
+                  "itemID": 5829,
+                  "itemName": "Razor-sharp Beak",
+                  "count": 1,
+                  "vendor": 804
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "key": "item:3355",
+          "itemID": 3355,
+          "itemName": "Wild Steelbloom",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 12,
+          "fromObject": 12,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 50,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:2771",
+          "itemID": 2771,
+          "itemName": "Tin Ore",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 11,
+          "fromObject": 11,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 25,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:2836",
+          "itemID": 2836,
+          "itemName": "Coarse Stone",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 8,
+          "fromObject": 8,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 15,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:3358",
+          "itemID": 3358,
+          "itemName": "Khadgar's Whisker",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 8,
+          "fromObject": 8,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 175,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:3821",
+          "itemID": 3821,
+          "itemName": "Goldthorn",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 5,
+          "fromObject": 5,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 150,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:2775",
+          "itemID": 2775,
+          "itemName": "Silver Ore",
+          "quality": 2,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 75,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:2453",
+          "itemID": 2453,
+          "itemName": "Bruiseweed",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 2,
+          "fromObject": 2,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 25,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:3818",
+          "itemID": 3818,
+          "itemName": "Fadeleaf",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 125,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Rog-WoW Forever-1797157207",
+      "zones": [
+        {
+          "name": "Wetlands",
+          "seconds": 1047,
+          "mobs": [
+            {
+              "name": "Dragonmaw Raider",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 248686,
+                  "itemName": "Waylaid Crate: Journeyman Herbs",
+                  "count": 1,
+                  "vendor": null
+                }
+              ]
+            },
+            {
+              "name": "Golm",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 280397,
+                  "itemName": "Heart of Golm",
+                  "count": 1,
+                  "vendor": null
+                },
+                {
+                  "itemID": 4553,
+                  "itemName": "Jagged Piece of Stone",
+                  "count": 3,
+                  "vendor": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "key": "item:3356",
+          "itemID": 3356,
+          "itemName": "Kingsblood",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 7,
+          "fromObject": 7,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": null,
+          "zones": [
+            "Wetlands"
+          ]
+        },
+        {
+          "key": "item:3357",
+          "itemID": 3357,
+          "itemName": "Liferoot",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 5,
+          "fromObject": 5,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": null,
+          "zones": [
+            "Wetlands"
+          ]
+        },
+        {
+          "key": "item:2771",
+          "itemID": 2771,
+          "itemName": "Tin Ore",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 5,
+          "fromObject": 5,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": null,
+          "zones": [
+            "Wetlands"
+          ]
+        },
+        {
+          "key": "item:2836",
+          "itemID": 2836,
+          "itemName": "Coarse Stone",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": null,
+          "zones": [
+            "Wetlands"
+          ]
+        },
+        {
+          "key": "item:3355",
+          "itemID": 3355,
+          "itemName": "Wild Steelbloom",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": null,
+          "zones": [
+            "Wetlands"
+          ]
+        },
+        {
+          "key": "item:785",
+          "itemID": 785,
+          "itemName": "Mageroyal",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 2,
+          "fromObject": 2,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": null,
+          "zones": [
+            "Wetlands"
+          ]
+        },
+        {
+          "key": "item:2453",
+          "itemID": 2453,
+          "itemName": "Bruiseweed",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": null,
+          "zones": [
+            "Wetlands"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Rog-WoW Forever-1797154898",
+      "zones": [
+        {
+          "name": "Wetlands",
+          "seconds": 267,
+          "mobs": [
+            {
+              "name": "Dragonmaw Reclaimer",
+              "kills": 5,
+              "drops": [
+                {
+                  "itemID": 2592,
+                  "itemName": "Wool Cloth",
+                  "count": 2,
+                  "vendor": null
+                },
+                {
+                  "itemID": 248691,
+                  "itemName": "Waylaid Crate: Flowering Expert Herbs",
+                  "count": 1,
+                  "vendor": null
+                }
+              ]
+            },
+            {
+              "name": "Dragonmaw Soulbinder",
+              "kills": 5,
+              "drops": []
+            },
+            {
+              "name": "Dragonmaw Infiltrator",
+              "kills": 4,
+              "drops": [
+                {
+                  "itemID": 2592,
+                  "itemName": "Wool Cloth",
+                  "count": 2,
+                  "vendor": null
+                }
+              ]
+            },
+            {
+              "name": "Flamesnorting Whelp",
+              "kills": 2,
+              "drops": []
+            },
+            {
+              "name": "Succubus Minion",
+              "kills": 2,
+              "drops": []
+            },
+            {
+              "name": "Ados",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Maddened Rotclaw",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 3730,
+                  "itemName": "Big Bear Meat",
+                  "count": 1,
+                  "vendor": null
+                },
+                {
+                  "itemID": 11407,
+                  "itemName": "Torn Bear Pelt",
+                  "count": 1,
+                  "vendor": null
+                }
+              ]
+            },
+            {
+              "name": "Subdued Dragonspawn",
+              "kills": 1,
+              "drops": []
+            }
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "key": "item:3356",
+          "itemID": 3356,
+          "itemName": "Kingsblood",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 5,
+          "fromObject": 5,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": null,
+          "zones": [
+            "Wetlands"
+          ]
+        },
+        {
+          "key": "item:785",
+          "itemID": 785,
+          "itemName": "Mageroyal",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 5,
+          "fromObject": 5,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": null,
+          "zones": [
+            "Wetlands"
+          ]
+        },
+        {
+          "key": "item:2771",
+          "itemID": 2771,
+          "itemName": "Tin Ore",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": null,
+          "zones": [
+            "Wetlands"
+          ]
+        },
+        {
+          "key": "item:2836",
+          "itemID": 2836,
+          "itemName": "Coarse Stone",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 2,
+          "fromObject": 2,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": null,
+          "zones": [
+            "Wetlands"
+          ]
+        },
+        {
+          "key": "item:268416",
+          "itemID": 268416,
+          "itemName": "Uncommon Herb Seeds",
+          "quality": 2,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 2,
+          "fromObject": 2,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": null,
+          "zones": [
+            "Wetlands"
+          ]
+        },
+        {
+          "key": "item:2453",
+          "itemID": 2453,
+          "itemName": "Bruiseweed",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": null,
+          "zones": [
+            "Wetlands"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Rog-WoW Forever-1797013693",
+      "zones": [
+        {
+          "name": "Wetlands",
+          "seconds": 4,
+          "mobs": []
+        }
+      ],
+      "nodes": []
+    },
+    {
+      "id": "Rog--1797012257",
+      "zones": [
+        {
+          "name": "Wetlands",
+          "seconds": 302,
+          "mobs": [
+            {
+              "name": "Dark Iron Saboteur",
+              "kills": 2,
+              "drops": []
+            },
+            {
+              "name": "Maddened Rotclaw",
+              "kills": 2,
+              "drops": [
+                {
+                  "itemID": 3730,
+                  "itemName": "Big Bear Meat",
+                  "count": 1,
+                  "vendor": null
+                }
+              ]
+            },
+            {
+              "name": "Voidwalker Minion",
+              "kills": 2,
+              "drops": []
+            },
+            {
+              "name": "Balgaras the Foul",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 3639,
+                  "itemName": "Ear of Balgaras",
+                  "count": 1,
+                  "vendor": null
+                }
+              ]
+            },
+            {
+              "name": "Dark Iron Demolitionist",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Dark Iron Dwarf",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Dark Iron Tunneler",
+              "kills": 1,
+              "drops": []
+            }
+          ]
+        }
+      ],
+      "nodes": []
+    },
+    {
+      "id": "Rog--1797012234",
+      "zones": [],
+      "nodes": []
+    }
+  ],
   "characters": [
     {
       "fullName": "Rog-WoW Forever",
@@ -8,40 +1317,19 @@
       "class": "ROGUE",
       "classLocalized": "Rogue",
       "faction": "Alliance",
-      "sessionsCount": 5,
-      "totalDuration": 9595,
-      "totalGoldDelta": 34895,
-      "totalKills": 98,
-      "totalDrops": 95,
+      "sessionsCount": 7,
+      "totalDuration": 10385,
+      "totalGoldDelta": 35395,
+      "totalKills": 108,
+      "totalDrops": 97,
       "questsAccepted": 3,
-      "questsCompleted": 3,
-      "dungeonsCount": 0,
-      "levelMin": 33,
-      "levelMax": 33,
-      "firstSeen": 1797013693,
-      "lastSeen": 1797260530,
-      "goldPerHour": 13092
-    },
-    {
-      "fullName": "Rog-",
-      "name": "Rog",
-      "realm": "WoW Forever",
-      "class": "ROGUE",
-      "classLocalized": "Rogue",
-      "faction": "Alliance",
-      "sessionsCount": 2,
-      "totalDuration": 790,
-      "totalGoldDelta": 500,
-      "totalKills": 10,
-      "totalDrops": 2,
-      "questsAccepted": 0,
-      "questsCompleted": 1,
+      "questsCompleted": 4,
       "dungeonsCount": 0,
       "levelMin": 33,
       "levelMax": 33,
       "firstSeen": 1797012234,
-      "lastSeen": 1797013046,
-      "goldPerHour": 2278
+      "lastSeen": 1797260530,
+      "goldPerHour": 12270
     }
   ],
   "zones": [
@@ -123,7 +1411,6 @@
         "Whelgar's Excavation Site"
       ],
       "characters": [
-        "Rog-",
         "Rog-WoW Forever"
       ],
       "topMobs": [
@@ -654,7 +1941,6 @@
         "Wetlands"
       ],
       "characters": [
-        "Rog-",
         "Rog-WoW Forever"
       ],
       "drops": [
@@ -690,7 +1976,7 @@
         "Wetlands"
       ],
       "characters": [
-        "Rog-"
+        "Rog-WoW Forever"
       ],
       "drops": []
     },
@@ -792,7 +2078,7 @@
         "Wetlands"
       ],
       "characters": [
-        "Rog-"
+        "Rog-WoW Forever"
       ],
       "drops": []
     },
@@ -870,7 +2156,7 @@
         "Wetlands"
       ],
       "characters": [
-        "Rog-"
+        "Rog-WoW Forever"
       ],
       "drops": [
         {
@@ -895,7 +2181,7 @@
         "Wetlands"
       ],
       "characters": [
-        "Rog-"
+        "Rog-WoW Forever"
       ],
       "drops": []
     },
@@ -909,7 +2195,7 @@
         "Wetlands"
       ],
       "characters": [
-        "Rog-"
+        "Rog-WoW Forever"
       ],
       "drops": []
     },
@@ -923,7 +2209,7 @@
         "Wetlands"
       ],
       "characters": [
-        "Rog-"
+        "Rog-WoW Forever"
       ],
       "drops": []
     },
@@ -1472,7 +2758,6 @@
         "Wetlands"
       ],
       "characters": [
-        "Rog-",
         "Rog-WoW Forever"
       ],
       "sources": [
@@ -1591,7 +2876,7 @@
         "Wetlands"
       ],
       "characters": [
-        "Rog-"
+        "Rog-WoW Forever"
       ],
       "sources": [
         {
@@ -2149,7 +3434,7 @@
       "timestamp": 1797012805,
       "xpReward": 3350,
       "moneyReward": 0,
-      "character": "Rog-",
+      "character": "Rog-WoW Forever",
       "characterName": "Rog",
       "characterClass": "ROGUE",
       "sessionId": "Rog--1797012257"

@@ -102,3 +102,13 @@ Oltre alla vista **Esplora & Query** integrata nella dashboard, su Vercel (e in 
   `GET /api/query?sessionId=<SESSION_ID>`
 
 La dashboard continua inoltre a funzionare anche **offline** aprendo direttamente `dashboard/index.html` via `file://` e trascinando `ForeverSessionTracker.lua`.
+
+## Economia e farming (1.5.0)
+
+In Panoramica e nelle singole sessioni, **Dove farmare** ordina le zone per valore dei drop per ora di permanenza e i mob per valore per kill. La proposta richiede almeno 10 kill in due sessioni, prezzi per almeno l’80% delle unità e nessun singolo pezzo oltre metà del valore. I drop precedenti alla 1.5 hanno origine ignota. Nelle nuove sessioni le attribuzioni dedotte dalla chat richiedono un mob recente nella stessa zona senza altre specie negli ultimi cinque secondi.
+
+Commissione (5%) e quota venduta (100%) sono ipotesi modificabili. Il valore per unità è il massimo tra mercante e prezzo di mercato corretto per le due percentuali. Depositi esclusi, invenduto a zero. Il calcolatore accetta costi totali e prezzi unitari in rame. La colonna di variazione usa almeno tre osservazioni nei sette giorni precedenti al prezzo disponibile. Il sync con push tenta di aggiornare le quotazioni quando importa nuove sessioni, conservando la cache in caso di errore.
+
+Entrate e uscite misurano le variazioni osservate del portafoglio dalla versione 1.5, inclusi scambi e vendite. Non sommare le stime al saldo. I materiali provenienti da nodi sono separati dai drop dei mob.
+
+Verifiche locali con `node scripts/check-model.js`, `node scripts/check-economy.js` e `luac5.1 -p` su ogni file Lua.

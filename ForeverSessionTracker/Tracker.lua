@@ -268,7 +268,12 @@ local function RecordMobKill(mobName, guid, npcID, source)
         dg.kills = (dg.kills or 0) + 1
     end
 
+    local now = time()
+    local ambiguous = lastKilledMob and now - lastKilledMob.time <= 5
+        and (lastKilledMob.name ~= mobName or lastKilledMob.ambiguous)
     lastKilledMob = {
+        ambiguous = ambiguous,
+        zone = zoneName,
         name = mobName,
         npcID = npcID,
         guid = guid,
@@ -278,7 +283,7 @@ local function RecordMobKill(mobName, guid, npcID, source)
     FST.NotifyChanged()
 end
 
-local function RecordMobDrop(mobName, npcID, itemID, itemName, itemLink, quality, quantity)
+local function RecordMobDrop(mobName, npcID, itemID, itemName, itemLink, quality, quantity, direct)
     local session = FST.session
     if not session or not itemName or itemName == "" then
         return
@@ -332,6 +337,8 @@ local function RecordMobDrop(mobName, npcID, itemID, itemName, itemLink, quality
         dropEntry.vendorPrice = FST.GetItemSellPrice(itemLink, itemID)
     end
 
+    local key = direct and "directCount" or "inferredCount"
+    dropEntry[key] = (dropEntry[key] or 0) + qty
     dropEntry.count = (dropEntry.count or 0) + qty
     session.totals.drops = (session.totals.drops or 0) + qty
 end
@@ -386,15 +393,11 @@ local function ConsumeWindowLoot(itemID, itemName, qty, now)
 end
 
 local function ResolveFallbackMob(now)
-    if lastKilledMob and (now - (lastKilledMob.time or 0)) <= 30 then
-        return lastKilledMob.name, lastKilledMob.npcID
+    if not lastKilledMob or lastKilledMob.ambiguous or now - lastKilledMob.time > 5
+        or lastKilledMob.zone ~= FST.GetPlayerZoneInfo() then
+        return nil, nil
     end
-    local tGuid = FST.SafeCall(UnitGUID, "target")
-    local tDead = FST.SafeCall(UnitIsDead, "target")
-    if tGuid and tDead and FST.IsNpcGUID(tGuid) then
-        return ResolveMobName(tGuid)
-    end
-    return nil, nil
+    return lastKilledMob.name, lastKilledMob.npcID
 end
 
 local function RecordGathering(srcKind, itemID, itemName, quality, classID, subclassID, count)
@@ -504,7 +507,7 @@ local function ProcessLootWindow()
                                 end
                             end
                             local srcQty = src.count or totalQty
-                            RecordMobDrop(mobName, npcID, itemID, itemName, itemLink, quality, srcQty)
+                            RecordMobDrop(mobName, npcID, itemID, itemName, itemLink, quality, srcQty, true)
                             MarkWindowLoot(itemID, itemName, srcQty, now)
                         end
                     end
@@ -887,7 +890,7 @@ Tracker:SetScript("OnEvent", function(_, event, ...)
         if FST.session and not isLeavingWorld then
             local money = FST.SafeCall(GetMoney)
             if money ~= nil then
-                FST.session.goldEnd = money
+                FST.UpdateMoney(FST.session, money)
                 FST.NotifyChanged()
             end
         end

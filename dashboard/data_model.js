@@ -204,6 +204,8 @@
               icon: d.icon || null,
               quality: Number(d.quality != null ? d.quality : 1),
               count: count,
+              directCount: Number(d.directCount) || undefined,
+              inferredCount: Number(d.inferredCount) || undefined,
               vendor: d.vendorPrice != null ? Number(d.vendorPrice)
                 : (d.vendor != null ? Number(d.vendor) : null),
             };
@@ -235,6 +237,8 @@
               icon: d.icon || null,
               quality: Number(d.quality != null ? d.quality : 1),
               count: count,
+              directCount: Number(d.directCount) || undefined,
+              inferredCount: Number(d.inferredCount) || undefined,
               vendor: d.vendorPrice != null ? Number(d.vendorPrice)
                 : (d.vendor != null ? Number(d.vendor) : null),
             };
@@ -350,7 +354,7 @@
       character: {
         name: charName,
         realm: charRealm,
-        fullName: charObj.fullName || (charName + "-" + charRealm),
+        fullName: charObj.fullName && charObj.fullName !== charName + "-" ? charObj.fullName : charName + "-" + charRealm,
         class: charObj.class || "UNKNOWN",
         classLocalized: charObj.classLocalized || "",
         levelStart: Number(charObj.levelStart) || 1,
@@ -363,6 +367,8 @@
       duration: duration,
       goldStart: goldStart,
       goldEnd: goldEnd,
+      moneyIn: raw.moneyIn == null ? undefined : Number(raw.moneyIn),
+      moneyOut: raw.moneyOut == null ? undefined : Number(raw.moneyOut),
       goldDelta: goldDelta,
       goldPerHour: duration > 0 ? Math.round((goldDelta / duration) * 3600) : 0,
       currentZone: (raw.currentZone && !isContinentName(raw.currentZone))
@@ -395,6 +401,8 @@
       duration: session.duration,
       goldStart: session.goldStart,
       goldEnd: session.goldEnd,
+      moneyIn: session.moneyIn,
+      moneyOut: session.moneyOut,
       goldDelta: session.goldDelta,
       goldPerHour: session.goldPerHour,
       currentZone: session.currentZone,
@@ -866,6 +874,21 @@
 
     return {
       schemaVersion: 2,
+      farming: sessions.map(function (s) {
+        return {
+          id: s.id,
+          zones: s.zonesOrder.map(function (name) {
+            var zone = s.zones[name];
+            return { name: name, seconds: zone.timeSpent, mobs: zone.mobs.map(function (m) {
+              return { name: m.name, kills: m.kills, drops: m.drops.map(function (d) {
+                return { itemID: d.itemID, itemName: d.itemName, count: d.count, vendor: d.vendor,
+                  directCount: d.directCount, inferredCount: d.inferredCount };
+              }) };
+            }) };
+          }),
+          nodes: (s.gathering || []).filter(function (g) { return g.fromObject > 0; })
+        };
+      }),
       characters: characters,
       zones: zones,
       mobs: mobs,

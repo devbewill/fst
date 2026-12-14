@@ -964,3 +964,13 @@ html, body {
     grid-template-columns: 120px 1fr 90px;
   }
 }
+
+.kpi-grid.loot-metrics { grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); }
+.loot-detail { margin-top: 14px; }
+.loot-detail summary { cursor: pointer; color: var(--ink); font-weight: 600; }
+.loot-detail > div { overflow-x: auto; margin-top: 10px; }
+.loot-detail td:not(:first-child) { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.farm-form { display:flex; gap: 12px; align-items:center; flex-wrap:wrap; margin:14px 0; }
+.farm-form label { font-size:13px; font-weight:600; }
+.farm-form input { width:80px; padding:7px; color:var(--ink); background:transparent; border:1px solid var(--text-dim); border-radius:6px; }
+.loot-detail th { white-space:nowrap; }

@@ -427,7 +427,7 @@ async function parseSavedVariablesFile(file, { attempts = 3, quietMs = 1200, qui
         const parsed = LuaParser.parseSavedVariables(text);
         const db = parsed && parsed.ForeverSessionTrackerDB;
         if (!db || typeof db !== "object") lastErr = new Error("ForeverSessionTrackerDB non trovato");
-        else return db;
+        else return { db, text };
       } catch (err) {
         lastErr = err;
       }
@@ -463,9 +463,9 @@ async function main() {
 
   for (const luaFile of luaFiles) {
     if (!args.quiet) console.log(`[FST Sync] Reading ${luaFile}`);
-    let db;
+    let db, text;
     try {
-      db = await parseSavedVariablesFile(luaFile, { quietMs: args.waitMs, quiet: args.quiet });
+      ({ db, text } = await parseSavedVariablesFile(luaFile, { quietMs: args.waitMs, quiet: args.quiet }));
       parsedFiles++;
     } catch (err) {
       console.warn(`[FST Sync] Skipping ${luaFile}: ${err.message} (si riproverà al prossimo evento)`);
@@ -478,7 +478,7 @@ async function main() {
       const norm = DataModel.normalizeSession(rawSession, false);
       if (norm) incoming.push(norm);
     }
-    sourceFiles.set(luaFile, { db, rawCount: rawSessions.length, normCount: incoming.length });
+    sourceFiles.set(luaFile, { db, text, rawCount: rawSessions.length, normCount: incoming.length });
 
     if (includeLive && db.activeSession && typeof db.activeSession === "object") {
       const liveNorm = DataModel.normalizeSession(db.activeSession, true);
@@ -568,6 +568,15 @@ async function main() {
   }
 
   if (args.commit) {
+    // Aggiornamento facoltativo, solo sul catalogo reale, mai durante dry-run.
+    if (args.push && args.outDir === DEFAULT_OUT_DIR && newSessions.length) {
+      try {
+        execFileSync(process.execPath, [path.join(__dirname, "fetch-prices.js")],
+          { stdio: "inherit", timeout: 12000 });
+      } catch (_) {
+        console.warn("[FST Sync] Prezzi non aggiornati, continuo con lo storico disponibile.");
+      }
+    }
     const result = commitAndPush(args.outDir, newSessions, updatedSessions, args.push, args.quiet);
     // Svuota il file solo se il push è andato a buon fine: è l'unico momento in
     // cui sappiamo che lo storico è al sicuro sul remoto.
@@ -581,6 +590,10 @@ async function main() {
           continue;
         }
         try {
+          if (fs.readFileSync(file, "utf8") !== state.text) {
+            console.warn("[FST Sync] Salvataggio cambiato durante il sync, sorgente lasciata intatta.");
+            continue;
+          }
           clearSourceSessions(file, state.db, args.quiet);
         } catch (err) {
           console.warn(`[FST Sync] Impossibile svuotare ${file}: ${err.message}`);

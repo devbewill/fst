@@ -3,7 +3,7 @@
 ## Title: Forever Session Tracker
 ## Notes: Registra in sola lettura zone, mob uccisi, drop per zona, quest, gold, dungeon e durata della sessione per WoW Forever.
 ## Author: ForeverSessionTracker
-## Version: 1.4.0
+## Version: 1.5.0
 ## SavedVariables: ForeverSessionTrackerDB
 
 Core.lua

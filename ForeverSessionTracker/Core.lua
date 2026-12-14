@@ -1,7 +1,7 @@
 local ADDON_NAME, FST = ...
 _G.ForeverSessionTracker = FST
 
-FST.version = "1.0.0"
+FST.version = "1.5.0"
 FST._isReloading = false
 FST.session = nil
 FST.activeDungeonIndex = nil
@@ -407,6 +407,8 @@ local function CreateNewSession()
         duration = 0,
         goldStart = money,
         goldEnd = money,
+        moneyIn = 0,
+        moneyOut = 0,
         currentZone = zone,
         zonesOrder = {},
         zones = {},
@@ -427,6 +429,17 @@ local function CreateNewSession()
     }
 
     return session
+end
+
+-- Both PLAYER_MONEY and periodic snapshots may see the same balance.
+function FST.UpdateMoney(session, money)
+    if type(money) ~= "number" then return end
+    local delta = money - (session.goldEnd or money)
+    if session.moneyIn ~= nil and session.moneyOut ~= nil then
+        session.moneyIn = session.moneyIn + math.max(delta, 0)
+        session.moneyOut = session.moneyOut + math.max(-delta, 0)
+    end
+    session.goldEnd = money
 end
 
 function FST.FlushTimeAccumulators(now, isLogout)
@@ -460,7 +473,7 @@ function FST.FlushTimeAccumulators(now, isLogout)
     if not isLogout then
         local money = FST.SafeCall(GetMoney)
         if money ~= nil then
-            session.goldEnd = money
+            FST.UpdateMoney(session, money)
         end
         local lvl = FST.SafeCall(UnitLevel, "player")
         if lvl and lvl > 0 then

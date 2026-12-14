@@ -258,6 +258,14 @@ local function BuildSummaryEntries(session, now)
     add(string.format("Gold attuali: %s", FST.FormatMoney(goldEnd)))
     add(string.format("Bilancio netto: %s", FST.FormatMoney(goldDelta, true)), { spaceAfter = 8 })
 
+    if session.moneyIn and session.moneyOut then
+        add("Entrate: " .. FST.FormatMoney(session.moneyIn))
+        add("Uscite: " .. FST.FormatMoney(session.moneyOut))
+    end
+    if totalDuration >= 60 then
+        add("Saldo / ora: " .. FST.FormatMoney(math.floor(goldDelta * 3600 / totalDuration), true))
+    end
+
     add("|cffffd100ATTIVITA'|r", { font = "GameFontNormal", spaceAfter = 4 })
     add(string.format("Zone visitate: |cffffffff%d|r", #session.zonesOrder))
     add(string.format("Mob uccisi: |cffffffff%d|r", session.totals.kills or 0))

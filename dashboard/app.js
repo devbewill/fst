@@ -1014,6 +1014,116 @@
     }).join("");
   }
 
+  function renderLootValue(items, duration) {
+    if (!items.length) return "";
+    var estimate = 0;
+    var units = 0, quoted = 0, known = 0, vendorUnits = 0, vendorTotal = 0, gross = 0;
+    var rows = items.map(function (item) {
+      var qty = item.totalCount;
+      var price = auctionPrice(item.itemID);
+      const q = window.FSTEconomy.quote(item, price, scenario);
+      const { market, vendor } = q;
+      estimate += qty * q.estimate;
+      units += qty;
+      if (market != null) quoted += qty;
+      if (vendor != null) {
+        vendorUnits += qty;
+        vendorTotal += vendor * qty;
+      }
+      if (market != null || vendor != null) known += qty;
+      var value = q.gross * qty;
+      gross += value;
+      return { q, price, item: item, qty: qty, market: market, vendor: vendor, value: value };
+    }).sort(function (a, b) { return b.value - a.value; });
+
+    function coin(value) { return value == null ? "—" : fmtCoin(value); }
+    function metric(label, value, note) {
+      return '<div class="kpi-card"><div class="kpi-label">' + label +
+        '</div><div class="kpi-value">' + coin(value) +
+        '</div><div class="kpi-sub">' + note + '</div></div>';
+    }
+    var body = rows.map(function (row) {
+      return '<tr><td>' + escapeHtml(row.item.itemName) + '</td><td>×' + row.qty +
+        '</td><td>' + coin(row.vendor) + '</td><td>' + coin(row.market) +
+        '</td><td><strong>' + coin(row.market == null && row.vendor == null ? null : row.value) +
+        '</strong></td><td>' + row.q.route + '</td><td>' +
+        (row.price?.day ? new Date(row.price.day * 1000).toLocaleDateString('it-IT') : "—") +
+        '</td><td>' + (row.q.trend == null ? "—" : row.q.trend + "%") + '</td></tr>';
+    }).join("");
+
+    return '<section class="panel"><h3 class="panel-title">Quanto valgono i drop dei mob?</h3>' +
+      '<div class="kpi-grid loot-metrics">' +
+      metric("Scenario / h", known && duration > 0 ? estimate * 3600 / duration : null, "Totale stimato " + coin(known ? estimate : null)) +
+      metric("Solo mercante", vendorUnits ? vendorTotal : null, vendorUnits + "/" + units + " unità con prezzo") +
+      metric("Miglior valore lordo", known ? gross : null, quoted + "/" + units + " unità quotate all’asta") +
+      metric("Valore lordo / h", known && duration > 0 ? gross * 3600 / duration : null,
+        duration > 0 ? "Su " + formatDuration(duration) + (duration < 900 ? " · campione breve" : "") : "Tempo assente") +
+      '</div><p class="session-subtitle">Per ogni drop si usa il maggiore tra prezzo del mercante e quotazione d’asta disponibile. ' +
+      'Stima prima delle commissioni, senza garanzia di vendita. Non sommarla al saldo, che può già includere vendite.' +
+      (known < units ? " Unità escluse senza prezzo: " + (units - known) + "." : "") +
+      '</p><details class="loot-detail"><summary>Dettaglio per valore · ' + rows.length +
+      ' oggetti</summary><div><table class="table"><thead><tr><th>Oggetto</th><th>Qtà</th>' +
+      '<th>Mercante / unità</th><th>Asta / unità</th><th>Totale lordo</th><th>Canale stimato</th><th>Data asta</th><th>vs media 7 gg</th></tr></thead><tbody>' +
+      body + '</tbody></table></div></details></section>';
+  }
+
+  const scenario = { fee: 5, sold: 100 };
+
+  function farmTable(title, headings, rows) {
+    if (!rows.length) return "";
+    return '<details class="loot-detail"><summary>' + title + '</summary><div><table class="table"><thead><tr>' +
+      headings.map(h => '<th>' + h + '</th>').join("") + '</tr></thead><tbody>' +
+      rows.map(row => '<tr>' + row.map(cell => '<td>' + escapeHtml(cell) + '</td>').join("") + '</tr>').join("") +
+      '</tbody></table></div></details>';
+  }
+
+  function renderFarming(sessions, records, duration) {
+    const flows = sessions.filter(s => s.moneyIn != null && s.moneyOut != null);
+    const sum = key => flows.reduce((total, s) => total + s[key], 0);
+    const cash = flows.length ? '<div class="panel">Entrate osservate ' + fmtCoin(sum("moneyIn")) +
+      ' · Uscite ' + fmtCoin(sum("moneyOut")) + ' · ' + flows.length + '/' + sessions.length +
+      ' sessioni con movimenti registrati. Include scambi e vendite.</div>' : "";
+    if (!records) return cash;
+    const a = window.FSTEconomy.analyze(records, sessions, auctionPrice, scenario);
+    if (!a.items.length && !a.nodeUnits) return cash;
+    const pick = a.mobs.find(m => !m.fragile && m.value > 0);
+    const controls = '<form class="farm-form"><label>Commissione % <input name="fee" value="' + scenario.fee +
+      '" type="number" step="any" min="0" max="100" required></label><label>Quota venduta % <input name="sold" value="' +
+      scenario.sold + '" type="number" step="any" min="0" max="100" required></label>' +
+      '<button class="btn" type="submit">Ricalcola</button></form>';
+    const zones = farmTable("Zone per valore dei drop / ora", ["Zona","Tempo","Sessioni","Unità con prezzo","Valore","Valore / h"],
+      a.zones.map(z => [z.name, formatDuration(z.seconds), z.runs, z.known + "/" + z.units, fmtCoin(z.value),
+        fmtCoin(z.hourly) + (z.seconds < 900 ? " · breve" : "")]));
+    const mobs = farmTable("Mob per valore / kill", ["Mob","Zona","Kill","Sessioni","Valore / kill","Unità con prezzo","Fonte diretta / dedotta / ignota","Campione"],
+      a.mobs.map(m => [m.name, m.zone, m.kills, m.runs, fmtCoin(m.perKill), m.known + "/" + m.units,
+        [m.direct,m.inferred,m.units-m.direct-m.inferred].join(" / "), m.fragile ? "Da verificare" : "Ripetuto"]));
+    const market = a.items.map(item => {
+      const price = auctionPrice(item.itemID);
+      if (!(price?.minp > 0 && price.mkt > 0)) return null;
+      const margin = price.mkt * (1 - scenario.fee / 100) * scenario.sold / 100 - price.minp;
+      return { item, price, margin };
+    }).filter(Boolean).sort((a,b) => b.margin - a.margin);
+    const spreads = farmTable("Asta · margini teorici di rivendita", ["Oggetto","Minimo","Mercato","In offerta","Margine / unità","Data"],
+      market.map(({item,price,margin}) => [item.itemName,fmtCoin(price.minp),fmtCoin(price.mkt),price.qty ?? "—",
+        fmtCoin(margin),price.day ? new Date(price.day * 1000).toLocaleDateString("it-IT") : "—"]));
+    const craft = '<details class="loot-detail"><summary>Calcola margine di craft o rivendita</summary>' +
+      '<form class="farm-form margin-form"><label>Costo totale (rame) <input name="cost" type="number" min="0" required></label>' +
+      '<label>Prezzo per pezzo (rame) <input name="price" type="number" min="0" required></label>' +
+      '<label>Pezzi <input name="units" type="number" min="1" value="1" required></label>' +
+      '<button class="btn" type="submit">Calcola</button><output></output></form></details>';
+    const date = state.prices?.fetchedAt ? new Date(state.prices.fetchedAt).toLocaleDateString("it-IT") : null;
+    return cash + '<section class="panel"><h3 class="panel-title">Dove farmare</h3>' +
+      (pick ? '<strong>' + escapeHtml(pick.name) + ' · ' + escapeHtml(pick.zone) + '</strong> · ' +
+        fmtCoin(pick.perKill) + ' per kill su ' + pick.kills + ' uccisioni in ' + pick.runs + ' sessioni.'
+        : 'Servono più osservazioni per consigliare un mob.') +
+      '<p class="session-subtitle">Per il consiglio servono almeno 10 kill in 2 sessioni, prezzi per l’80% delle unità e nessun pezzo oltre metà del valore. Il tempo è misurato per zona, inclusi gli spostamenti.</p>' +
+      controls + '<p class="session-subtitle">Simulazione con percentuali ipotetiche. Si sceglie il maggiore tra mercante e asta al netto della commissione sulla quota venduta. Invenduto a valore zero, depositi esclusi. ' +
+      (date ? 'Prezzi scaricati il ' + escapeHtml(date) + '.' : 'Prezzi d’asta assenti.') + '</p>' +
+      (a.nodeUnits ? '<p>Raccolta da nodi separata · ' + (a.nodeKnown ? fmtCoin(a.nodes) : "—") + ' su ' +
+        a.nodeKnown + '/' + a.nodeUnits + ' unità con prezzo.</p>' : '') +
+      zones + mobs + spreads + (spreads ? '<p class="session-subtitle">Il minimo e la quantità in offerta sono dati storici. Le vendite effettive sono sconosciute.</p>' : '') + craft + '</section>' + renderLootValue(a.items, duration);
+  }
+
   function renderGlobalView(filtered) {
     var totalDuration = 0;
     var totalGoldDelta = 0;
@@ -1141,12 +1251,13 @@
       "</div>" +
       '<div class="kpi-grid">' +
         '<div class="kpi-card"><div class="kpi-label">Tempo</div><div class="kpi-value">' + formatDuration(totalDuration) + '</div><div class="kpi-sub">' + filtered.length + " sessioni</div></div>" +
-        '<div class="kpi-card"><div class="kpi-label">Gold</div><div class="kpi-value">' + formatMoneyHtml(totalGoldDelta, true, true) + '</div><div class="kpi-sub">' + formatMoneyHtml(gph, true, true) + " / h</div></div>" +
+        '<div class="kpi-card"><div class="kpi-label">Saldo netto</div><div class="kpi-value">' + formatMoneyHtml(totalGoldDelta, true, true) + '</div><div class="kpi-sub">' + formatMoneyHtml(gph, true, true) + " / h</div></div>" +
         '<div class="kpi-card"><div class="kpi-label">Uccisioni</div><div class="kpi-value">' + totalKills + '</div><div class="kpi-sub">' + totalDrops + " loot</div></div>" +
         '<div class="kpi-card"><div class="kpi-label">Zone</div><div class="kpi-value">' + topZones.length + '</div><div class="kpi-sub">uniche</div></div>' +
         '<div class="kpi-card"><div class="kpi-label">Quest</div><div class="kpi-value">' + totalQComp + '</div><div class="kpi-sub">' + totalQAcc + " prese</div></div>" +
         '<div class="kpi-card"><div class="kpi-label">Dungeon</div><div class="kpi-value">' + totalDungeons + '</div><div class="kpi-sub">run</div></div>' +
       "</div>" +
+      renderFarming(filtered, state.catalog.farming, totalDuration) +
       renderGoldChart(filtered) +
       '<div class="panel"><h3 class="panel-title">Tempo &amp; Kill per Zona (Top 12)</h3>' + zoneBarsHtml + "</div>" +
       '<div class="panel"><h3 class="panel-title">Professioni</h3>' + professionsHtml + "</div>" +
@@ -1846,12 +1957,13 @@
       "</div>" +
       '<div class="kpi-grid">' +
         '<div class="kpi-card"><div class="kpi-label">Durata</div><div class="kpi-value">' + formatDuration(session.duration) + '</div><div class="kpi-sub">sessione</div></div>' +
-        '<div class="kpi-card"><div class="kpi-label">Gold</div><div class="kpi-value">' + formatMoneyHtml(session.goldDelta, true, true) + '</div><div class="kpi-sub">' + formatMoneyHtml(gph, true, true) + " / h</div></div>" +
+        '<div class="kpi-card"><div class="kpi-label">Saldo netto</div><div class="kpi-value">' + formatMoneyHtml(session.goldDelta, true, true) + '</div><div class="kpi-sub">' + formatMoneyHtml(gph, true, true) + " / h</div></div>" +
         '<div class="kpi-card"><div class="kpi-label">Uccisioni</div><div class="kpi-value">' + session.totals.kills + '</div><div class="kpi-sub">' + session.totals.drops + " loot</div></div>" +
         '<div class="kpi-card"><div class="kpi-label">Zone</div><div class="kpi-value">' + session.zonesOrder.length + '</div><div class="kpi-sub">visitate</div></div>' +
         '<div class="kpi-card"><div class="kpi-label">Quest</div><div class="kpi-value">' + session.totals.questsCompleted + '</div><div class="kpi-sub">' + session.totals.questsAccepted + " prese</div></div>" +
         '<div class="kpi-card"><div class="kpi-label">Dungeon</div><div class="kpi-value">' + session.totals.dungeons + '</div><div class="kpi-sub">run</div></div>' +
       "</div>" +
+      renderFarming([session], DM.buildCatalog([session]).farming, session.duration) +
       '<div class="tabs">' +
         '<button class="tab-btn ' + (state.activeTab === "zones" ? "active" : "") + '" data-tab="zones">Zone, Mob &amp; Drop</button>' +
         '<button class="tab-btn ' + (state.activeTab === "quests" ? "active" : "") + '" data-tab="quests">Quest (' + (session.totals.questsCompleted + session.totals.questsAccepted) + ")</button>" +
@@ -2010,6 +2122,22 @@
   }
 
   document.addEventListener("DOMContentLoaded", async function () {
+    document.addEventListener("submit", function (event) {
+      const form = event.target;
+      if (!form.matches(".farm-form")) return;
+      event.preventDefault();
+      if (form.matches(".margin-form")) {
+        const { cost, price, units } = form.elements;
+        const revenue = price.valueAsNumber * units.valueAsNumber * (1 - scenario.fee / 100) * scenario.sold / 100;
+        form.querySelector("output").textContent = "Margine stimato " + fmtCoin(revenue - cost.valueAsNumber);
+        return;
+      }
+      scenario.fee = form.elements.fee.valueAsNumber;
+      scenario.sold = form.elements.sold.valueAsNumber;
+      const opened = Array.from(document.querySelectorAll(".loot-detail"), el => el.open);
+      render();
+      document.querySelectorAll(".loot-detail").forEach((el, i) => { el.open = !!opened[i]; });
+    });
     document.getElementById("openFileBtn").addEventListener("click", triggerFileOpen);
     document.getElementById("reloadFileBtn").addEventListener("click", reloadCurrentHandle);
     document.getElementById("refreshHostedBtn").addEventListener("click", function () {

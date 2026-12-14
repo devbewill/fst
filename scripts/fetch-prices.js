@@ -122,7 +122,7 @@ async function main() {
     try {
       const prev = JSON.parse(fs.readFileSync(OUT, "utf8"));
       const age = Date.now() - new Date(prev.fetchedAt || 0).getTime();
-      if (prev.house === house && age >= 0 && age < 55 * 60 * 1000) {
+      if (prev.house === house && age >= 0 && age < 60 * 60 * 1000) {
         console.log(`[FST Prices] aggiornato ${Math.round(age / 60000)} minuti fa: salto (usa --force per forzare)`);
         return;
       }
@@ -160,7 +160,12 @@ async function main() {
     }
     if (!chosen) continue;
     const iTs = points.indexOf(chosen);
+    const history = points.slice(0, iTs).map((p, index) => ({
+      day: payload.days?.[index], price: p?.[iMkt],
+    })).filter(p => p.price > 0 && p.day && payload.days[iTs] - p.day <= 7 * 86400);
     items[id] = {
+      samples: history.length,
+      priorMean: history.length ? Math.round(history.reduce((sum, p) => sum + p.price, 0) / history.length) : null,
       minp: chosen[iMin],
       mkt: chosen[iMkt],
       med: chosen[iMed],
@@ -192,7 +197,9 @@ async function main() {
     throw new Error("nessun prezzo trovato: file esistente lasciato com'era");
   }
 
-  fs.writeFileSync(OUT, JSON.stringify(out, null, 2) + "\n", "utf8");
+  const tmp = OUT + "." + process.pid + ".tmp";
+  fs.writeFileSync(tmp, JSON.stringify(out, null, 2) + "\n", "utf8");
+  fs.renameSync(tmp, OUT);
   console.log(`[FST Prices] ${found}/${wanted.size} prezzi scritti in ${path.relative(process.cwd(), OUT)}`);
 }
 

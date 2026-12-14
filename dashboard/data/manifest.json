@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T15:02:14.783Z",
-  "contentHash": "3ab4bc2786a58b64",
+  "updatedAt": "2026-12-14T15:04:29.073Z",
+  "contentHash": "be66142d5a28fbf7",
   "totals": {
     "sessions": 7,
-    "characters": 2,
+    "characters": 1,
     "duration": 10385,
     "goldDelta": 35395,
     "goldPerHour": 12270,
@@ -18,8 +18,7 @@
     "dungeons": 0
   },
   "characters": [
-    "Rog-WoW Forever",
-    "Rog-"
+    "Rog-WoW Forever"
   ],
   "sessions": [
     {
@@ -198,7 +197,7 @@
       "character": {
         "name": "Rog",
         "realm": "WoW Forever",
-        "fullName": "Rog-",
+        "fullName": "Rog-WoW Forever",
         "class": "ROGUE",
         "classLocalized": "Rogue",
         "levelStart": 33,
@@ -231,7 +230,7 @@
       "character": {
         "name": "Rog",
         "realm": "WoW Forever",
-        "fullName": "Rog-",
+        "fullName": "Rog-WoW Forever",
         "class": "ROGUE",
         "classLocalized": "Rogue",
         "levelStart": 33,
