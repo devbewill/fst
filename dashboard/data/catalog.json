@@ -2,6 +2,27 @@
   "schemaVersion": 2,
   "farming": [
     {
+      "id": "Rog-WoW Forever-1797269086",
+      "zones": [
+        {
+          "name": "Tirisfal Glades",
+          "seconds": 187,
+          "mobs": []
+        },
+        {
+          "name": "Western Plaguelands",
+          "seconds": 671,
+          "mobs": []
+        },
+        {
+          "name": "Wetlands",
+          "seconds": 3,
+          "mobs": []
+        }
+      ],
+      "nodes": []
+    },
+    {
       "id": "Rog-WoW Forever-1797261609",
       "zones": [
         {
@@ -1667,9 +1688,9 @@
       "class": "ROGUE",
       "classLocalized": "Rogue",
       "faction": "Alliance",
-      "sessionsCount": 8,
-      "totalDuration": 17342,
-      "totalGoldDelta": 92515,
+      "sessionsCount": 9,
+      "totalDuration": 18204,
+      "totalGoldDelta": 92395,
       "totalKills": 127,
       "totalDrops": 125,
       "questsAccepted": 4,
@@ -1678,8 +1699,8 @@
       "levelMin": 33,
       "levelMax": 33,
       "firstSeen": 1797012234,
-      "lastSeen": 1797268566,
-      "goldPerHour": 19205
+      "lastSeen": 1797269948,
+      "goldPerHour": 18272
     }
   ],
   "zones": [
@@ -1740,12 +1761,12 @@
     {
       "name": "Wetlands",
       "mapID": 1437,
-      "timeSpent": 3904,
-      "visits": 10,
+      "timeSpent": 3907,
+      "visits": 11,
       "kills": 50,
       "killsPerHour": 46.1,
       "dropsCount": 39,
-      "sessionsCount": 7,
+      "sessionsCount": 8,
       "subZones": [
         "Angerfang Encampment",
         "Baradin Bay",
@@ -1842,16 +1863,37 @@
     {
       "name": "Tirisfal Glades",
       "mapID": 1420,
-      "timeSpent": 548,
+      "timeSpent": 735,
+      "visits": 2,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 2,
+      "subZones": [
+        "Balnir Farmstead",
+        "Crusader Outpost",
+        "Ruins of Lordaeron",
+        "The Bulwark",
+        "Venomweb Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
+      "name": "Western Plaguelands",
+      "mapID": 1422,
+      "timeSpent": 671,
       "visits": 1,
       "kills": 0,
       "killsPerHour": 0,
       "dropsCount": 0,
       "sessionsCount": 1,
       "subZones": [
-        "Balnir Farmstead",
-        "Ruins of Lordaeron",
-        "Venomweb Vale"
+        "Chillwind Camp",
+        "Ruins of Andorhal",
+        "The Bulwark"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -4401,9 +4443,9 @@
       "rankEnd": 205,
       "max": 225,
       "delta": 27,
-      "sessionsCount": 5,
+      "sessionsCount": 6,
       "firstSeen": 1797154898,
-      "lastSeen": 1797268566
+      "lastSeen": 1797269948
     },
     {
       "key": "Rog-WoW Forever|skill:186",
@@ -4418,9 +4460,9 @@
       "rankEnd": 125,
       "max": 225,
       "delta": 23,
-      "sessionsCount": 5,
+      "sessionsCount": 6,
       "firstSeen": 1797154898,
-      "lastSeen": 1797268566
+      "lastSeen": 1797269948
     },
     {
       "key": "Rog-WoW Forever|skill:185",
@@ -4435,9 +4477,9 @@
       "rankEnd": 27,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 5,
+      "sessionsCount": 6,
       "firstSeen": 1797154898,
-      "lastSeen": 1797268566
+      "lastSeen": 1797269948
     },
     {
       "key": "Rog-WoW Forever|skill:129",
@@ -4452,9 +4494,9 @@
       "rankEnd": 150,
       "max": 225,
       "delta": 0,
-      "sessionsCount": 5,
+      "sessionsCount": 6,
       "firstSeen": 1797154898,
-      "lastSeen": 1797268566
+      "lastSeen": 1797269948
     },
     {
       "key": "Rog-WoW Forever|skill:356",
@@ -4469,9 +4511,9 @@
       "rankEnd": 1,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 5,
+      "sessionsCount": 6,
       "firstSeen": 1797154898,
-      "lastSeen": 1797268566
+      "lastSeen": 1797269948
     }
   ],
   "gathered": [
@@ -5629,6 +5671,28 @@
       ]
     },
     {
+      "key": "item:5498",
+      "itemID": 5498,
+      "itemName": "Small Lustrous Pearl",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 11,
+      "category": "Beni commerciali",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 0,
+      "fromNone": 1,
+      "fromCraft": 0,
+      "vendor": 200,
+      "sessionsCount": 1,
+      "zones": [
+        "Western Plaguelands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:5468",
       "itemID": 5468,
       "itemName": "Soft Frenzy Flesh",
@@ -5711,6 +5775,28 @@
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:5504",
+      "itemID": 5504,
+      "itemName": "Tangy Clam Meat",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 0,
+      "fromNone": 1,
+      "fromCraft": 0,
+      "vendor": 22,
+      "sessionsCount": 1,
+      "zones": [
+        "Western Plaguelands"
       ],
       "characters": [
         "Rog-WoW Forever"

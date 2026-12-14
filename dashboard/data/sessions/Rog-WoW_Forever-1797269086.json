@@ -1,0 +1,168 @@
+{
+  "id": "Rog-WoW Forever-1797269086",
+  "file": "Rog-WoW_Forever-1797269086.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-WoW Forever",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 33,
+    "levelEnd": 33,
+    "faction": "Alliance"
+  },
+  "startTime": 1797269086,
+  "endTime": 1797269948,
+  "lastUpdateTime": 1797269948,
+  "duration": 862,
+  "goldStart": 712067,
+  "goldEnd": 711947,
+  "moneyIn": 300,
+  "moneyOut": 420,
+  "goldDelta": -120,
+  "goldPerHour": -501,
+  "currentZone": "Wetlands",
+  "zonesOrder": [
+    "Tirisfal Glades",
+    "Western Plaguelands",
+    "Wetlands"
+  ],
+  "zones": {
+    "Tirisfal Glades": {
+      "name": "Tirisfal Glades",
+      "mapID": 1420,
+      "subZones": [
+        "Balnir Farmstead",
+        "Crusader Outpost",
+        "The Bulwark",
+        "Venomweb Vale"
+      ],
+      "visits": 1,
+      "timeSpent": 187,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Western Plaguelands": {
+      "name": "Western Plaguelands",
+      "mapID": 1422,
+      "subZones": [
+        "Chillwind Camp",
+        "Ruins of Andorhal",
+        "The Bulwark"
+      ],
+      "visits": 1,
+      "timeSpent": 671,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Wetlands": {
+      "name": "Wetlands",
+      "mapID": 1437,
+      "subZones": [
+        "Deepwater Tavern"
+      ],
+      "visits": 1,
+      "timeSpent": 3,
+      "killsTotal": 0,
+      "mobs": []
+    }
+  },
+  "quests": {
+    "accepted": [],
+    "completed": []
+  },
+  "dungeons": [],
+  "skills": [
+    {
+      "key": "skill:185",
+      "name": "Cooking",
+      "id": 185,
+      "rankStart": 27,
+      "rankEnd": 27,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:129",
+      "name": "First Aid",
+      "id": 129,
+      "rankStart": 150,
+      "rankEnd": 150,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:356",
+      "name": "Fishing",
+      "id": 356,
+      "rankStart": 1,
+      "rankEnd": 1,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:182",
+      "name": "Herbalism",
+      "id": 182,
+      "rankStart": 205,
+      "rankEnd": 205,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:186",
+      "name": "Mining",
+      "id": 186,
+      "rankStart": 125,
+      "rankEnd": 125,
+      "delta": 0,
+      "max": 225
+    }
+  ],
+  "gathering": [
+    {
+      "key": "item:5498",
+      "itemID": 5498,
+      "itemName": "Small Lustrous Pearl",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 11,
+      "category": "Beni commerciali",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 0,
+      "fromNone": 1,
+      "fromCraft": 0,
+      "vendor": 200,
+      "zones": [
+        "Western Plaguelands"
+      ]
+    },
+    {
+      "key": "item:5504",
+      "itemID": 5504,
+      "itemName": "Tangy Clam Meat",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 0,
+      "fromNone": 1,
+      "fromCraft": 0,
+      "vendor": 22,
+      "zones": [
+        "Western Plaguelands"
+      ]
+    }
+  ],
+  "totals": {
+    "kills": 0,
+    "drops": 0,
+    "questsAccepted": 0,
+    "questsCompleted": 0,
+    "dungeons": 0
+  }
+}

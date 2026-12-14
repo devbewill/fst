@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T17:16:10.287Z",
-  "contentHash": "f159586769fe72c7",
+  "updatedAt": "2026-12-14T17:39:11.862Z",
+  "contentHash": "dc77e9ca11650b9e",
   "totals": {
-    "sessions": 8,
+    "sessions": 9,
     "characters": 1,
-    "duration": 17342,
-    "goldDelta": 92515,
-    "goldPerHour": 19205,
-    "zones": 9,
+    "duration": 18204,
+    "goldDelta": 92395,
+    "goldPerHour": 18272,
+    "zones": 10,
     "mobs": 34,
     "items": 39,
     "kills": 127,
@@ -21,6 +21,43 @@
     "Rog-WoW Forever"
   ],
   "sessions": [
+    {
+      "id": "Rog-WoW Forever-1797269086",
+      "file": "Rog-WoW_Forever-1797269086.json",
+      "isLive": false,
+      "character": {
+        "name": "Rog",
+        "realm": "WoW Forever",
+        "fullName": "Rog-WoW Forever",
+        "class": "ROGUE",
+        "classLocalized": "Rogue",
+        "levelStart": 33,
+        "levelEnd": 33,
+        "faction": "Alliance"
+      },
+      "startTime": 1797269086,
+      "endTime": 1797269948,
+      "duration": 862,
+      "goldStart": 712067,
+      "goldEnd": 711947,
+      "moneyIn": 300,
+      "moneyOut": 420,
+      "goldDelta": -120,
+      "goldPerHour": -501,
+      "currentZone": "Wetlands",
+      "zonesOrder": [
+        "Tirisfal Glades",
+        "Western Plaguelands",
+        "Wetlands"
+      ],
+      "totals": {
+        "kills": 0,
+        "drops": 0,
+        "questsAccepted": 0,
+        "questsCompleted": 0,
+        "dungeons": 0
+      }
+    },
     {
       "id": "Rog-WoW Forever-1797261609",
       "file": "Rog-WoW_Forever-1797261609.json",
