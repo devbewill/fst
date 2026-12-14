@@ -19,13 +19,21 @@
   "3685": "inv_egg_03",
   "3730": "inv_misc_food_14",
   "4306": "inv_fabric_silk_01",
+  "4337": "spell_nature_web",
   "4338": "inv_fabric_mageweave_01",
   "4461": "inv_misc_monsterscales_01",
   "4553": "inv_stone_13",
   "4585": "inv_misc_monsterspidercarapace_01",
+  "4718": "inv_shoulder_05",
   "5113": "inv_jewelry_talisman_05",
   "5636": "inv_feather_10",
+  "5637": "inv_misc_bone_08",
   "5829": "inv_misc_birdbeck_01",
+  "6986": "inv_misc_herb_19",
+  "7416": "inv_bracer_14",
   "10289": "inv_helmet_15",
-  "11407": "inv_misc_pelt_bear_ruin_05"
+  "11407": "inv_misc_pelt_bear_ruin_05",
+  "12184": "inv_misc_food_69",
+  "17124": "inv_misc_armorkit_03",
+  "216483": "inv_hammer_20"
 }
