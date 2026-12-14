@@ -1,26 +1,62 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T17:39:11.862Z",
-  "contentHash": "dc77e9ca11650b9e",
+  "updatedAt": "2026-12-14T18:30:33.525Z",
+  "contentHash": "fa62dedc326225f8",
   "totals": {
-    "sessions": 9,
+    "sessions": 10,
     "characters": 1,
-    "duration": 18204,
-    "goldDelta": 92395,
-    "goldPerHour": 18272,
-    "zones": 10,
-    "mobs": 34,
+    "duration": 19391,
+    "goldDelta": 96198,
+    "goldPerHour": 17859,
+    "zones": 11,
+    "mobs": 37,
     "items": 39,
-    "kills": 127,
-    "drops": 125,
-    "questsAccepted": 4,
-    "questsCompleted": 7,
+    "kills": 130,
+    "drops": 126,
+    "questsAccepted": 7,
+    "questsCompleted": 9,
     "dungeons": 0
   },
   "characters": [
     "Rog-WoW Forever"
   ],
   "sessions": [
+    {
+      "id": "Rog-WoW Forever-1797271842",
+      "file": "Rog-WoW_Forever-1797271842.json",
+      "isLive": false,
+      "character": {
+        "name": "Rog",
+        "realm": "WoW Forever",
+        "fullName": "Rog-WoW Forever",
+        "class": "ROGUE",
+        "classLocalized": "Rogue",
+        "levelStart": 33,
+        "levelEnd": 33,
+        "faction": "Alliance"
+      },
+      "startTime": 1797271842,
+      "endTime": 1797273029,
+      "duration": 1187,
+      "goldStart": 711947,
+      "goldEnd": 715750,
+      "moneyIn": 3803,
+      "moneyOut": 0,
+      "goldDelta": 3803,
+      "goldPerHour": 11534,
+      "currentZone": "Dustwallow Marsh",
+      "zonesOrder": [
+        "Wetlands",
+        "Dustwallow Marsh"
+      ],
+      "totals": {
+        "kills": 3,
+        "drops": 1,
+        "questsAccepted": 3,
+        "questsCompleted": 2,
+        "dungeons": 0
+      }
+    },
     {
       "id": "Rog-WoW Forever-1797269086",
       "file": "Rog-WoW_Forever-1797269086.json",

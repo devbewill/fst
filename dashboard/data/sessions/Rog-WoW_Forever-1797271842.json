@@ -1,0 +1,204 @@
+{
+  "id": "Rog-WoW Forever-1797271842",
+  "file": "Rog-WoW_Forever-1797271842.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-WoW Forever",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 33,
+    "levelEnd": 33,
+    "faction": "Alliance"
+  },
+  "startTime": 1797271842,
+  "endTime": 1797273029,
+  "lastUpdateTime": 1797273029,
+  "duration": 1187,
+  "goldStart": 711947,
+  "goldEnd": 715750,
+  "moneyIn": 3803,
+  "moneyOut": 0,
+  "goldDelta": 3803,
+  "goldPerHour": 11534,
+  "currentZone": "Dustwallow Marsh",
+  "zonesOrder": [
+    "Wetlands",
+    "Dustwallow Marsh"
+  ],
+  "zones": {
+    "Wetlands": {
+      "name": "Wetlands",
+      "mapID": 1437,
+      "subZones": [
+        "Baradin Bay",
+        "Deepwater Tavern",
+        "Menethil Harbor",
+        "Menethil Keep"
+      ],
+      "visits": 1,
+      "timeSpent": 590,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Dustwallow Marsh": {
+      "name": "Dustwallow Marsh",
+      "mapID": 1445,
+      "subZones": [
+        "Foothold Citadel",
+        "North Point Tower",
+        "Theramore Isle",
+        "Witch Hill"
+      ],
+      "visits": 1,
+      "timeSpent": 595,
+      "killsTotal": 3,
+      "mobs": [
+        {
+          "name": "Bloodfen Raptor",
+          "npcID": 4351,
+          "kills": 1,
+          "drops": []
+        },
+        {
+          "name": "Bloodfen Scytheclaw",
+          "npcID": 4355,
+          "kills": 1,
+          "drops": [
+            {
+              "itemID": 12184,
+              "itemName": "Raptor Flesh",
+              "icon": "inv_misc_food_69",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 87
+            }
+          ]
+        },
+        {
+          "name": "Darkfang Spider",
+          "npcID": 4413,
+          "kills": 1,
+          "drops": []
+        }
+      ]
+    }
+  },
+  "quests": {
+    "accepted": [
+      {
+        "questID": 1132,
+        "title": "Fiora Longears",
+        "zone": "Wetlands",
+        "timestamp": 1797272143
+      },
+      {
+        "questID": 1302,
+        "title": "James Hyal",
+        "zone": "Wetlands",
+        "timestamp": 1797272186
+      },
+      {
+        "questID": 1135,
+        "title": "Highperch Venom",
+        "zone": "Dustwallow Marsh",
+        "timestamp": 1797272588
+      }
+    ],
+    "completed": [
+      {
+        "questID": 1302,
+        "title": "James Hyal",
+        "zone": "Dustwallow Marsh",
+        "timestamp": 1797272523,
+        "xpReward": 700,
+        "moneyReward": 0
+      },
+      {
+        "questID": 1132,
+        "title": "Fiora Longears",
+        "zone": "Dustwallow Marsh",
+        "timestamp": 1797272581,
+        "xpReward": 1200,
+        "moneyReward": 0
+      }
+    ]
+  },
+  "dungeons": [],
+  "skills": [
+    {
+      "key": "skill:185",
+      "name": "Cooking",
+      "id": 185,
+      "rankStart": 27,
+      "rankEnd": 27,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:129",
+      "name": "First Aid",
+      "id": 129,
+      "rankStart": 150,
+      "rankEnd": 150,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:356",
+      "name": "Fishing",
+      "id": 356,
+      "rankStart": 1,
+      "rankEnd": 1,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:182",
+      "name": "Herbalism",
+      "id": 182,
+      "rankStart": 205,
+      "rankEnd": 205,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:186",
+      "name": "Mining",
+      "id": 186,
+      "rankStart": 125,
+      "rankEnd": 125,
+      "delta": 0,
+      "max": 225
+    }
+  ],
+  "gathering": [
+    {
+      "key": "item:12184",
+      "itemID": 12184,
+      "itemName": "Raptor Flesh",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 87,
+      "zones": [
+        "Dustwallow Marsh"
+      ]
+    }
+  ],
+  "totals": {
+    "kills": 3,
+    "drops": 1,
+    "questsAccepted": 3,
+    "questsCompleted": 2,
+    "dungeons": 0
+  }
+}

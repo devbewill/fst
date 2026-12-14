@@ -2,6 +2,46 @@
   "schemaVersion": 2,
   "farming": [
     {
+      "id": "Rog-WoW Forever-1797271842",
+      "zones": [
+        {
+          "name": "Wetlands",
+          "seconds": 590,
+          "mobs": []
+        },
+        {
+          "name": "Dustwallow Marsh",
+          "seconds": 595,
+          "mobs": [
+            {
+              "name": "Bloodfen Raptor",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Bloodfen Scytheclaw",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 12184,
+                  "itemName": "Raptor Flesh",
+                  "count": 1,
+                  "vendor": 87,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Darkfang Spider",
+              "kills": 1,
+              "drops": []
+            }
+          ]
+        }
+      ],
+      "nodes": []
+    },
+    {
       "id": "Rog-WoW Forever-1797269086",
       "zones": [
         {
@@ -1688,19 +1728,19 @@
       "class": "ROGUE",
       "classLocalized": "Rogue",
       "faction": "Alliance",
-      "sessionsCount": 9,
-      "totalDuration": 18204,
-      "totalGoldDelta": 92395,
-      "totalKills": 127,
-      "totalDrops": 125,
-      "questsAccepted": 4,
-      "questsCompleted": 7,
+      "sessionsCount": 10,
+      "totalDuration": 19391,
+      "totalGoldDelta": 96198,
+      "totalKills": 130,
+      "totalDrops": 126,
+      "questsAccepted": 7,
+      "questsCompleted": 9,
       "dungeonsCount": 0,
       "levelMin": 33,
       "levelMax": 33,
       "firstSeen": 1797012234,
-      "lastSeen": 1797269948,
-      "goldPerHour": 18272
+      "lastSeen": 1797273029,
+      "goldPerHour": 17859
     }
   ],
   "zones": [
@@ -1761,12 +1801,12 @@
     {
       "name": "Wetlands",
       "mapID": 1437,
-      "timeSpent": 3907,
-      "visits": 11,
+      "timeSpent": 4497,
+      "visits": 12,
       "kills": 50,
-      "killsPerHour": 46.1,
+      "killsPerHour": 40,
       "dropsCount": 39,
-      "sessionsCount": 8,
+      "sessionsCount": 9,
       "subZones": [
         "Angerfang Encampment",
         "Baradin Bay",
@@ -1779,6 +1819,7 @@
         "Dun Modr",
         "Menethil Bay",
         "Menethil Harbor",
+        "Menethil Keep",
         "Mosshide Fen",
         "Raptor Ridge",
         "Sundown Marsh",
@@ -1899,6 +1940,39 @@
         "Rog-WoW Forever"
       ],
       "topMobs": []
+    },
+    {
+      "name": "Dustwallow Marsh",
+      "mapID": 1445,
+      "timeSpent": 595,
+      "visits": 1,
+      "kills": 3,
+      "killsPerHour": 18.2,
+      "dropsCount": 1,
+      "sessionsCount": 1,
+      "subZones": [
+        "Foothold Citadel",
+        "North Point Tower",
+        "Theramore Isle",
+        "Witch Hill"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "topMobs": [
+        {
+          "name": "Bloodfen Raptor",
+          "kills": 1
+        },
+        {
+          "name": "Bloodfen Scytheclaw",
+          "kills": 1
+        },
+        {
+          "name": "Darkfang Spider",
+          "kills": 1
+        }
+      ]
     },
     {
       "name": "Dun Morogh",
@@ -2844,6 +2918,45 @@
       ]
     },
     {
+      "name": "Bloodfen Raptor",
+      "npcID": 4351,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Dustwallow Marsh"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Bloodfen Scytheclaw",
+      "npcID": 4355,
+      "totalKills": 1,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Dustwallow Marsh"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:12184",
+          "itemID": 12184,
+          "itemName": "Raptor Flesh",
+          "icon": "inv_misc_food_69",
+          "quality": 1,
+          "count": 1,
+          "vendor": 87,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
       "name": "Dark Iron Demolitionist",
       "npcID": 1054,
       "totalKills": 1,
@@ -2879,6 +2992,20 @@
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Darkfang Spider",
+      "npcID": 4413,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Dustwallow Marsh"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -3595,6 +3722,40 @@
       ]
     },
     {
+      "key": "item:12184",
+      "itemID": 12184,
+      "itemName": "Raptor Flesh",
+      "icon": "inv_misc_food_69",
+      "quality": 1,
+      "totalCount": 2,
+      "vendor": 87,
+      "bestDropRate": 100,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands",
+        "Dustwallow Marsh"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodfen Scytheclaw",
+          "npcID": 4355,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        },
+        {
+          "mobName": "Highland Thrasher",
+          "npcID": 2560,
+          "count": 1,
+          "mobKills": 10,
+          "dropRate": 10
+        }
+      ]
+    },
+    {
       "key": "item:17124",
       "itemID": 17124,
       "itemName": "Syndicate Emblem",
@@ -3780,32 +3941,6 @@
           "count": 1,
           "mobKills": 5,
           "dropRate": 20
-        }
-      ]
-    },
-    {
-      "key": "item:12184",
-      "itemID": 12184,
-      "itemName": "Raptor Flesh",
-      "icon": "inv_misc_food_69",
-      "quality": 1,
-      "totalCount": 1,
-      "vendor": 87,
-      "bestDropRate": 10,
-      "sessionsCount": 1,
-      "zones": [
-        "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Highland Thrasher",
-          "npcID": 2560,
-          "count": 1,
-          "mobKills": 10,
-          "dropRate": 10
         }
       ]
     },
@@ -4285,6 +4420,71 @@
   ],
   "quests": [
     {
+      "questID": 1135,
+      "title": "Highperch Venom",
+      "zone": "Dustwallow Marsh",
+      "status": "accepted",
+      "timestamp": 1797272588,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797271842"
+    },
+    {
+      "questID": 1132,
+      "title": "Fiora Longears",
+      "zone": "Dustwallow Marsh",
+      "status": "completed",
+      "timestamp": 1797272581,
+      "xpReward": 1200,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797271842"
+    },
+    {
+      "questID": 1302,
+      "title": "James Hyal",
+      "zone": "Dustwallow Marsh",
+      "status": "completed",
+      "timestamp": 1797272523,
+      "xpReward": 700,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797271842"
+    },
+    {
+      "questID": 1302,
+      "title": "James Hyal",
+      "zone": "Wetlands",
+      "status": "accepted",
+      "timestamp": 1797272186,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797271842"
+    },
+    {
+      "questID": 1132,
+      "title": "Fiora Longears",
+      "zone": "Wetlands",
+      "status": "accepted",
+      "timestamp": 1797272143,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797271842"
+    },
+    {
       "questID": 98219,
       "title": "The Shamed Lieutenant",
       "zone": "Hillsbrad Foothills",
@@ -4443,9 +4643,9 @@
       "rankEnd": 205,
       "max": 225,
       "delta": 27,
-      "sessionsCount": 6,
+      "sessionsCount": 7,
       "firstSeen": 1797154898,
-      "lastSeen": 1797269948
+      "lastSeen": 1797273029
     },
     {
       "key": "Rog-WoW Forever|skill:186",
@@ -4460,9 +4660,9 @@
       "rankEnd": 125,
       "max": 225,
       "delta": 23,
-      "sessionsCount": 6,
+      "sessionsCount": 7,
       "firstSeen": 1797154898,
-      "lastSeen": 1797269948
+      "lastSeen": 1797273029
     },
     {
       "key": "Rog-WoW Forever|skill:185",
@@ -4477,9 +4677,9 @@
       "rankEnd": 27,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 6,
+      "sessionsCount": 7,
       "firstSeen": 1797154898,
-      "lastSeen": 1797269948
+      "lastSeen": 1797273029
     },
     {
       "key": "Rog-WoW Forever|skill:129",
@@ -4494,9 +4694,9 @@
       "rankEnd": 150,
       "max": 225,
       "delta": 0,
-      "sessionsCount": 6,
+      "sessionsCount": 7,
       "firstSeen": 1797154898,
-      "lastSeen": 1797269948
+      "lastSeen": 1797273029
     },
     {
       "key": "Rog-WoW Forever|skill:356",
@@ -4511,9 +4711,9 @@
       "rankEnd": 1,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 6,
+      "sessionsCount": 7,
       "firstSeen": 1797154898,
-      "lastSeen": 1797269948
+      "lastSeen": 1797273029
     }
   ],
   "gathered": [
@@ -5231,6 +5431,29 @@
       ]
     },
     {
+      "key": "item:12184",
+      "itemID": 12184,
+      "itemName": "Raptor Flesh",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "totalCount": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 87,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands",
+        "Dustwallow Marsh"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:4428",
       "itemID": 4428,
       "itemName": "Spider Palp",
@@ -5618,28 +5841,6 @@
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 1442,
-      "sessionsCount": 1,
-      "zones": [
-        "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:12184",
-      "itemID": 12184,
-      "itemName": "Raptor Flesh",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 8,
-      "category": "Cibo e pesce",
-      "totalCount": 1,
-      "fromObject": 0,
-      "fromCreature": 1,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 87,
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
