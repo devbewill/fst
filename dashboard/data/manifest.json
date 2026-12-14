@@ -1,26 +1,69 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T15:04:29.073Z",
-  "contentHash": "be66142d5a28fbf7",
+  "updatedAt": "2026-12-14T17:16:10.287Z",
+  "contentHash": "f159586769fe72c7",
   "totals": {
-    "sessions": 7,
+    "sessions": 8,
     "characters": 1,
-    "duration": 10385,
-    "goldDelta": 35395,
-    "goldPerHour": 12270,
-    "zones": 4,
-    "mobs": 29,
-    "items": 33,
-    "kills": 108,
-    "drops": 97,
-    "questsAccepted": 3,
-    "questsCompleted": 4,
+    "duration": 17342,
+    "goldDelta": 92515,
+    "goldPerHour": 19205,
+    "zones": 9,
+    "mobs": 34,
+    "items": 39,
+    "kills": 127,
+    "drops": 125,
+    "questsAccepted": 4,
+    "questsCompleted": 7,
     "dungeons": 0
   },
   "characters": [
     "Rog-WoW Forever"
   ],
   "sessions": [
+    {
+      "id": "Rog-WoW Forever-1797261609",
+      "file": "Rog-WoW_Forever-1797261609.json",
+      "isLive": false,
+      "character": {
+        "name": "Rog",
+        "realm": "WoW Forever",
+        "fullName": "Rog-WoW Forever",
+        "class": "ROGUE",
+        "classLocalized": "Rogue",
+        "levelStart": 33,
+        "levelEnd": 33,
+        "faction": "Alliance"
+      },
+      "startTime": 1797261609,
+      "endTime": 1797268566,
+      "duration": 6957,
+      "goldStart": 654947,
+      "goldEnd": 712067,
+      "moneyIn": 88782,
+      "moneyOut": 31662,
+      "goldDelta": 57120,
+      "goldPerHour": 29558,
+      "currentZone": "Tirisfal Glades",
+      "zonesOrder": [
+        "Ironforge",
+        "Dun Morogh",
+        "Wetlands",
+        "Arathi Highlands",
+        "Hillsbrad Foothills",
+        "Dalaran",
+        "Alterac Mountains",
+        "Silverpine Forest",
+        "Tirisfal Glades"
+      ],
+      "totals": {
+        "kills": 19,
+        "drops": 28,
+        "questsAccepted": 1,
+        "questsCompleted": 3,
+        "dungeons": 0
+      }
+    },
     {
       "id": "Rog-WoW Forever-1797255567",
       "file": "Rog-WoW_Forever-1797255567.json",

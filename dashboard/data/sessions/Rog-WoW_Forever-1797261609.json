@@ -1,0 +1,768 @@
+{
+  "id": "Rog-WoW Forever-1797261609",
+  "file": "Rog-WoW_Forever-1797261609.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-WoW Forever",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 33,
+    "levelEnd": 33,
+    "faction": "Alliance"
+  },
+  "startTime": 1797261609,
+  "endTime": 1797268566,
+  "lastUpdateTime": 1797268566,
+  "duration": 6957,
+  "goldStart": 654947,
+  "goldEnd": 712067,
+  "moneyIn": 88782,
+  "moneyOut": 31662,
+  "goldDelta": 57120,
+  "goldPerHour": 29558,
+  "currentZone": "Tirisfal Glades",
+  "zonesOrder": [
+    "Ironforge",
+    "Dun Morogh",
+    "Wetlands",
+    "Arathi Highlands",
+    "Hillsbrad Foothills",
+    "Dalaran",
+    "Alterac Mountains",
+    "Silverpine Forest",
+    "Tirisfal Glades"
+  ],
+  "zones": {
+    "Ironforge": {
+      "name": "Ironforge",
+      "mapID": 1455,
+      "subZones": [
+        "Hall of Explorers",
+        "Ironforge",
+        "The Forlorn Cavern",
+        "The Great Forge",
+        "The High Seat",
+        "The Library",
+        "The Mystic Ward",
+        "Vault of Ironforge"
+      ],
+      "visits": 2,
+      "timeSpent": 2616,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Dun Morogh": {
+      "name": "Dun Morogh",
+      "mapID": 1426,
+      "subZones": [
+        "Amberstill Ranch",
+        "Gates of Ironforge",
+        "Misty Pine Refuge"
+      ],
+      "visits": 3,
+      "timeSpent": 251,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Wetlands": {
+      "name": "Wetlands",
+      "mapID": 1437,
+      "subZones": [
+        "Angerfang Encampment",
+        "Baradin Bay",
+        "Black Channel Marsh",
+        "Bluegill Marsh",
+        "Deepwater Tavern",
+        "Menethil Bay",
+        "Menethil Harbor",
+        "Sundown Marsh",
+        "Thelgen Rock"
+      ],
+      "visits": 2,
+      "timeSpent": 1928,
+      "killsTotal": 17,
+      "mobs": [
+        {
+          "name": "Cave Stalker",
+          "npcID": 4040,
+          "kills": 8,
+          "drops": [
+            {
+              "itemID": 3174,
+              "itemName": "Spider Ichor",
+              "icon": "inv_misc_slime_01",
+              "quality": 1,
+              "count": 5,
+              "directCount": 5,
+              "vendor": 16
+            },
+            {
+              "itemID": 2251,
+              "itemName": "Gooey Spider Leg",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 1,
+              "count": 4,
+              "directCount": 4,
+              "vendor": 12
+            },
+            {
+              "itemID": 1081,
+              "itemName": "Crisp Spider Meat",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 1,
+              "count": 3,
+              "directCount": 3,
+              "vendor": 50
+            },
+            {
+              "itemID": 878,
+              "itemName": "Fist-sized Spinneret",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 0,
+              "count": 2,
+              "directCount": 2,
+              "vendor": 56
+            },
+            {
+              "itemID": 4428,
+              "itemName": "Spider Palp",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 0,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 331
+            }
+          ]
+        },
+        {
+          "name": "Dragonmaw Raider",
+          "npcID": 1034,
+          "kills": 4,
+          "drops": [
+            {
+              "itemID": 2592,
+              "itemName": "Wool Cloth",
+              "icon": "inv_fabric_wool_01",
+              "quality": 1,
+              "count": 2,
+              "directCount": 2,
+              "vendor": 33
+            },
+            {
+              "itemID": 3770,
+              "itemName": "Mutton Chop",
+              "icon": "inv_misc_food_14",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 25
+            }
+          ]
+        },
+        {
+          "name": "Leech Stalker",
+          "npcID": 1111,
+          "kills": 4,
+          "drops": [
+            {
+              "itemID": 3174,
+              "itemName": "Spider Ichor",
+              "icon": "inv_misc_slime_01",
+              "quality": 1,
+              "count": 3,
+              "directCount": 3,
+              "vendor": 16
+            },
+            {
+              "itemID": 1081,
+              "itemName": "Crisp Spider Meat",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 1,
+              "count": 2,
+              "directCount": 2,
+              "vendor": 50
+            },
+            {
+              "itemID": 2251,
+              "itemName": "Gooey Spider Leg",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 12
+            },
+            {
+              "itemID": 4428,
+              "itemName": "Spider Palp",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 0,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 331
+            }
+          ]
+        },
+        {
+          "name": "Dragonmaw Shadowwarder",
+          "npcID": 1038,
+          "kills": 1,
+          "drops": []
+        }
+      ]
+    },
+    "Arathi Highlands": {
+      "name": "Arathi Highlands",
+      "mapID": 1417,
+      "subZones": [
+        "Faldir's Cove",
+        "Stromgarde Keep",
+        "The Drowned Reef"
+      ],
+      "visits": 1,
+      "timeSpent": 30,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Hillsbrad Foothills": {
+      "name": "Hillsbrad Foothills",
+      "mapID": 1424,
+      "subZones": [
+        "Eastern Strand",
+        "Hillsbrad Fields",
+        "Southshore"
+      ],
+      "visits": 1,
+      "timeSpent": 1153,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Dalaran": {
+      "name": "Dalaran",
+      "mapID": 1416,
+      "subZones": [],
+      "visits": 2,
+      "timeSpent": 93,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Alterac Mountains": {
+      "name": "Alterac Mountains",
+      "mapID": 1416,
+      "subZones": [
+        "Lordamere Lake",
+        "Misty Shore",
+        "Old Dalaran Ruins"
+      ],
+      "visits": 2,
+      "timeSpent": 112,
+      "killsTotal": 1,
+      "mobs": [
+        {
+          "name": "Snapjaw",
+          "npcID": 2408,
+          "kills": 1,
+          "drops": [
+            {
+              "itemID": 5524,
+              "itemName": "Thick-shelled Clam",
+              "icon": "inv_misc_shell_02",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 21
+            },
+            {
+              "itemID": 4556,
+              "itemName": "Speckled Shell Fragment",
+              "icon": "inv_misc_monsterscales_07",
+              "quality": 0,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 903
+            }
+          ]
+        }
+      ]
+    },
+    "Silverpine Forest": {
+      "name": "Silverpine Forest",
+      "mapID": 1421,
+      "subZones": [
+        "Lordamere Lake",
+        "The Dawning Isles",
+        "The Shining Strand"
+      ],
+      "visits": 1,
+      "timeSpent": 196,
+      "killsTotal": 1,
+      "mobs": [
+        {
+          "name": "Lake Frenzy",
+          "npcID": 6033,
+          "kills": 1,
+          "drops": [
+            {
+              "itemID": 5468,
+              "itemName": "Soft Frenzy Flesh",
+              "icon": "inv_misc_fish_04",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 12
+            }
+          ]
+        }
+      ]
+    },
+    "Tirisfal Glades": {
+      "name": "Tirisfal Glades",
+      "mapID": 1420,
+      "subZones": [
+        "Balnir Farmstead",
+        "Ruins of Lordaeron",
+        "Venomweb Vale"
+      ],
+      "visits": 1,
+      "timeSpent": 548,
+      "killsTotal": 0,
+      "mobs": []
+    }
+  },
+  "quests": {
+    "accepted": [
+      {
+        "questID": 1360,
+        "title": "Reclaimed Treasures",
+        "zone": "Ironforge",
+        "timestamp": 1797261686
+      }
+    ],
+    "completed": [
+      {
+        "questID": 98313,
+        "title": "For Further Study",
+        "zone": "Ironforge",
+        "timestamp": 1797261652,
+        "xpReward": 260,
+        "moneyReward": 300
+      },
+      {
+        "questID": 98300,
+        "title": "Word to Ironforge",
+        "zone": "Ironforge",
+        "timestamp": 1797261841,
+        "xpReward": 2700,
+        "moneyReward": 1700
+      },
+      {
+        "questID": 98219,
+        "title": "The Shamed Lieutenant",
+        "zone": "Hillsbrad Foothills",
+        "timestamp": 1797267291,
+        "xpReward": 250,
+        "moneyReward": 0
+      }
+    ]
+  },
+  "dungeons": [],
+  "skills": [
+    {
+      "key": "skill:185",
+      "name": "Cooking",
+      "id": 185,
+      "rankStart": 27,
+      "rankEnd": 27,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:129",
+      "name": "First Aid",
+      "id": 129,
+      "rankStart": 150,
+      "rankEnd": 150,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:356",
+      "name": "Fishing",
+      "id": 356,
+      "rankStart": 1,
+      "rankEnd": 1,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:182",
+      "name": "Herbalism",
+      "id": 182,
+      "rankStart": 205,
+      "rankEnd": 205,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:186",
+      "name": "Mining",
+      "id": 186,
+      "rankStart": 114,
+      "rankEnd": 125,
+      "delta": 11,
+      "max": 225
+    }
+  ],
+  "gathering": [
+    {
+      "key": "item:2771",
+      "itemID": 2771,
+      "itemName": "Tin Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 29,
+      "fromObject": 29,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 25,
+      "zones": [
+        "Wetlands"
+      ]
+    },
+    {
+      "key": "item:3340",
+      "itemID": 3340,
+      "itemName": "Incendicite Ore",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "count": 26,
+      "fromObject": 26,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 31,
+      "zones": [
+        "Wetlands"
+      ]
+    },
+    {
+      "key": "item:2836",
+      "itemID": 2836,
+      "itemName": "Coarse Stone",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 15,
+      "fromObject": 15,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 15,
+      "zones": [
+        "Wetlands"
+      ]
+    },
+    {
+      "key": "item:3174",
+      "itemID": 3174,
+      "itemName": "Spider Ichor",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "count": 8,
+      "fromObject": 0,
+      "fromCreature": 8,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 16,
+      "zones": [
+        "Wetlands"
+      ]
+    },
+    {
+      "key": "item:1081",
+      "itemID": 1081,
+      "itemName": "Crisp Spider Meat",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "count": 5,
+      "fromObject": 0,
+      "fromCreature": 5,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 50,
+      "zones": [
+        "Wetlands"
+      ]
+    },
+    {
+      "key": "item:2251",
+      "itemID": 2251,
+      "itemName": "Gooey Spider Leg",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "count": 5,
+      "fromObject": 0,
+      "fromCreature": 5,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 12,
+      "zones": [
+        "Wetlands"
+      ]
+    },
+    {
+      "key": "item:858",
+      "itemID": 858,
+      "itemName": "Lesser Healing Potion",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 1,
+      "category": "Consumabili",
+      "count": 4,
+      "fromObject": 4,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 25,
+      "zones": [
+        "Wetlands"
+      ]
+    },
+    {
+      "key": "item:878",
+      "itemID": 878,
+      "itemName": "Fist-sized Spinneret",
+      "quality": 0,
+      "classID": 7,
+      "subclassID": 11,
+      "category": "Beni commerciali",
+      "count": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 56,
+      "zones": [
+        "Wetlands"
+      ]
+    },
+    {
+      "key": "item:2318",
+      "itemID": 2318,
+      "itemName": "Light Leather",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 6,
+      "category": "Pelli",
+      "count": 2,
+      "fromObject": 2,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 15,
+      "zones": [
+        "Wetlands"
+      ]
+    },
+    {
+      "key": "item:4428",
+      "itemID": 4428,
+      "itemName": "Spider Palp",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "count": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 331,
+      "zones": [
+        "Wetlands"
+      ]
+    },
+    {
+      "key": "item:2592",
+      "itemID": 2592,
+      "itemName": "Wool Cloth",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 5,
+      "category": "Stoffe",
+      "count": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 33,
+      "zones": [
+        "Wetlands"
+      ]
+    },
+    {
+      "key": "item:1823",
+      "itemID": 1823,
+      "itemName": "Bludgeoning Cudgel",
+      "quality": 0,
+      "classID": 2,
+      "subclassID": 4,
+      "category": "Armi",
+      "count": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 779,
+      "zones": [
+        "Wetlands"
+      ]
+    },
+    {
+      "key": "item:422",
+      "itemID": 422,
+      "itemName": "Dwarven Mild",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 5,
+      "category": "Consumabili",
+      "count": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 25,
+      "zones": [
+        "Wetlands"
+      ]
+    },
+    {
+      "key": "item:3577",
+      "itemID": 3577,
+      "itemName": "Gold Bar",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 600,
+      "zones": [
+        "Wetlands"
+      ]
+    },
+    {
+      "key": "item:3770",
+      "itemID": 3770,
+      "itemName": "Mutton Chop",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 5,
+      "category": "Consumabili",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 25,
+      "zones": [
+        "Wetlands"
+      ]
+    },
+    {
+      "key": "item:5468",
+      "itemID": 5468,
+      "itemName": "Soft Frenzy Flesh",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 12,
+      "zones": [
+        "Silverpine Forest"
+      ]
+    },
+    {
+      "key": "item:4556",
+      "itemID": 4556,
+      "itemName": "Speckled Shell Fragment",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 903,
+      "zones": [
+        "Alterac Mountains"
+      ]
+    },
+    {
+      "key": "item:5524",
+      "itemID": 5524,
+      "itemName": "Thick-shelled Clam",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 11,
+      "category": "Beni commerciali",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 21,
+      "zones": [
+        "Alterac Mountains"
+      ]
+    },
+    {
+      "key": "item:3355",
+      "itemID": 3355,
+      "itemName": "Wild Steelbloom",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 50,
+      "zones": [
+        "Wetlands"
+      ]
+    }
+  ],
+  "totals": {
+    "kills": 19,
+    "drops": 28,
+    "questsAccepted": 1,
+    "questsCompleted": 3,
+    "dungeons": 0
+  }
+}

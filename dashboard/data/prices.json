@@ -7,108 +7,514 @@
   "faction": "alliance",
   "house": 111,
   "res": "1d",
-  "ts": 1797170400,
-  "fetchedAt": "2026-12-13T14:41:30.175Z",
+  "ts": 1797267600,
+  "fetchedAt": "2026-12-14T17:16:10.735Z",
   "attribution": "Required: wherever these prices are shown, show a visible link \"Data by Umbral Market\" to https://umbralmarket.com/forever (HTML: <a href=\"https://umbralmarket.com/forever\">Data by Umbral Market</a>). Free to use on that condition.",
   "terms": "https://umbralmarket.com/forever/developers#terms",
   "items": {
+    "422": {
+      "samples": 7,
+      "priorMean": 265,
+      "minp": 24,
+      "mkt": 25,
+      "med": 27,
+      "qty": 250,
+      "day": 1797206400
+    },
     "785": {
-      "minp": 50,
-      "mkt": 80,
-      "med": 95,
-      "qty": 8198,
-      "day": 1797120000
+      "samples": 7,
+      "priorMean": 89,
+      "minp": 37,
+      "mkt": 62,
+      "med": 76,
+      "qty": 5823,
+      "day": 1797206400
+    },
+    "858": {
+      "samples": 7,
+      "priorMean": 25,
+      "minp": 22,
+      "mkt": 24,
+      "med": 27,
+      "qty": 730,
+      "day": 1797206400
+    },
+    "878": {
+      "samples": 7,
+      "priorMean": 55,
+      "minp": 56,
+      "mkt": 56,
+      "med": 56,
+      "qty": 56,
+      "day": 1797206400
+    },
+    "1074": {
+      "samples": 7,
+      "priorMean": 490,
+      "minp": 490,
+      "mkt": 490,
+      "med": 490,
+      "qty": 50,
+      "day": 1797206400
+    },
+    "1081": {
+      "samples": 7,
+      "priorMean": 49,
+      "minp": 47,
+      "mkt": 49,
+      "med": 50,
+      "qty": 3506,
+      "day": 1797206400
+    },
+    "1206": {
+      "samples": 7,
+      "priorMean": 1024,
+      "minp": 695,
+      "mkt": 1205,
+      "med": 1605,
+      "qty": 527,
+      "day": 1797206400
+    },
+    "1529": {
+      "samples": 7,
+      "priorMean": 1156,
+      "minp": 749,
+      "mkt": 996,
+      "med": 1319,
+      "qty": 3278,
+      "day": 1797206400
+    },
+    "1707": {
+      "samples": 7,
+      "priorMean": 230,
+      "minp": 61,
+      "mkt": 61,
+      "med": 62,
+      "qty": 343,
+      "day": 1797206400
+    },
+    "1708": {
+      "samples": 7,
+      "priorMean": 161,
+      "minp": 96,
+      "mkt": 143,
+      "med": 156,
+      "qty": 481,
+      "day": 1797206400
+    },
+    "1710": {
+      "samples": 7,
+      "priorMean": 251,
+      "minp": 259,
+      "mkt": 450,
+      "med": 633,
+      "qty": 1415,
+      "day": 1797206400
+    },
+    "1823": {
+      "samples": 7,
+      "priorMean": 801,
+      "minp": 770,
+      "mkt": 894,
+      "med": 928,
+      "qty": 15,
+      "day": 1797206400
+    },
+    "2251": {
+      "samples": 7,
+      "priorMean": 67,
+      "minp": 27,
+      "mkt": 42,
+      "med": 370,
+      "qty": 2222,
+      "day": 1797206400
+    },
+    "2318": {
+      "samples": 7,
+      "priorMean": 53,
+      "minp": 34,
+      "mkt": 46,
+      "med": 51,
+      "qty": 25735,
+      "day": 1797206400
     },
     "2453": {
-      "minp": 50,
-      "mkt": 101,
-      "med": 115,
-      "qty": 2499,
-      "day": 1797120000
+      "samples": 7,
+      "priorMean": 94,
+      "minp": 72,
+      "mkt": 97,
+      "med": 116,
+      "qty": 5801,
+      "day": 1797206400
     },
     "2592": {
+      "samples": 7,
+      "priorMean": 142,
       "minp": 100,
       "mkt": 129,
-      "med": 137,
-      "qty": 22032,
-      "day": 1797120000
+      "med": 139,
+      "qty": 17996,
+      "day": 1797206400
     },
     "2771": {
-      "minp": 150,
-      "mkt": 205,
-      "med": 246,
-      "qty": 3165,
-      "day": 1797120000
+      "samples": 7,
+      "priorMean": 206,
+      "minp": 171,
+      "mkt": 203,
+      "med": 227,
+      "qty": 3236,
+      "day": 1797206400
+    },
+    "2775": {
+      "samples": 7,
+      "priorMean": 962,
+      "minp": 800,
+      "mkt": 949,
+      "med": 1012,
+      "qty": 1107,
+      "day": 1797206400
     },
     "2836": {
-      "minp": 50,
-      "mkt": 95,
-      "med": 102,
-      "qty": 4363,
-      "day": 1797120000
+      "samples": 7,
+      "priorMean": 96,
+      "minp": 64,
+      "mkt": 90,
+      "med": 101,
+      "qty": 2513,
+      "day": 1797206400
+    },
+    "3174": {
+      "samples": 7,
+      "priorMean": 23,
+      "minp": 17,
+      "mkt": 69,
+      "med": 145,
+      "qty": 2356,
+      "day": 1797206400
+    },
+    "3182": {
+      "samples": 7,
+      "priorMean": 1375,
+      "minp": 980,
+      "mkt": 1495,
+      "med": 1687,
+      "qty": 668,
+      "day": 1797206400
+    },
+    "3340": {
+      "samples": 7,
+      "priorMean": 152,
+      "minp": 25,
+      "mkt": 38,
+      "med": 40,
+      "qty": 693,
+      "day": 1797206400
     },
     "3355": {
-      "minp": 106,
-      "mkt": 141,
-      "med": 200,
-      "qty": 3460,
-      "day": 1797120000
+      "samples": 7,
+      "priorMean": 161,
+      "minp": 79,
+      "mkt": 126,
+      "med": 153,
+      "qty": 2882,
+      "day": 1797206400
     },
     "3356": {
-      "minp": 235,
-      "mkt": 323,
-      "med": 359,
-      "qty": 3903,
-      "day": 1797120000
+      "samples": 7,
+      "priorMean": 417,
+      "minp": 264,
+      "mkt": 421,
+      "med": 520,
+      "qty": 5022,
+      "day": 1797206400
     },
     "3357": {
-      "minp": 276,
-      "mkt": 342,
-      "med": 412,
-      "qty": 4060,
-      "day": 1797120000
+      "samples": 7,
+      "priorMean": 452,
+      "minp": 279,
+      "mkt": 337,
+      "med": 414,
+      "qty": 4402,
+      "day": 1797206400
+    },
+    "3358": {
+      "samples": 7,
+      "priorMean": 690,
+      "minp": 330,
+      "mkt": 535,
+      "med": 615,
+      "qty": 2261,
+      "day": 1797206400
+    },
+    "3385": {
+      "samples": 7,
+      "priorMean": 37,
+      "minp": 29,
+      "mkt": 134,
+      "med": 228,
+      "qty": 1930,
+      "day": 1797206400
+    },
+    "3577": {
+      "samples": 7,
+      "priorMean": 1597,
+      "minp": 1231,
+      "mkt": 1406,
+      "med": 1513,
+      "qty": 1347,
+      "day": 1797206400
+    },
+    "3685": {
+      "samples": 7,
+      "priorMean": 146,
+      "minp": 112,
+      "mkt": 152,
+      "med": 190,
+      "qty": 2679,
+      "day": 1797206400
     },
     "3730": {
-      "minp": 47,
-      "mkt": 285,
-      "med": 374,
-      "qty": 1666,
-      "day": 1797120000
+      "samples": 7,
+      "priorMean": 401,
+      "minp": 249,
+      "mkt": 318,
+      "med": 357,
+      "qty": 2823,
+      "day": 1797206400
+    },
+    "3770": {
+      "samples": 7,
+      "priorMean": 24,
+      "minp": 24,
+      "mkt": 24,
+      "med": 25,
+      "qty": 900,
+      "day": 1797206400
+    },
+    "3771": {
+      "samples": 7,
+      "priorMean": 148,
+      "minp": 48,
+      "mkt": 49,
+      "med": 50,
+      "qty": 270,
+      "day": 1797206400
+    },
+    "3818": {
+      "samples": 7,
+      "priorMean": 836,
+      "minp": 500,
+      "mkt": 598,
+      "med": 755,
+      "qty": 2521,
+      "day": 1797206400
+    },
+    "3821": {
+      "samples": 7,
+      "priorMean": 814,
+      "minp": 598,
+      "mkt": 638,
+      "med": 676,
+      "qty": 2398,
+      "day": 1797206400
+    },
+    "4306": {
+      "samples": 7,
+      "priorMean": 203,
+      "minp": 185,
+      "mkt": 203,
+      "med": 218,
+      "qty": 22891,
+      "day": 1797206400
+    },
+    "4337": {
+      "samples": 7,
+      "priorMean": 757,
+      "minp": 748,
+      "mkt": 749,
+      "med": 752,
+      "qty": 1004,
+      "day": 1797206400
+    },
+    "4338": {
+      "samples": 7,
+      "priorMean": 563,
+      "minp": 499,
+      "mkt": 580,
+      "med": 640,
+      "qty": 21118,
+      "day": 1797206400
+    },
+    "4428": {
+      "samples": 7,
+      "priorMean": 330,
+      "minp": 330,
+      "mkt": 330,
+      "med": 331,
+      "qty": 116,
+      "day": 1797206400
+    },
+    "4461": {
+      "samples": 7,
+      "priorMean": 234,
+      "minp": 209,
+      "mkt": 242,
+      "med": 280,
+      "qty": 899,
+      "day": 1797206400
     },
     "4553": {
-      "minp": 405,
-      "mkt": 410,
+      "samples": 7,
+      "priorMean": 410,
+      "minp": 404,
+      "mkt": 409,
       "med": 411,
-      "qty": 179,
-      "day": 1797120000
+      "qty": 102,
+      "day": 1797206400
+    },
+    "4556": {
+      "samples": 7,
+      "priorMean": 907,
+      "minp": 895,
+      "mkt": 902,
+      "med": 903,
+      "qty": 329,
+      "day": 1797206400
+    },
+    "4585": {
+      "samples": 7,
+      "priorMean": 582,
+      "minp": 580,
+      "mkt": 582,
+      "med": 583,
+      "qty": 190,
+      "day": 1797206400
+    },
+    "4718": {
+      "samples": 7,
+      "priorMean": 2254,
+      "minp": 2210,
+      "mkt": 2218,
+      "med": 2219,
+      "qty": 16,
+      "day": 1797206400
+    },
+    "5113": {
+      "samples": 7,
+      "priorMean": 251,
+      "minp": 245,
+      "mkt": 261,
+      "med": 327,
+      "qty": 92,
+      "day": 1797206400
+    },
+    "5468": {
+      "samples": 7,
+      "priorMean": 669,
+      "minp": 200,
+      "mkt": 247,
+      "med": 268,
+      "qty": 207,
+      "day": 1797206400
+    },
+    "5636": {
+      "samples": 7,
+      "priorMean": 82,
+      "minp": 75,
+      "mkt": 75,
+      "med": 75,
+      "qty": 14,
+      "day": 1797206400
+    },
+    "5637": {
+      "samples": 7,
+      "priorMean": 193,
+      "minp": 90,
+      "mkt": 201,
+      "med": 368,
+      "qty": 1337,
+      "day": 1797206400
+    },
+    "5829": {
+      "samples": 7,
+      "priorMean": 845,
+      "minp": 795,
+      "mkt": 801,
+      "med": 804,
+      "qty": 27,
+      "day": 1797206400
+    },
+    "6986": {
+      "samples": 7,
+      "priorMean": 110,
+      "minp": 50,
+      "mkt": 50,
+      "med": 57,
+      "qty": 42,
+      "day": 1797206400
     },
     "11407": {
-      "minp": 150,
-      "mkt": 388,
-      "med": 450,
-      "qty": 941,
-      "day": 1797120000
+      "samples": 7,
+      "priorMean": 290,
+      "minp": 130,
+      "mkt": 223,
+      "med": 263,
+      "qty": 921,
+      "day": 1797206400
+    },
+    "12184": {
+      "samples": 7,
+      "priorMean": 379,
+      "minp": 158,
+      "mkt": 371,
+      "med": 425,
+      "qty": 2252,
+      "day": 1797206400
+    },
+    "216483": {
+      "samples": 7,
+      "priorMean": 1,
+      "minp": 1,
+      "mkt": 1,
+      "med": 1,
+      "qty": 62,
+      "day": 1797206400
     },
     "248686": {
-      "minp": 3099,
-      "mkt": 3945,
-      "med": 4722,
-      "qty": 524,
-      "day": 1797120000
+      "samples": 7,
+      "priorMean": 4677,
+      "minp": 3200,
+      "mkt": 4034,
+      "med": 4538,
+      "qty": 720,
+      "day": 1797206400
     },
     "248691": {
+      "samples": 7,
+      "priorMean": 77,
       "minp": 1,
-      "mkt": 7,
-      "med": 23,
-      "qty": 4224,
-      "day": 1797120000
+      "mkt": 56,
+      "med": 100,
+      "qty": 3075,
+      "day": 1797206400
+    },
+    "249391": {
+      "samples": 7,
+      "priorMean": 447,
+      "minp": 367,
+      "mkt": 544,
+      "med": 793,
+      "qty": 2135,
+      "day": 1797206400
     },
     "268416": {
-      "minp": 24,
-      "mkt": 29,
+      "samples": 7,
+      "priorMean": 1655,
+      "minp": 25,
+      "mkt": 35,
       "med": 53,
-      "qty": 819,
-      "day": 1797120000
+      "qty": 828,
+      "day": 1797206400
     }
   }
 }
