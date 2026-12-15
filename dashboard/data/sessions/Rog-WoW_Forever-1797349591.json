@@ -1,0 +1,437 @@
+{
+  "id": "Rog-WoW Forever-1797349591",
+  "file": "Rog-WoW_Forever-1797349591.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-WoW Forever",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 33,
+    "levelEnd": 33,
+    "faction": "Alliance"
+  },
+  "startTime": 1797349591,
+  "endTime": 1797353652,
+  "lastUpdateTime": 1797353652,
+  "duration": 4061,
+  "goldStart": 715860,
+  "goldEnd": 716513,
+  "moneyIn": 3244,
+  "moneyOut": 2591,
+  "goldDelta": 653,
+  "goldPerHour": 579,
+  "currentZone": "Dustwallow Marsh",
+  "zonesOrder": [
+    "Thousand Needles",
+    "Feralas",
+    "The Barrens",
+    "Dustwallow Marsh"
+  ],
+  "zones": {
+    "Thousand Needles": {
+      "name": "Thousand Needles",
+      "mapID": 1441,
+      "subZones": [
+        "Highperch",
+        "The Great Lift",
+        "Whitereach Post"
+      ],
+      "visits": 2,
+      "timeSpent": 2190,
+      "killsTotal": 40,
+      "mobs": [
+        {
+          "name": "Highperch Wyvern",
+          "npcID": 4107,
+          "kills": 25,
+          "drops": [
+            {
+              "itemID": 5809,
+              "itemName": "Highperch Venom Sac",
+              "icon": "inv_misc_organ_02",
+              "quality": 1,
+              "count": 6,
+              "directCount": 6,
+              "vendor": 0
+            },
+            {
+              "itemID": 5635,
+              "itemName": "Sharp Claw",
+              "icon": "inv_misc_monsterclaw_03",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 45
+            },
+            {
+              "itemID": 5137,
+              "itemName": "Bright Eyeball",
+              "icon": "inv_misc_eye_01",
+              "quality": 0,
+              "count": 6,
+              "directCount": 6,
+              "vendor": 217
+            },
+            {
+              "itemID": 5136,
+              "itemName": "Torn Furry Ear",
+              "icon": "inv_misc_pelt_bear_ruin_05",
+              "quality": 0,
+              "count": 4,
+              "directCount": 4,
+              "vendor": 177
+            }
+          ]
+        },
+        {
+          "name": "Highperch Consort",
+          "npcID": 4109,
+          "kills": 11,
+          "drops": [
+            {
+              "itemID": 248707,
+              "itemName": "Waylaid Crate: Journeyman Parts",
+              "icon": null,
+              "quality": 2,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 0
+            },
+            {
+              "itemID": 5809,
+              "itemName": "Highperch Venom Sac",
+              "icon": "inv_misc_organ_02",
+              "quality": 1,
+              "count": 4,
+              "directCount": 4,
+              "vendor": 0
+            },
+            {
+              "itemID": 5635,
+              "itemName": "Sharp Claw",
+              "icon": "inv_misc_monsterclaw_03",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 45
+            },
+            {
+              "itemID": 5137,
+              "itemName": "Bright Eyeball",
+              "icon": "inv_misc_eye_01",
+              "quality": 0,
+              "count": 5,
+              "directCount": 5,
+              "vendor": 217
+            }
+          ]
+        },
+        {
+          "name": "Elder Cloud Serpent",
+          "npcID": 4119,
+          "kills": 1,
+          "drops": [
+            {
+              "itemID": 6826,
+              "itemName": "Brilliant Scale",
+              "icon": "inv_misc_monsterscales_01",
+              "quality": 0,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 548
+            }
+          ]
+        },
+        {
+          "name": "Highperch Patriarch",
+          "npcID": 4110,
+          "kills": 1,
+          "drops": [
+            {
+              "itemID": 5137,
+              "itemName": "Bright Eyeball",
+              "icon": "inv_misc_eye_01",
+              "quality": 0,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 217
+            }
+          ]
+        },
+        {
+          "name": "Needles Cougar",
+          "npcID": 4124,
+          "kills": 1,
+          "drops": []
+        },
+        {
+          "name": "Pesterhide Snarler",
+          "npcID": 4249,
+          "kills": 1,
+          "drops": []
+        }
+      ]
+    },
+    "Feralas": {
+      "name": "Feralas",
+      "mapID": 1444,
+      "subZones": [
+        "Thalanaar"
+      ],
+      "visits": 1,
+      "timeSpent": 98,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "The Barrens": {
+      "name": "The Barrens",
+      "mapID": 1413,
+      "subZones": [
+        "Southern Barrens",
+        "Southern Gold Road"
+      ],
+      "visits": 1,
+      "timeSpent": 40,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Dustwallow Marsh": {
+      "name": "Dustwallow Marsh",
+      "mapID": 1445,
+      "subZones": [
+        "Dustwallow Bay",
+        "The Quagmire",
+        "Theramore Isle"
+      ],
+      "visits": 1,
+      "timeSpent": 1731,
+      "killsTotal": 0,
+      "mobs": []
+    }
+  },
+  "quests": {
+    "accepted": [],
+    "completed": []
+  },
+  "dungeons": [],
+  "skills": [
+    {
+      "key": "skill:185",
+      "name": "Cooking",
+      "id": 185,
+      "rankStart": 27,
+      "rankEnd": 27,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:129",
+      "name": "First Aid",
+      "id": 129,
+      "rankStart": 150,
+      "rankEnd": 150,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:356",
+      "name": "Fishing",
+      "id": 356,
+      "rankStart": 1,
+      "rankEnd": 1,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:182",
+      "name": "Herbalism",
+      "id": 182,
+      "rankStart": 205,
+      "rankEnd": 206,
+      "delta": 1,
+      "max": 225
+    },
+    {
+      "key": "skill:186",
+      "name": "Mining",
+      "id": 186,
+      "rankStart": 125,
+      "rankEnd": 127,
+      "delta": 2,
+      "max": 225
+    }
+  ],
+  "gathering": [
+    {
+      "key": "item:5137",
+      "itemID": 5137,
+      "itemName": "Bright Eyeball",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "count": 12,
+      "fromObject": 0,
+      "fromCreature": 12,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 217,
+      "zones": [
+        "Thousand Needles"
+      ]
+    },
+    {
+      "key": "item:5809",
+      "itemID": 5809,
+      "itemName": "Highperch Venom Sac",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "count": 10,
+      "fromObject": 0,
+      "fromCreature": 10,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "zones": [
+        "Thousand Needles"
+      ]
+    },
+    {
+      "key": "item:2772",
+      "itemID": 2772,
+      "itemName": "Iron Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 4,
+      "fromObject": 4,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "zones": [
+        "Thousand Needles"
+      ]
+    },
+    {
+      "key": "item:5136",
+      "itemID": 5136,
+      "itemName": "Torn Furry Ear",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "count": 4,
+      "fromObject": 0,
+      "fromCreature": 4,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 177,
+      "zones": [
+        "Thousand Needles"
+      ]
+    },
+    {
+      "key": "item:3355",
+      "itemID": 3355,
+      "itemName": "Wild Steelbloom",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 4,
+      "fromObject": 4,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 50,
+      "zones": [
+        "Thousand Needles"
+      ]
+    },
+    {
+      "key": "item:2838",
+      "itemID": 2838,
+      "itemName": "Heavy Stone",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 60,
+      "zones": [
+        "Thousand Needles"
+      ]
+    },
+    {
+      "key": "item:5635",
+      "itemID": 5635,
+      "itemName": "Sharp Claw",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 11,
+      "category": "Beni commerciali",
+      "count": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 45,
+      "zones": [
+        "Thousand Needles"
+      ]
+    },
+    {
+      "key": "item:6826",
+      "itemID": 6826,
+      "itemName": "Brilliant Scale",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 548,
+      "zones": [
+        "Thousand Needles"
+      ]
+    },
+    {
+      "key": "item:248707",
+      "itemID": 248707,
+      "itemName": "Waylaid Crate: Journeyman Parts",
+      "quality": 2,
+      "classID": 0,
+      "subclassID": 8,
+      "category": "Consumabili",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "zones": [
+        "Thousand Needles"
+      ]
+    }
+  ],
+  "totals": {
+    "kills": 40,
+    "drops": 30,
+    "questsAccepted": 0,
+    "questsCompleted": 0,
+    "dungeons": 0
+  }
+}

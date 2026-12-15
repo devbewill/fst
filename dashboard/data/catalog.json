@@ -2,6 +2,192 @@
   "schemaVersion": 2,
   "farming": [
     {
+      "id": "Rog-WoW Forever-1797349591",
+      "zones": [
+        {
+          "name": "Thousand Needles",
+          "seconds": 2190,
+          "mobs": [
+            {
+              "name": "Highperch Wyvern",
+              "kills": 25,
+              "drops": [
+                {
+                  "itemID": 5809,
+                  "itemName": "Highperch Venom Sac",
+                  "count": 6,
+                  "vendor": 0,
+                  "directCount": 6
+                },
+                {
+                  "itemID": 5635,
+                  "itemName": "Sharp Claw",
+                  "count": 1,
+                  "vendor": 45,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 5137,
+                  "itemName": "Bright Eyeball",
+                  "count": 6,
+                  "vendor": 217,
+                  "directCount": 6
+                },
+                {
+                  "itemID": 5136,
+                  "itemName": "Torn Furry Ear",
+                  "count": 4,
+                  "vendor": 177,
+                  "directCount": 4
+                }
+              ]
+            },
+            {
+              "name": "Highperch Consort",
+              "kills": 11,
+              "drops": [
+                {
+                  "itemID": 248707,
+                  "itemName": "Waylaid Crate: Journeyman Parts",
+                  "count": 1,
+                  "vendor": 0,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 5809,
+                  "itemName": "Highperch Venom Sac",
+                  "count": 4,
+                  "vendor": 0,
+                  "directCount": 4
+                },
+                {
+                  "itemID": 5635,
+                  "itemName": "Sharp Claw",
+                  "count": 1,
+                  "vendor": 45,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 5137,
+                  "itemName": "Bright Eyeball",
+                  "count": 5,
+                  "vendor": 217,
+                  "directCount": 5
+                }
+              ]
+            },
+            {
+              "name": "Elder Cloud Serpent",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 6826,
+                  "itemName": "Brilliant Scale",
+                  "count": 1,
+                  "vendor": 548,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Highperch Patriarch",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 5137,
+                  "itemName": "Bright Eyeball",
+                  "count": 1,
+                  "vendor": 217,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Needles Cougar",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Pesterhide Snarler",
+              "kills": 1,
+              "drops": []
+            }
+          ]
+        },
+        {
+          "name": "Feralas",
+          "seconds": 98,
+          "mobs": []
+        },
+        {
+          "name": "The Barrens",
+          "seconds": 40,
+          "mobs": []
+        },
+        {
+          "name": "Dustwallow Marsh",
+          "seconds": 1731,
+          "mobs": []
+        }
+      ],
+      "nodes": [
+        {
+          "key": "item:2772",
+          "itemID": 2772,
+          "itemName": "Iron Ore",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 4,
+          "fromObject": 4,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 150,
+          "zones": [
+            "Thousand Needles"
+          ]
+        },
+        {
+          "key": "item:3355",
+          "itemID": 3355,
+          "itemName": "Wild Steelbloom",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 4,
+          "fromObject": 4,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 50,
+          "zones": [
+            "Thousand Needles"
+          ]
+        },
+        {
+          "key": "item:2838",
+          "itemID": 2838,
+          "itemName": "Heavy Stone",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 60,
+          "zones": [
+            "Thousand Needles"
+          ]
+        }
+      ]
+    },
+    {
       "id": "Rog-WoW Forever-1797348666",
       "zones": [
         {
@@ -1779,19 +1965,19 @@
       "class": "ROGUE",
       "classLocalized": "Rogue",
       "faction": "Alliance",
-      "sessionsCount": 12,
-      "totalDuration": 20109,
-      "totalGoldDelta": 96308,
-      "totalKills": 132,
-      "totalDrops": 127,
+      "sessionsCount": 13,
+      "totalDuration": 24170,
+      "totalGoldDelta": 96961,
+      "totalKills": 172,
+      "totalDrops": 157,
       "questsAccepted": 9,
       "questsCompleted": 9,
       "dungeonsCount": 0,
       "levelMin": 33,
       "levelMax": 33,
       "firstSeen": 1797012234,
-      "lastSeen": 1797348673,
-      "goldPerHour": 17241
+      "lastSeen": 1797353652,
+      "goldPerHour": 14442
     }
   ],
   "zones": [
@@ -1910,6 +2096,42 @@
       ]
     },
     {
+      "name": "Dustwallow Marsh",
+      "mapID": 1445,
+      "timeSpent": 2702,
+      "visits": 3,
+      "kills": 3,
+      "killsPerHour": 4,
+      "dropsCount": 1,
+      "sessionsCount": 3,
+      "subZones": [
+        "Dustwallow Bay",
+        "Foothold Citadel",
+        "North Point Tower",
+        "Shady Rest Inn",
+        "The Quagmire",
+        "Theramore Isle",
+        "Witch Hill"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "topMobs": [
+        {
+          "name": "Bloodfen Raptor",
+          "kills": 1
+        },
+        {
+          "name": "Bloodfen Scytheclaw",
+          "kills": 1
+        },
+        {
+          "name": "Darkfang Spider",
+          "kills": 1
+        }
+      ]
+    },
+    {
       "name": "Ironforge",
       "mapID": 1455,
       "timeSpent": 2667,
@@ -1934,6 +2156,51 @@
       "topMobs": []
     },
     {
+      "name": "Thousand Needles",
+      "mapID": 1441,
+      "timeSpent": 2343,
+      "visits": 4,
+      "kills": 42,
+      "killsPerHour": 64.5,
+      "dropsCount": 31,
+      "sessionsCount": 3,
+      "subZones": [
+        "Darkcloud Pinnacle",
+        "Highperch",
+        "The Great Lift",
+        "Whitereach Post"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "topMobs": [
+        {
+          "name": "Highperch Wyvern",
+          "kills": 25
+        },
+        {
+          "name": "Highperch Consort",
+          "kills": 11
+        },
+        {
+          "name": "Needles Cougar",
+          "kills": 2
+        },
+        {
+          "name": "Elder Cloud Serpent",
+          "kills": 1
+        },
+        {
+          "name": "Gravelsnout Forager",
+          "kills": 1
+        },
+        {
+          "name": "Highperch Patriarch",
+          "kills": 1
+        }
+      ]
+    },
+    {
       "name": "Hillsbrad Foothills",
       "mapID": 1424,
       "timeSpent": 1153,
@@ -1951,40 +2218,6 @@
         "Rog-WoW Forever"
       ],
       "topMobs": []
-    },
-    {
-      "name": "Dustwallow Marsh",
-      "mapID": 1445,
-      "timeSpent": 971,
-      "visits": 2,
-      "kills": 3,
-      "killsPerHour": 11.1,
-      "dropsCount": 1,
-      "sessionsCount": 2,
-      "subZones": [
-        "Foothold Citadel",
-        "North Point Tower",
-        "Shady Rest Inn",
-        "Theramore Isle",
-        "Witch Hill"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "topMobs": [
-        {
-          "name": "Bloodfen Raptor",
-          "kills": 1
-        },
-        {
-          "name": "Bloodfen Scytheclaw",
-          "kills": 1
-        },
-        {
-          "name": "Darkfang Spider",
-          "kills": 1
-        }
-      ]
     },
     {
       "name": "Tirisfal Glades",
@@ -2046,6 +2279,26 @@
       "topMobs": []
     },
     {
+      "name": "The Barrens",
+      "mapID": 1413,
+      "timeSpent": 222,
+      "visits": 2,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 2,
+      "subZones": [
+        "Bael Modan",
+        "Southern Barrens",
+        "Southern Gold Road",
+        "The Great Lift"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
       "name": "Silverpine Forest",
       "mapID": 1421,
       "timeSpent": 196,
@@ -2065,53 +2318,6 @@
       "topMobs": [
         {
           "name": "Lake Frenzy",
-          "kills": 1
-        }
-      ]
-    },
-    {
-      "name": "The Barrens",
-      "mapID": 1413,
-      "timeSpent": 182,
-      "visits": 1,
-      "kills": 0,
-      "killsPerHour": 0,
-      "dropsCount": 0,
-      "sessionsCount": 1,
-      "subZones": [
-        "Bael Modan",
-        "Southern Barrens",
-        "Southern Gold Road",
-        "The Great Lift"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "topMobs": []
-    },
-    {
-      "name": "Thousand Needles",
-      "mapID": 1441,
-      "timeSpent": 153,
-      "visits": 2,
-      "kills": 2,
-      "killsPerHour": 47.1,
-      "dropsCount": 1,
-      "sessionsCount": 2,
-      "subZones": [
-        "Darkcloud Pinnacle",
-        "The Great Lift"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "topMobs": [
-        {
-          "name": "Gravelsnout Forager",
-          "kills": 1
-        },
-        {
-          "name": "Needles Cougar",
           "kills": 1
         }
       ]
@@ -2141,6 +2347,23 @@
       ]
     },
     {
+      "name": "Feralas",
+      "mapID": 1444,
+      "timeSpent": 98,
+      "visits": 1,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 1,
+      "subZones": [
+        "Thalanaar"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
       "name": "Dalaran",
       "mapID": 1416,
       "timeSpent": 93,
@@ -2157,6 +2380,61 @@
     }
   ],
   "mobs": [
+    {
+      "name": "Highperch Wyvern",
+      "npcID": 4107,
+      "totalKills": 25,
+      "totalDrops": 17,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:5809",
+          "itemID": 5809,
+          "itemName": "Highperch Venom Sac",
+          "icon": "inv_misc_organ_02",
+          "quality": 1,
+          "count": 6,
+          "vendor": 0,
+          "dropRate": 24
+        },
+        {
+          "key": "item:5635",
+          "itemID": 5635,
+          "itemName": "Sharp Claw",
+          "icon": "inv_misc_monsterclaw_03",
+          "quality": 1,
+          "count": 1,
+          "vendor": 45,
+          "dropRate": 4
+        },
+        {
+          "key": "item:5137",
+          "itemID": 5137,
+          "itemName": "Bright Eyeball",
+          "icon": "inv_misc_eye_01",
+          "quality": 0,
+          "count": 6,
+          "vendor": 217,
+          "dropRate": 24
+        },
+        {
+          "key": "item:5136",
+          "itemID": 5136,
+          "itemName": "Torn Furry Ear",
+          "icon": "inv_misc_pelt_bear_ruin_05",
+          "quality": 0,
+          "count": 4,
+          "vendor": 177,
+          "dropRate": 16
+        }
+      ]
+    },
     {
       "name": "Plains Creeper",
       "npcID": 2563,
@@ -2304,6 +2582,61 @@
           "count": 1,
           "vendor": 250,
           "dropRate": 7.7
+        }
+      ]
+    },
+    {
+      "name": "Highperch Consort",
+      "npcID": 4109,
+      "totalKills": 11,
+      "totalDrops": 11,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:248707",
+          "itemID": 248707,
+          "itemName": "Waylaid Crate: Journeyman Parts",
+          "icon": null,
+          "quality": 2,
+          "count": 1,
+          "vendor": 0,
+          "dropRate": 9.1
+        },
+        {
+          "key": "item:5809",
+          "itemID": 5809,
+          "itemName": "Highperch Venom Sac",
+          "icon": "inv_misc_organ_02",
+          "quality": 1,
+          "count": 4,
+          "vendor": 0,
+          "dropRate": 36.4
+        },
+        {
+          "key": "item:5635",
+          "itemID": 5635,
+          "itemName": "Sharp Claw",
+          "icon": "inv_misc_monsterclaw_03",
+          "quality": 1,
+          "count": 1,
+          "vendor": 45,
+          "dropRate": 9.1
+        },
+        {
+          "key": "item:5137",
+          "itemID": 5137,
+          "itemName": "Bright Eyeball",
+          "icon": "inv_misc_eye_01",
+          "quality": 0,
+          "count": 5,
+          "vendor": 217,
+          "dropRate": 45.5
         }
       ]
     },
@@ -2875,6 +3208,31 @@
       ]
     },
     {
+      "name": "Needles Cougar",
+      "npcID": 4124,
+      "totalKills": 2,
+      "totalDrops": 1,
+      "sessionsCount": 2,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:5137",
+          "itemID": 5137,
+          "itemName": "Bright Eyeball",
+          "icon": "inv_misc_eye_01",
+          "quality": 0,
+          "count": 1,
+          "vendor": 217,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
       "name": "Succubus Minion",
       "npcID": 10928,
       "totalKills": 2,
@@ -3140,6 +3498,31 @@
       "drops": []
     },
     {
+      "name": "Elder Cloud Serpent",
+      "npcID": 4119,
+      "totalKills": 1,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:6826",
+          "itemID": 6826,
+          "itemName": "Brilliant Scale",
+          "icon": "inv_misc_monsterscales_01",
+          "quality": 0,
+          "count": 1,
+          "vendor": 548,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
       "name": "Golm",
       "npcID": 271462,
       "totalKills": 1,
@@ -3187,6 +3570,31 @@
         "Rog-WoW Forever"
       ],
       "drops": []
+    },
+    {
+      "name": "Highperch Patriarch",
+      "npcID": 4110,
+      "totalKills": 1,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:5137",
+          "itemID": 5137,
+          "itemName": "Bright Eyeball",
+          "icon": "inv_misc_eye_01",
+          "quality": 0,
+          "count": 1,
+          "vendor": 217,
+          "dropRate": 100
+        }
+      ]
     },
     {
       "name": "Lake Frenzy",
@@ -3259,10 +3667,10 @@
       ]
     },
     {
-      "name": "Needles Cougar",
-      "npcID": 4124,
+      "name": "Pesterhide Snarler",
+      "npcID": 4249,
       "totalKills": 1,
-      "totalDrops": 1,
+      "totalDrops": 0,
       "sessionsCount": 1,
       "zones": [
         "Thousand Needles"
@@ -3270,18 +3678,7 @@
       "characters": [
         "Rog-WoW Forever"
       ],
-      "drops": [
-        {
-          "key": "item:5137",
-          "itemID": 5137,
-          "itemName": "Bright Eyeball",
-          "icon": "inv_misc_eye_01",
-          "quality": 0,
-          "count": 1,
-          "vendor": 217,
-          "dropRate": 100
-        }
-      ]
+      "drops": []
     },
     {
       "name": "Snapjaw",
@@ -3507,6 +3904,32 @@
       ]
     },
     {
+      "key": "item:248707",
+      "itemID": 248707,
+      "itemName": "Waylaid Crate: Journeyman Parts",
+      "icon": null,
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 0,
+      "bestDropRate": 9.1,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Highperch Consort",
+          "npcID": 4109,
+          "count": 1,
+          "mobKills": 11,
+          "dropRate": 9.1
+        }
+      ]
+    },
+    {
       "key": "item:2251",
       "itemID": 2251,
       "itemName": "Gooey Spider Leg",
@@ -3632,6 +4055,39 @@
           "count": 2,
           "mobKills": 1,
           "dropRate": 200
+        }
+      ]
+    },
+    {
+      "key": "item:5809",
+      "itemID": 5809,
+      "itemName": "Highperch Venom Sac",
+      "icon": "inv_misc_organ_02",
+      "quality": 1,
+      "totalCount": 10,
+      "vendor": 0,
+      "bestDropRate": 36.4,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Highperch Wyvern",
+          "npcID": 4107,
+          "count": 6,
+          "mobKills": 25,
+          "dropRate": 24
+        },
+        {
+          "mobName": "Highperch Consort",
+          "npcID": 4109,
+          "count": 4,
+          "mobKills": 11,
+          "dropRate": 36.4
         }
       ]
     },
@@ -3890,6 +4346,39 @@
           "count": 1,
           "mobKills": 10,
           "dropRate": 10
+        }
+      ]
+    },
+    {
+      "key": "item:5635",
+      "itemID": 5635,
+      "itemName": "Sharp Claw",
+      "icon": "inv_misc_monsterclaw_03",
+      "quality": 1,
+      "totalCount": 2,
+      "vendor": 45,
+      "bestDropRate": 9.1,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Highperch Consort",
+          "npcID": 4109,
+          "count": 1,
+          "mobKills": 11,
+          "dropRate": 9.1
+        },
+        {
+          "mobName": "Highperch Wyvern",
+          "npcID": 4107,
+          "count": 1,
+          "mobKills": 25,
+          "dropRate": 4
         }
       ]
     },
@@ -4239,6 +4728,53 @@
       ]
     },
     {
+      "key": "item:5137",
+      "itemID": 5137,
+      "itemName": "Bright Eyeball",
+      "icon": "inv_misc_eye_01",
+      "quality": 0,
+      "totalCount": 13,
+      "vendor": 217,
+      "bestDropRate": 100,
+      "sessionsCount": 2,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Highperch Wyvern",
+          "npcID": 4107,
+          "count": 6,
+          "mobKills": 25,
+          "dropRate": 24
+        },
+        {
+          "mobName": "Highperch Consort",
+          "npcID": 4109,
+          "count": 5,
+          "mobKills": 11,
+          "dropRate": 45.5
+        },
+        {
+          "mobName": "Highperch Patriarch",
+          "npcID": 4110,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        },
+        {
+          "mobName": "Needles Cougar",
+          "npcID": 4124,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
       "key": "item:1074",
       "itemID": 1074,
       "itemName": "Hard Spider Leg Tip",
@@ -4309,6 +4845,32 @@
           "count": 2,
           "mobKills": 8,
           "dropRate": 25
+        }
+      ]
+    },
+    {
+      "key": "item:5136",
+      "itemID": 5136,
+      "itemName": "Torn Furry Ear",
+      "icon": "inv_misc_pelt_bear_ruin_05",
+      "quality": 0,
+      "totalCount": 4,
+      "vendor": 177,
+      "bestDropRate": 16,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Highperch Wyvern",
+          "npcID": 4107,
+          "count": 4,
+          "mobKills": 25,
+          "dropRate": 16
         }
       ]
     },
@@ -4478,13 +5040,13 @@
       ]
     },
     {
-      "key": "item:5137",
-      "itemID": 5137,
-      "itemName": "Bright Eyeball",
-      "icon": "inv_misc_eye_01",
+      "key": "item:6826",
+      "itemID": 6826,
+      "itemName": "Brilliant Scale",
+      "icon": "inv_misc_monsterscales_01",
       "quality": 0,
       "totalCount": 1,
-      "vendor": 217,
+      "vendor": 548,
       "bestDropRate": 100,
       "sessionsCount": 1,
       "zones": [
@@ -4495,8 +5057,8 @@
       ],
       "sources": [
         {
-          "mobName": "Needles Cougar",
-          "npcID": 4124,
+          "mobName": "Elder Cloud Serpent",
+          "npcID": 4119,
           "count": 1,
           "mobKills": 1,
           "dropRate": 100
@@ -4830,12 +5392,12 @@
         "Rog-WoW Forever"
       ],
       "rankStart": 178,
-      "rankEnd": 205,
+      "rankEnd": 206,
       "max": 225,
-      "delta": 27,
-      "sessionsCount": 9,
+      "delta": 28,
+      "sessionsCount": 10,
       "firstSeen": 1797154898,
-      "lastSeen": 1797348673
+      "lastSeen": 1797353652
     },
     {
       "key": "Rog-WoW Forever|skill:186",
@@ -4847,12 +5409,12 @@
         "Rog-WoW Forever"
       ],
       "rankStart": 102,
-      "rankEnd": 125,
+      "rankEnd": 127,
       "max": 225,
-      "delta": 23,
-      "sessionsCount": 9,
+      "delta": 25,
+      "sessionsCount": 10,
       "firstSeen": 1797154898,
-      "lastSeen": 1797348673
+      "lastSeen": 1797353652
     },
     {
       "key": "Rog-WoW Forever|skill:185",
@@ -4867,9 +5429,9 @@
       "rankEnd": 27,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 9,
+      "sessionsCount": 10,
       "firstSeen": 1797154898,
-      "lastSeen": 1797348673
+      "lastSeen": 1797353652
     },
     {
       "key": "Rog-WoW Forever|skill:129",
@@ -4884,9 +5446,9 @@
       "rankEnd": 150,
       "max": 225,
       "delta": 0,
-      "sessionsCount": 9,
+      "sessionsCount": 10,
       "firstSeen": 1797154898,
-      "lastSeen": 1797348673
+      "lastSeen": 1797353652
     },
     {
       "key": "Rog-WoW Forever|skill:356",
@@ -4901,9 +5463,9 @@
       "rankEnd": 1,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 9,
+      "sessionsCount": 10,
       "firstSeen": 1797154898,
-      "lastSeen": 1797348673
+      "lastSeen": 1797353652
     }
   ],
   "gathered": [
@@ -4976,6 +5538,30 @@
       ]
     },
     {
+      "key": "item:3355",
+      "itemID": 3355,
+      "itemName": "Wild Steelbloom",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 21,
+      "fromObject": 21,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 50,
+      "sessionsCount": 5,
+      "zones": [
+        "Arathi Highlands",
+        "Thousand Needles",
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:3821",
       "itemID": 3821,
       "itemName": "Goldthorn",
@@ -4992,29 +5578,6 @@
       "sessionsCount": 2,
       "zones": [
         "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:3355",
-      "itemID": 3355,
-      "itemName": "Wild Steelbloom",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 9,
-      "category": "Erbe",
-      "totalCount": 17,
-      "fromObject": 17,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 50,
-      "sessionsCount": 4,
-      "zones": [
-        "Arathi Highlands",
-        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -5060,6 +5623,28 @@
       "zones": [
         "Arathi Highlands",
         "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:5137",
+      "itemID": 5137,
+      "itemName": "Bright Eyeball",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 13,
+      "fromObject": 0,
+      "fromCreature": 13,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 217,
+      "sessionsCount": 2,
+      "zones": [
+        "Thousand Needles"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -5173,6 +5758,28 @@
       "zones": [
         "Arathi Highlands",
         "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:5809",
+      "itemID": 5809,
+      "itemName": "Highperch Venom Sac",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 10,
+      "fromObject": 0,
+      "fromCreature": 10,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -5313,6 +5920,28 @@
       ]
     },
     {
+      "key": "item:2772",
+      "itemID": 2772,
+      "itemName": "Iron Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "totalCount": 4,
+      "fromObject": 4,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:858",
       "itemID": 858,
       "itemName": "Lesser Healing Potion",
@@ -5351,6 +5980,50 @@
       "sessionsCount": 2,
       "zones": [
         "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:5136",
+      "itemID": 5136,
+      "itemName": "Torn Furry Ear",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 4,
+      "fromObject": 0,
+      "fromCreature": 4,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 177,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2838",
+      "itemID": 2838,
+      "itemName": "Heavy Stone",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "totalCount": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 60,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -5644,6 +6317,28 @@
       ]
     },
     {
+      "key": "item:5635",
+      "itemID": 5635,
+      "itemName": "Sharp Claw",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 11,
+      "category": "Beni commerciali",
+      "totalCount": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 45,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:4428",
       "itemID": 4428,
       "itemName": "Spider Palp",
@@ -5776,9 +6471,9 @@
       ]
     },
     {
-      "key": "item:5137",
-      "itemID": 5137,
-      "itemName": "Bright Eyeball",
+      "key": "item:6826",
+      "itemID": 6826,
+      "itemName": "Brilliant Scale",
       "quality": 0,
       "classID": 15,
       "subclassID": 0,
@@ -5788,7 +6483,7 @@
       "fromCreature": 1,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 217,
+      "vendor": 548,
       "sessionsCount": 1,
       "zones": [
         "Thousand Needles"
@@ -6320,6 +7015,28 @@
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:248707",
+      "itemID": 248707,
+      "itemName": "Waylaid Crate: Journeyman Parts",
+      "quality": 2,
+      "classID": 0,
+      "subclassID": 8,
+      "category": "Consumabili",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
       ],
       "characters": [
         "Rog-WoW Forever"

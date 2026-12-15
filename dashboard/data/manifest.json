@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T15:31:17.160Z",
-  "contentHash": "47b7c489d37e62c1",
+  "updatedAt": "2026-12-15T16:54:16.477Z",
+  "contentHash": "4acd95a820cbfb11",
   "totals": {
-    "sessions": 12,
+    "sessions": 13,
     "characters": 1,
-    "duration": 20109,
-    "goldDelta": 96308,
-    "goldPerHour": 17241,
-    "zones": 13,
-    "mobs": 39,
-    "items": 40,
-    "kills": 132,
-    "drops": 127,
+    "duration": 24170,
+    "goldDelta": 96961,
+    "goldPerHour": 14442,
+    "zones": 14,
+    "mobs": 44,
+    "items": 45,
+    "kills": 172,
+    "drops": 157,
     "questsAccepted": 9,
     "questsCompleted": 9,
     "dungeons": 0
@@ -21,6 +21,44 @@
     "Rog-WoW Forever"
   ],
   "sessions": [
+    {
+      "id": "Rog-WoW Forever-1797349591",
+      "file": "Rog-WoW_Forever-1797349591.json",
+      "isLive": false,
+      "character": {
+        "name": "Rog",
+        "realm": "WoW Forever",
+        "fullName": "Rog-WoW Forever",
+        "class": "ROGUE",
+        "classLocalized": "Rogue",
+        "levelStart": 33,
+        "levelEnd": 33,
+        "faction": "Alliance"
+      },
+      "startTime": 1797349591,
+      "endTime": 1797353652,
+      "duration": 4061,
+      "goldStart": 715860,
+      "goldEnd": 716513,
+      "moneyIn": 3244,
+      "moneyOut": 2591,
+      "goldDelta": 653,
+      "goldPerHour": 579,
+      "currentZone": "Dustwallow Marsh",
+      "zonesOrder": [
+        "Thousand Needles",
+        "Feralas",
+        "The Barrens",
+        "Dustwallow Marsh"
+      ],
+      "totals": {
+        "kills": 40,
+        "drops": 30,
+        "questsAccepted": 0,
+        "questsCompleted": 0,
+        "dungeons": 0
+      }
+    },
     {
       "id": "Rog-WoW Forever-1797348666",
       "file": "Rog-WoW_Forever-1797348666.json",
