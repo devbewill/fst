@@ -2,6 +2,17 @@
   "schemaVersion": 2,
   "farming": [
     {
+      "id": "Rog-WoW Forever-1797348666",
+      "zones": [
+        {
+          "name": "Thousand Needles",
+          "seconds": 3,
+          "mobs": []
+        }
+      ],
+      "nodes": []
+    },
+    {
       "id": "Rog-WoW Forever-1797341871",
       "zones": [
         {
@@ -1768,8 +1779,8 @@
       "class": "ROGUE",
       "classLocalized": "Rogue",
       "faction": "Alliance",
-      "sessionsCount": 11,
-      "totalDuration": 20102,
+      "sessionsCount": 12,
+      "totalDuration": 20109,
       "totalGoldDelta": 96308,
       "totalKills": 132,
       "totalDrops": 127,
@@ -1779,8 +1790,8 @@
       "levelMin": 33,
       "levelMax": 33,
       "firstSeen": 1797012234,
-      "lastSeen": 1797342582,
-      "goldPerHour": 17247
+      "lastSeen": 1797348673,
+      "goldPerHour": 17241
     }
   ],
   "zones": [
@@ -2081,12 +2092,12 @@
     {
       "name": "Thousand Needles",
       "mapID": 1441,
-      "timeSpent": 150,
-      "visits": 1,
+      "timeSpent": 153,
+      "visits": 2,
       "kills": 2,
-      "killsPerHour": 48,
+      "killsPerHour": 47.1,
       "dropsCount": 1,
-      "sessionsCount": 1,
+      "sessionsCount": 2,
       "subZones": [
         "Darkcloud Pinnacle",
         "The Great Lift"
@@ -4822,9 +4833,9 @@
       "rankEnd": 205,
       "max": 225,
       "delta": 27,
-      "sessionsCount": 8,
+      "sessionsCount": 9,
       "firstSeen": 1797154898,
-      "lastSeen": 1797342582
+      "lastSeen": 1797348673
     },
     {
       "key": "Rog-WoW Forever|skill:186",
@@ -4839,9 +4850,9 @@
       "rankEnd": 125,
       "max": 225,
       "delta": 23,
-      "sessionsCount": 8,
+      "sessionsCount": 9,
       "firstSeen": 1797154898,
-      "lastSeen": 1797342582
+      "lastSeen": 1797348673
     },
     {
       "key": "Rog-WoW Forever|skill:185",
@@ -4856,9 +4867,9 @@
       "rankEnd": 27,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 8,
+      "sessionsCount": 9,
       "firstSeen": 1797154898,
-      "lastSeen": 1797342582
+      "lastSeen": 1797348673
     },
     {
       "key": "Rog-WoW Forever|skill:129",
@@ -4873,9 +4884,9 @@
       "rankEnd": 150,
       "max": 225,
       "delta": 0,
-      "sessionsCount": 8,
+      "sessionsCount": 9,
       "firstSeen": 1797154898,
-      "lastSeen": 1797342582
+      "lastSeen": 1797348673
     },
     {
       "key": "Rog-WoW Forever|skill:356",
@@ -4890,9 +4901,9 @@
       "rankEnd": 1,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 8,
+      "sessionsCount": 9,
       "firstSeen": 1797154898,
-      "lastSeen": 1797342582
+      "lastSeen": 1797348673
     }
   ],
   "gathered": [

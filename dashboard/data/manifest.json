@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T13:49:46.517Z",
-  "contentHash": "0a08aa6bdcb985cd",
+  "updatedAt": "2026-12-15T15:31:17.160Z",
+  "contentHash": "47b7c489d37e62c1",
   "totals": {
-    "sessions": 11,
+    "sessions": 12,
     "characters": 1,
-    "duration": 20102,
+    "duration": 20109,
     "goldDelta": 96308,
-    "goldPerHour": 17247,
+    "goldPerHour": 17241,
     "zones": 13,
     "mobs": 39,
     "items": 40,
@@ -21,6 +21,41 @@
     "Rog-WoW Forever"
   ],
   "sessions": [
+    {
+      "id": "Rog-WoW Forever-1797348666",
+      "file": "Rog-WoW_Forever-1797348666.json",
+      "isLive": false,
+      "character": {
+        "name": "Rog",
+        "realm": "WoW Forever",
+        "fullName": "Rog-WoW Forever",
+        "class": "ROGUE",
+        "classLocalized": "Rogue",
+        "levelStart": 33,
+        "levelEnd": 33,
+        "faction": "Alliance"
+      },
+      "startTime": 1797348666,
+      "endTime": 1797348673,
+      "duration": 7,
+      "goldStart": 715860,
+      "goldEnd": 715860,
+      "moneyIn": 0,
+      "moneyOut": 0,
+      "goldDelta": 0,
+      "goldPerHour": 0,
+      "currentZone": "Thousand Needles",
+      "zonesOrder": [
+        "Thousand Needles"
+      ],
+      "totals": {
+        "kills": 0,
+        "drops": 0,
+        "questsAccepted": 0,
+        "questsCompleted": 0,
+        "dungeons": 0
+      }
+    },
     {
       "id": "Rog-WoW Forever-1797341871",
       "file": "Rog-WoW_Forever-1797341871.json",

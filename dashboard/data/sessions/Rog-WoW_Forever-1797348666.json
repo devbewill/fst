@@ -1,0 +1,100 @@
+{
+  "id": "Rog-WoW Forever-1797348666",
+  "file": "Rog-WoW_Forever-1797348666.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-WoW Forever",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 33,
+    "levelEnd": 33,
+    "faction": "Alliance"
+  },
+  "startTime": 1797348666,
+  "endTime": 1797348673,
+  "lastUpdateTime": 1797348673,
+  "duration": 7,
+  "goldStart": 715860,
+  "goldEnd": 715860,
+  "moneyIn": 0,
+  "moneyOut": 0,
+  "goldDelta": 0,
+  "goldPerHour": 0,
+  "currentZone": "Thousand Needles",
+  "zonesOrder": [
+    "Thousand Needles"
+  ],
+  "zones": {
+    "Thousand Needles": {
+      "name": "Thousand Needles",
+      "mapID": 1441,
+      "subZones": [],
+      "visits": 1,
+      "timeSpent": 3,
+      "killsTotal": 0,
+      "mobs": []
+    }
+  },
+  "quests": {
+    "accepted": [],
+    "completed": []
+  },
+  "dungeons": [],
+  "skills": [
+    {
+      "key": "skill:185",
+      "name": "Cooking",
+      "id": 185,
+      "rankStart": 27,
+      "rankEnd": 27,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:129",
+      "name": "First Aid",
+      "id": 129,
+      "rankStart": 150,
+      "rankEnd": 150,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:356",
+      "name": "Fishing",
+      "id": 356,
+      "rankStart": 1,
+      "rankEnd": 1,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:182",
+      "name": "Herbalism",
+      "id": 182,
+      "rankStart": 205,
+      "rankEnd": 205,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:186",
+      "name": "Mining",
+      "id": 186,
+      "rankStart": 125,
+      "rankEnd": 125,
+      "delta": 0,
+      "max": 225
+    }
+  ],
+  "gathering": [],
+  "totals": {
+    "kills": 0,
+    "drops": 0,
+    "questsAccepted": 0,
+    "questsCompleted": 0,
+    "dungeons": 0
+  }
+}
