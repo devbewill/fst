@@ -2,6 +2,46 @@
   "schemaVersion": 2,
   "farming": [
     {
+      "id": "Rog-WoW Forever-1797341871",
+      "zones": [
+        {
+          "name": "Dustwallow Marsh",
+          "seconds": 376,
+          "mobs": []
+        },
+        {
+          "name": "The Barrens",
+          "seconds": 182,
+          "mobs": []
+        },
+        {
+          "name": "Thousand Needles",
+          "seconds": 150,
+          "mobs": [
+            {
+              "name": "Gravelsnout Forager",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Needles Cougar",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 5137,
+                  "itemName": "Bright Eyeball",
+                  "count": 1,
+                  "vendor": 217,
+                  "directCount": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "nodes": []
+    },
+    {
       "id": "Rog-WoW Forever-1797271842",
       "zones": [
         {
@@ -1728,19 +1768,19 @@
       "class": "ROGUE",
       "classLocalized": "Rogue",
       "faction": "Alliance",
-      "sessionsCount": 10,
-      "totalDuration": 19391,
-      "totalGoldDelta": 96198,
-      "totalKills": 130,
-      "totalDrops": 126,
-      "questsAccepted": 7,
+      "sessionsCount": 11,
+      "totalDuration": 20102,
+      "totalGoldDelta": 96308,
+      "totalKills": 132,
+      "totalDrops": 127,
+      "questsAccepted": 9,
       "questsCompleted": 9,
       "dungeonsCount": 0,
       "levelMin": 33,
       "levelMax": 33,
       "firstSeen": 1797012234,
-      "lastSeen": 1797273029,
-      "goldPerHour": 17859
+      "lastSeen": 1797342582,
+      "goldPerHour": 17247
     }
   ],
   "zones": [
@@ -1902,6 +1942,40 @@
       "topMobs": []
     },
     {
+      "name": "Dustwallow Marsh",
+      "mapID": 1445,
+      "timeSpent": 971,
+      "visits": 2,
+      "kills": 3,
+      "killsPerHour": 11.1,
+      "dropsCount": 1,
+      "sessionsCount": 2,
+      "subZones": [
+        "Foothold Citadel",
+        "North Point Tower",
+        "Shady Rest Inn",
+        "Theramore Isle",
+        "Witch Hill"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "topMobs": [
+        {
+          "name": "Bloodfen Raptor",
+          "kills": 1
+        },
+        {
+          "name": "Bloodfen Scytheclaw",
+          "kills": 1
+        },
+        {
+          "name": "Darkfang Spider",
+          "kills": 1
+        }
+      ]
+    },
+    {
       "name": "Tirisfal Glades",
       "mapID": 1420,
       "timeSpent": 735,
@@ -1942,39 +2016,6 @@
       "topMobs": []
     },
     {
-      "name": "Dustwallow Marsh",
-      "mapID": 1445,
-      "timeSpent": 595,
-      "visits": 1,
-      "kills": 3,
-      "killsPerHour": 18.2,
-      "dropsCount": 1,
-      "sessionsCount": 1,
-      "subZones": [
-        "Foothold Citadel",
-        "North Point Tower",
-        "Theramore Isle",
-        "Witch Hill"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "topMobs": [
-        {
-          "name": "Bloodfen Raptor",
-          "kills": 1
-        },
-        {
-          "name": "Bloodfen Scytheclaw",
-          "kills": 1
-        },
-        {
-          "name": "Darkfang Spider",
-          "kills": 1
-        }
-      ]
-    },
-    {
       "name": "Dun Morogh",
       "mapID": 1426,
       "timeSpent": 301,
@@ -2013,6 +2054,53 @@
       "topMobs": [
         {
           "name": "Lake Frenzy",
+          "kills": 1
+        }
+      ]
+    },
+    {
+      "name": "The Barrens",
+      "mapID": 1413,
+      "timeSpent": 182,
+      "visits": 1,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 1,
+      "subZones": [
+        "Bael Modan",
+        "Southern Barrens",
+        "Southern Gold Road",
+        "The Great Lift"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
+      "name": "Thousand Needles",
+      "mapID": 1441,
+      "timeSpent": 150,
+      "visits": 1,
+      "kills": 2,
+      "killsPerHour": 48,
+      "dropsCount": 1,
+      "sessionsCount": 1,
+      "subZones": [
+        "Darkcloud Pinnacle",
+        "The Great Lift"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "topMobs": [
+        {
+          "name": "Gravelsnout Forager",
+          "kills": 1
+        },
+        {
+          "name": "Needles Cougar",
           "kills": 1
         }
       ]
@@ -3076,6 +3164,20 @@
       ]
     },
     {
+      "name": "Gravelsnout Forager",
+      "npcID": 4114,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
       "name": "Lake Frenzy",
       "npcID": 6033,
       "totalKills": 1,
@@ -3141,6 +3243,31 @@
           "quality": 0,
           "count": 1,
           "vendor": 804,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "name": "Needles Cougar",
+      "npcID": 4124,
+      "totalKills": 1,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:5137",
+          "itemID": 5137,
+          "itemName": "Bright Eyeball",
+          "icon": "inv_misc_eye_01",
+          "quality": 0,
+          "count": 1,
+          "vendor": 217,
           "dropRate": 100
         }
       ]
@@ -4340,6 +4467,32 @@
       ]
     },
     {
+      "key": "item:5137",
+      "itemID": 5137,
+      "itemName": "Bright Eyeball",
+      "icon": "inv_misc_eye_01",
+      "quality": 0,
+      "totalCount": 1,
+      "vendor": 217,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Needles Cougar",
+          "npcID": 4124,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
       "key": "item:5636",
       "itemID": 5636,
       "itemName": "Delicate Feather",
@@ -4419,6 +4572,32 @@
     }
   ],
   "quests": [
+    {
+      "questID": 1253,
+      "title": "The Black Shield",
+      "zone": "Dustwallow Marsh",
+      "status": "accepted",
+      "timestamp": 1797342244,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797341871"
+    },
+    {
+      "questID": 1284,
+      "title": "Suspicious Hoofprints",
+      "zone": "Dustwallow Marsh",
+      "status": "accepted",
+      "timestamp": 1797342230,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797341871"
+    },
     {
       "questID": 1135,
       "title": "Highperch Venom",
@@ -4643,9 +4822,9 @@
       "rankEnd": 205,
       "max": 225,
       "delta": 27,
-      "sessionsCount": 7,
+      "sessionsCount": 8,
       "firstSeen": 1797154898,
-      "lastSeen": 1797273029
+      "lastSeen": 1797342582
     },
     {
       "key": "Rog-WoW Forever|skill:186",
@@ -4660,9 +4839,9 @@
       "rankEnd": 125,
       "max": 225,
       "delta": 23,
-      "sessionsCount": 7,
+      "sessionsCount": 8,
       "firstSeen": 1797154898,
-      "lastSeen": 1797273029
+      "lastSeen": 1797342582
     },
     {
       "key": "Rog-WoW Forever|skill:185",
@@ -4677,9 +4856,9 @@
       "rankEnd": 27,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 7,
+      "sessionsCount": 8,
       "firstSeen": 1797154898,
-      "lastSeen": 1797273029
+      "lastSeen": 1797342582
     },
     {
       "key": "Rog-WoW Forever|skill:129",
@@ -4694,9 +4873,9 @@
       "rankEnd": 150,
       "max": 225,
       "delta": 0,
-      "sessionsCount": 7,
+      "sessionsCount": 8,
       "firstSeen": 1797154898,
-      "lastSeen": 1797273029
+      "lastSeen": 1797342582
     },
     {
       "key": "Rog-WoW Forever|skill:356",
@@ -4711,9 +4890,9 @@
       "rankEnd": 1,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 7,
+      "sessionsCount": 8,
       "firstSeen": 1797154898,
-      "lastSeen": 1797273029
+      "lastSeen": 1797342582
     }
   ],
   "gathered": [
@@ -5580,6 +5759,28 @@
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:5137",
+      "itemID": 5137,
+      "itemName": "Bright Eyeball",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 217,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
       ],
       "characters": [
         "Rog-WoW Forever"

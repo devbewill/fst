@@ -1,0 +1,185 @@
+{
+  "id": "Rog-WoW Forever-1797341871",
+  "file": "Rog-WoW_Forever-1797341871.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-WoW Forever",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 33,
+    "levelEnd": 33,
+    "faction": "Alliance"
+  },
+  "startTime": 1797341871,
+  "endTime": 1797342582,
+  "lastUpdateTime": 1797342582,
+  "duration": 711,
+  "goldStart": 715750,
+  "goldEnd": 715860,
+  "moneyIn": 110,
+  "moneyOut": 0,
+  "goldDelta": 110,
+  "goldPerHour": 557,
+  "currentZone": "Thousand Needles",
+  "zonesOrder": [
+    "Dustwallow Marsh",
+    "The Barrens",
+    "Thousand Needles"
+  ],
+  "zones": {
+    "Dustwallow Marsh": {
+      "name": "Dustwallow Marsh",
+      "mapID": 1445,
+      "subZones": [
+        "Shady Rest Inn"
+      ],
+      "visits": 1,
+      "timeSpent": 376,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "The Barrens": {
+      "name": "The Barrens",
+      "mapID": 1413,
+      "subZones": [
+        "Bael Modan",
+        "Southern Barrens",
+        "Southern Gold Road",
+        "The Great Lift"
+      ],
+      "visits": 1,
+      "timeSpent": 182,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Thousand Needles": {
+      "name": "Thousand Needles",
+      "mapID": 1441,
+      "subZones": [
+        "Darkcloud Pinnacle",
+        "The Great Lift"
+      ],
+      "visits": 1,
+      "timeSpent": 150,
+      "killsTotal": 2,
+      "mobs": [
+        {
+          "name": "Gravelsnout Forager",
+          "npcID": 4114,
+          "kills": 1,
+          "drops": []
+        },
+        {
+          "name": "Needles Cougar",
+          "npcID": 4124,
+          "kills": 1,
+          "drops": [
+            {
+              "itemID": 5137,
+              "itemName": "Bright Eyeball",
+              "icon": "inv_misc_eye_01",
+              "quality": 0,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 217
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "quests": {
+    "accepted": [
+      {
+        "questID": 1284,
+        "title": "Suspicious Hoofprints",
+        "zone": "Dustwallow Marsh",
+        "timestamp": 1797342230
+      },
+      {
+        "questID": 1253,
+        "title": "The Black Shield",
+        "zone": "Dustwallow Marsh",
+        "timestamp": 1797342244
+      }
+    ],
+    "completed": []
+  },
+  "dungeons": [],
+  "skills": [
+    {
+      "key": "skill:185",
+      "name": "Cooking",
+      "id": 185,
+      "rankStart": 27,
+      "rankEnd": 27,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:129",
+      "name": "First Aid",
+      "id": 129,
+      "rankStart": 150,
+      "rankEnd": 150,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:356",
+      "name": "Fishing",
+      "id": 356,
+      "rankStart": 1,
+      "rankEnd": 1,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:182",
+      "name": "Herbalism",
+      "id": 182,
+      "rankStart": 205,
+      "rankEnd": 205,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:186",
+      "name": "Mining",
+      "id": 186,
+      "rankStart": 125,
+      "rankEnd": 125,
+      "delta": 0,
+      "max": 225
+    }
+  ],
+  "gathering": [
+    {
+      "key": "item:5137",
+      "itemID": 5137,
+      "itemName": "Bright Eyeball",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 217,
+      "zones": [
+        "Thousand Needles"
+      ]
+    }
+  ],
+  "totals": {
+    "kills": 2,
+    "drops": 1,
+    "questsAccepted": 2,
+    "questsCompleted": 0,
+    "dungeons": 0
+  }
+}
