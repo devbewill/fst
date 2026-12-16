@@ -1,0 +1,524 @@
+{
+  "id": "Rog-WoW Forever-1797445517",
+  "file": "Rog-WoW_Forever-1797445517.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-WoW Forever",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 36,
+    "levelEnd": 36,
+    "faction": "Alliance"
+  },
+  "startTime": 1797445517,
+  "endTime": 1797446301,
+  "lastUpdateTime": 1797446301,
+  "duration": 784,
+  "goldStart": 910263,
+  "goldEnd": 911678,
+  "moneyIn": 1415,
+  "moneyOut": 0,
+  "goldDelta": 1415,
+  "goldPerHour": 6497,
+  "currentZone": "Stranglethorn Vale",
+  "zonesOrder": [
+    "Stranglethorn Vale"
+  ],
+  "zones": {
+    "Stranglethorn Vale": {
+      "name": "Stranglethorn Vale",
+      "mapID": 1434,
+      "subZones": [
+        "Kal'ai Ruins",
+        "Kurzen's Compound",
+        "Lake Nazferiti",
+        "Ruins of Zul'Kunda",
+        "Tkashi Ruins",
+        "Venture Co. Base Camp"
+      ],
+      "visits": 1,
+      "timeSpent": 782,
+      "killsTotal": 11,
+      "mobs": [
+        {
+          "name": "Venture Co. Geologist",
+          "npcID": 1096,
+          "kills": 3,
+          "drops": [
+            {
+              "itemID": 262889,
+              "itemName": "Sealed Expert's Writ",
+              "icon": null,
+              "quality": 3,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 0
+            },
+            {
+              "itemID": 4306,
+              "itemName": "Silk Cloth",
+              "icon": "inv_fabric_silk_01",
+              "quality": 1,
+              "count": 2,
+              "directCount": 2,
+              "vendor": 150
+            },
+            {
+              "itemID": 2730,
+              "itemName": "Green Hills of Stranglethorn - Page 6",
+              "icon": "inv_misc_note_06",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 375
+            },
+            {
+              "itemID": 3783,
+              "itemName": "Light Scimitar",
+              "icon": "inv_sword_24",
+              "quality": 0,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 3048
+            }
+          ]
+        },
+        {
+          "name": "Elder Stranglethorn Tiger",
+          "npcID": 1085,
+          "kills": 2,
+          "drops": [
+            {
+              "itemID": 12202,
+              "itemName": "Tiger Meat",
+              "icon": "inv_misc_food_14",
+              "quality": 1,
+              "count": 2,
+              "directCount": 2,
+              "vendor": 87
+            }
+          ]
+        },
+        {
+          "name": "Murkgill Forager",
+          "npcID": 4457,
+          "kills": 2,
+          "drops": [
+            {
+              "itemID": 17058,
+              "itemName": "Fish Oil",
+              "icon": "inv_potion_64",
+              "quality": 1,
+              "count": 2,
+              "directCount": 2,
+              "vendor": 7
+            }
+          ]
+        },
+        {
+          "name": "Murkgill Oracle",
+          "npcID": 4459,
+          "kills": 1,
+          "drops": []
+        },
+        {
+          "name": "Murkgill Warrior",
+          "npcID": 4461,
+          "kills": 1,
+          "drops": []
+        },
+        {
+          "name": "Venture Co. Lumberjack",
+          "npcID": 921,
+          "kills": 1,
+          "drops": []
+        },
+        {
+          "name": "Venture Co. Workboss",
+          "npcID": 1095,
+          "kills": 1,
+          "drops": [
+            {
+              "itemID": 1630,
+              "itemName": "Broken Electro-lantern",
+              "icon": "inv_misc_lantern_01",
+              "quality": 0,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 66
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "quests": {
+    "accepted": [],
+    "completed": []
+  },
+  "dungeons": [],
+  "skills": [
+    {
+      "key": "skill:185",
+      "name": "Cooking",
+      "id": 185,
+      "rankStart": 27,
+      "rankEnd": 27,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:129",
+      "name": "First Aid",
+      "id": 129,
+      "rankStart": 150,
+      "rankEnd": 150,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:356",
+      "name": "Fishing",
+      "id": 356,
+      "rankStart": 1,
+      "rankEnd": 1,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:182",
+      "name": "Herbalism",
+      "id": 182,
+      "rankStart": 218,
+      "rankEnd": 226,
+      "delta": 8,
+      "max": 300
+    },
+    {
+      "key": "skill:186",
+      "name": "Mining",
+      "id": 186,
+      "rankStart": 156,
+      "rankEnd": 157,
+      "delta": 1,
+      "max": 225
+    }
+  ],
+  "gathering": [
+    {
+      "key": "item:3357",
+      "itemID": 3357,
+      "itemName": "Liferoot",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 7,
+      "fromObject": 7,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 75,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:2775",
+      "itemID": 2775,
+      "itemName": "Silver Ore",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 4,
+      "fromObject": 4,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 75,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:3355",
+      "itemID": 3355,
+      "itemName": "Wild Steelbloom",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 4,
+      "fromObject": 4,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 50,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:3818",
+      "itemID": 3818,
+      "itemName": "Fadeleaf",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 125,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:2772",
+      "itemID": 2772,
+      "itemName": "Iron Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:3358",
+      "itemID": 3358,
+      "itemName": "Khadgar's Whisker",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 175,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:8831",
+      "itemID": 8831,
+      "itemName": "Purple Lotus",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 300,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:17058",
+      "itemID": 17058,
+      "itemName": "Fish Oil",
+      "quality": 1,
+      "classID": 15,
+      "subclassID": 1,
+      "category": "Miscellanea",
+      "count": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 7,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:3821",
+      "itemID": 3821,
+      "itemName": "Goldthorn",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 2,
+      "fromObject": 2,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:4306",
+      "itemID": 4306,
+      "itemName": "Silk Cloth",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 5,
+      "category": "Stoffe",
+      "count": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:12202",
+      "itemID": 12202,
+      "itemName": "Tiger Meat",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "count": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 87,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:1630",
+      "itemID": 1630,
+      "itemName": "Broken Electro-lantern",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 66,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:249399",
+      "itemID": 249399,
+      "itemName": "Frilled Lichen",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 30,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:2730",
+      "itemID": 2730,
+      "itemName": "Green Hills of Stranglethorn - Page 6",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 375,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:3783",
+      "itemID": 3783,
+      "itemName": "Light Scimitar",
+      "quality": 0,
+      "classID": 2,
+      "subclassID": 7,
+      "category": "Armi",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 3048,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:249424",
+      "itemID": 249424,
+      "itemName": "Rosecap",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 95,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:262889",
+      "itemID": 262889,
+      "itemName": "Sealed Expert's Writ",
+      "quality": 3,
+      "classID": 0,
+      "subclassID": 8,
+      "category": "Consumabili",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    }
+  ],
+  "totals": {
+    "kills": 11,
+    "drops": 10,
+    "questsAccepted": 0,
+    "questsCompleted": 0,
+    "dungeons": 0
+  }
+}
