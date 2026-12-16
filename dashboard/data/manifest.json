@@ -1,26 +1,73 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:54:16.477Z",
-  "contentHash": "4acd95a820cbfb11",
+  "updatedAt": "2026-12-16T01:37:49.251Z",
+  "contentHash": "17fffbc2cd15a476",
   "totals": {
-    "sessions": 13,
+    "sessions": 14,
     "characters": 1,
-    "duration": 24170,
-    "goldDelta": 96961,
-    "goldPerHour": 14442,
-    "zones": 14,
-    "mobs": 44,
-    "items": 45,
-    "kills": 172,
-    "drops": 157,
-    "questsAccepted": 9,
-    "questsCompleted": 9,
-    "dungeons": 0
+    "duration": 42588,
+    "goldDelta": 187307,
+    "goldPerHour": 15833,
+    "zones": 17,
+    "mobs": 144,
+    "items": 106,
+    "kills": 645,
+    "drops": 304,
+    "questsAccepted": 15,
+    "questsCompleted": 19,
+    "dungeons": 5
   },
   "characters": [
     "Rog-WoW Forever"
   ],
   "sessions": [
+    {
+      "id": "Rog-WoW Forever-1797366644",
+      "file": "Rog-WoW_Forever-1797366644.json",
+      "isLive": false,
+      "character": {
+        "name": "Rog",
+        "realm": "WoW Forever",
+        "fullName": "Rog-WoW Forever",
+        "class": "ROGUE",
+        "classLocalized": "Rogue",
+        "levelStart": 33,
+        "levelEnd": 34,
+        "faction": "Alliance"
+      },
+      "startTime": 1797366644,
+      "endTime": 1797385062,
+      "duration": 18418,
+      "goldStart": 716513,
+      "goldEnd": 806859,
+      "moneyIn": 141466,
+      "moneyOut": 51120,
+      "goldDelta": 90346,
+      "goldPerHour": 17659,
+      "currentZone": "Stormwind City",
+      "zonesOrder": [
+        "Dustwallow Marsh",
+        "Wetlands",
+        "Dun Morogh",
+        "Ironforge",
+        "Hillsbrad Foothills",
+        "Alterac Mountains",
+        "Western Plaguelands",
+        "Tirisfal Glades",
+        "Scarlet Monastery",
+        "Silverpine Forest",
+        "Dalaran",
+        "City of Dalaran",
+        "Stormwind City"
+      ],
+      "totals": {
+        "kills": 473,
+        "drops": 147,
+        "questsAccepted": 6,
+        "questsCompleted": 10,
+        "dungeons": 5
+      }
+    },
     {
       "id": "Rog-WoW Forever-1797349591",
       "file": "Rog-WoW_Forever-1797349591.json",
