@@ -1,0 +1,196 @@
+{
+  "id": "Slock-WoW Forever-1797432425",
+  "file": "Slock-WoW_Forever-1797432425.json",
+  "isLive": false,
+  "character": {
+    "name": "Slock",
+    "realm": "WoW Forever",
+    "fullName": "Slock-WoW Forever",
+    "class": "WARLOCK",
+    "classLocalized": "Warlock",
+    "levelStart": 36,
+    "levelEnd": 36,
+    "faction": "Alliance"
+  },
+  "startTime": 1797432425,
+  "endTime": 1797433435,
+  "lastUpdateTime": 1797433435,
+  "duration": 1010,
+  "goldStart": 454990,
+  "goldEnd": 454378,
+  "moneyIn": 0,
+  "moneyOut": 612,
+  "goldDelta": -612,
+  "goldPerHour": -2181,
+  "currentZone": "Ironforge",
+  "zonesOrder": [
+    "Stranglethorn Vale",
+    "Duskwood",
+    "Westfall",
+    "Elwynn Forest",
+    "Stormwind City",
+    "Burning Steppes",
+    "Searing Gorge",
+    "Dun Morogh",
+    "Ironforge"
+  ],
+  "zones": {
+    "Stranglethorn Vale": {
+      "name": "Stranglethorn Vale",
+      "mapID": 1434,
+      "subZones": [
+        "Bal'lal Ruins",
+        "Bloodsail Compound",
+        "Booty Bay",
+        "Janeiro's Point",
+        "Southern Savage Coast",
+        "The Salty Sailor",
+        "The Salty Sailor Tavern",
+        "The Savage Coast",
+        "The Vile Reef"
+      ],
+      "visits": 1,
+      "timeSpent": 263,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Duskwood": {
+      "name": "Duskwood",
+      "mapID": 1431,
+      "subZones": [
+        "The Darkened Bank",
+        "The Hushed Bank"
+      ],
+      "visits": 1,
+      "timeSpent": 40,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Westfall": {
+      "name": "Westfall",
+      "mapID": 1436,
+      "subZones": [],
+      "visits": 1,
+      "timeSpent": 10,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Elwynn Forest": {
+      "name": "Elwynn Forest",
+      "mapID": 1429,
+      "subZones": [
+        "Mirror Lake Orchard",
+        "Northshire Valley",
+        "Northshire Vineyards",
+        "Westbrook Garrison"
+      ],
+      "visits": 2,
+      "timeSpent": 108,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Stormwind City": {
+      "name": "Stormwind City",
+      "mapID": 1453,
+      "subZones": [
+        "Valley of Heroes"
+      ],
+      "visits": 1,
+      "timeSpent": 1,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Burning Steppes": {
+      "name": "Burning Steppes",
+      "mapID": 1428,
+      "subZones": [
+        "Blackrock Mountain",
+        "Blackrock Stronghold",
+        "Draco'dar"
+      ],
+      "visits": 1,
+      "timeSpent": 41,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Searing Gorge": {
+      "name": "Searing Gorge",
+      "mapID": 1427,
+      "subZones": [
+        "Firewatch Ridge",
+        "The Cauldron",
+        "The Sea of Cinders"
+      ],
+      "visits": 1,
+      "timeSpent": 60,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Dun Morogh": {
+      "name": "Dun Morogh",
+      "mapID": 1426,
+      "subZones": [
+        "Gates of Ironforge",
+        "Kharanos"
+      ],
+      "visits": 1,
+      "timeSpent": 60,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Ironforge": {
+      "name": "Ironforge",
+      "mapID": 1455,
+      "subZones": [
+        "Ironforge",
+        "The Great Forge"
+      ],
+      "visits": 1,
+      "timeSpent": 411,
+      "killsTotal": 0,
+      "mobs": []
+    }
+  },
+  "quests": {
+    "accepted": [],
+    "completed": []
+  },
+  "dungeons": [],
+  "skills": [
+    {
+      "key": "skill:185",
+      "name": "Cooking",
+      "id": 185,
+      "rankStart": 171,
+      "rankEnd": 171,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:182",
+      "name": "Herbalism",
+      "id": 182,
+      "rankStart": 199,
+      "rankEnd": 199,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:197",
+      "name": "Tailoring",
+      "id": 197,
+      "rankStart": 126,
+      "rankEnd": 126,
+      "delta": 0,
+      "max": 150
+    }
+  ],
+  "gathering": [],
+  "totals": {
+    "kills": 0,
+    "drops": 0,
+    "questsAccepted": 0,
+    "questsCompleted": 0,
+    "dungeons": 0
+  }
+}

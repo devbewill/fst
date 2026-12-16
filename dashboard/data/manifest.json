@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T14:46:53.272Z",
-  "contentHash": "aeff14d5f3031c43",
+  "updatedAt": "2026-12-16T15:04:00.291Z",
+  "contentHash": "792ebaaf09efe484",
   "totals": {
-    "sessions": 17,
-    "characters": 1,
-    "duration": 60692,
-    "goldDelta": 285760,
-    "goldPerHour": 16950,
-    "zones": 20,
+    "sessions": 18,
+    "characters": 2,
+    "duration": 61702,
+    "goldDelta": 285148,
+    "goldPerHour": 16637,
+    "zones": 26,
     "mobs": 209,
     "items": 162,
     "kills": 973,
@@ -18,9 +18,53 @@
     "dungeons": 6
   },
   "characters": [
-    "Rog-WoW Forever"
+    "Rog-WoW Forever",
+    "Slock-WoW Forever"
   ],
   "sessions": [
+    {
+      "id": "Slock-WoW Forever-1797432425",
+      "file": "Slock-WoW_Forever-1797432425.json",
+      "isLive": false,
+      "character": {
+        "name": "Slock",
+        "realm": "WoW Forever",
+        "fullName": "Slock-WoW Forever",
+        "class": "WARLOCK",
+        "classLocalized": "Warlock",
+        "levelStart": 36,
+        "levelEnd": 36,
+        "faction": "Alliance"
+      },
+      "startTime": 1797432425,
+      "endTime": 1797433435,
+      "duration": 1010,
+      "goldStart": 454990,
+      "goldEnd": 454378,
+      "moneyIn": 0,
+      "moneyOut": 612,
+      "goldDelta": -612,
+      "goldPerHour": -2181,
+      "currentZone": "Ironforge",
+      "zonesOrder": [
+        "Stranglethorn Vale",
+        "Duskwood",
+        "Westfall",
+        "Elwynn Forest",
+        "Stormwind City",
+        "Burning Steppes",
+        "Searing Gorge",
+        "Dun Morogh",
+        "Ironforge"
+      ],
+      "totals": {
+        "kills": 0,
+        "drops": 0,
+        "questsAccepted": 0,
+        "questsCompleted": 0,
+        "dungeons": 0
+      }
+    },
     {
       "id": "Rog-WoW Forever-1797426287",
       "file": "Rog-WoW_Forever-1797426287.json",

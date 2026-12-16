@@ -2,6 +2,57 @@
   "schemaVersion": 2,
   "farming": [
     {
+      "id": "Slock-WoW Forever-1797432425",
+      "zones": [
+        {
+          "name": "Stranglethorn Vale",
+          "seconds": 263,
+          "mobs": []
+        },
+        {
+          "name": "Duskwood",
+          "seconds": 40,
+          "mobs": []
+        },
+        {
+          "name": "Westfall",
+          "seconds": 10,
+          "mobs": []
+        },
+        {
+          "name": "Elwynn Forest",
+          "seconds": 108,
+          "mobs": []
+        },
+        {
+          "name": "Stormwind City",
+          "seconds": 1,
+          "mobs": []
+        },
+        {
+          "name": "Burning Steppes",
+          "seconds": 41,
+          "mobs": []
+        },
+        {
+          "name": "Searing Gorge",
+          "seconds": 60,
+          "mobs": []
+        },
+        {
+          "name": "Dun Morogh",
+          "seconds": 60,
+          "mobs": []
+        },
+        {
+          "name": "Ironforge",
+          "seconds": 411,
+          "mobs": []
+        }
+      ],
+      "nodes": []
+    },
+    {
       "id": "Rog-WoW Forever-1797426287",
       "zones": [
         {
@@ -5777,6 +5828,27 @@
       "firstSeen": 1797012234,
       "lastSeen": 1797432409,
       "goldPerHour": 16950
+    },
+    {
+      "fullName": "Slock-WoW Forever",
+      "name": "Slock",
+      "realm": "WoW Forever",
+      "class": "WARLOCK",
+      "classLocalized": "Warlock",
+      "faction": "Alliance",
+      "sessionsCount": 1,
+      "totalDuration": 1010,
+      "totalGoldDelta": -612,
+      "totalKills": 0,
+      "totalDrops": 0,
+      "questsAccepted": 0,
+      "questsCompleted": 0,
+      "dungeonsCount": 0,
+      "levelMin": 36,
+      "levelMax": 36,
+      "firstSeen": 1797432425,
+      "lastSeen": 1797433435,
+      "goldPerHour": -2181
     }
   ],
   "zones": [
@@ -6022,6 +6094,31 @@
       ]
     },
     {
+      "name": "Ironforge",
+      "mapID": 1455,
+      "timeSpent": 5348,
+      "visits": 8,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 7,
+      "subZones": [
+        "Hall of Explorers",
+        "Ironforge",
+        "The Forlorn Cavern",
+        "The Great Forge",
+        "The High Seat",
+        "The Library",
+        "The Mystic Ward",
+        "Vault of Ironforge"
+      ],
+      "characters": [
+        "Rog-WoW Forever",
+        "Slock-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
       "name": "Dustwallow Marsh",
       "mapID": 1445,
       "timeSpent": 5040,
@@ -6062,30 +6159,6 @@
           "kills": 1
         }
       ]
-    },
-    {
-      "name": "Ironforge",
-      "mapID": 1455,
-      "timeSpent": 4937,
-      "visits": 7,
-      "kills": 0,
-      "killsPerHour": 0,
-      "dropsCount": 0,
-      "sessionsCount": 6,
-      "subZones": [
-        "Hall of Explorers",
-        "Ironforge",
-        "The Forlorn Cavern",
-        "The Great Forge",
-        "The High Seat",
-        "The Library",
-        "The Mystic Ward",
-        "Vault of Ironforge"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "topMobs": []
     },
     {
       "name": "Thousand Needles",
@@ -6244,21 +6317,23 @@
     {
       "name": "Stormwind City",
       "mapID": 1453,
-      "timeSpent": 1489,
-      "visits": 2,
+      "timeSpent": 1490,
+      "visits": 3,
       "kills": 0,
       "killsPerHour": 0,
       "dropsCount": 0,
-      "sessionsCount": 2,
+      "sessionsCount": 3,
       "subZones": [
         "Mage Quarter",
         "The Canals",
         "The Park",
         "Trade District",
+        "Valley of Heroes",
         "Wizard's Sanctum"
       ],
       "characters": [
-        "Rog-WoW Forever"
+        "Rog-WoW Forever",
+        "Slock-WoW Forever"
       ],
       "topMobs": []
     },
@@ -6334,22 +6409,24 @@
     {
       "name": "Dun Morogh",
       "mapID": 1426,
-      "timeSpent": 551,
-      "visits": 8,
+      "timeSpent": 611,
+      "visits": 9,
       "kills": 0,
       "killsPerHour": 0,
       "dropsCount": 0,
-      "sessionsCount": 6,
+      "sessionsCount": 7,
       "subZones": [
         "Amberstill Ranch",
         "Gates of Ironforge",
         "Helm's Bed Lake",
+        "Kharanos",
         "Misty Pine Refuge",
         "North Gate Outpost",
         "North Gate Pass"
       ],
       "characters": [
-        "Rog-WoW Forever"
+        "Rog-WoW Forever",
+        "Slock-WoW Forever"
       ],
       "topMobs": []
     },
@@ -6412,6 +6489,31 @@
       ]
     },
     {
+      "name": "Stranglethorn Vale",
+      "mapID": 1434,
+      "timeSpent": 263,
+      "visits": 1,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 1,
+      "subZones": [
+        "Bal'lal Ruins",
+        "Bloodsail Compound",
+        "Booty Bay",
+        "Janeiro's Point",
+        "Southern Savage Coast",
+        "The Salty Sailor",
+        "The Salty Sailor Tavern",
+        "The Savage Coast",
+        "The Vile Reef"
+      ],
+      "characters": [
+        "Slock-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
       "name": "Dalaran",
       "mapID": 1416,
       "timeSpent": 194,
@@ -6423,6 +6525,26 @@
       "subZones": [],
       "characters": [
         "Rog-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
+      "name": "Elwynn Forest",
+      "mapID": 1429,
+      "timeSpent": 108,
+      "visits": 2,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 1,
+      "subZones": [
+        "Mirror Lake Orchard",
+        "Northshire Valley",
+        "Northshire Vineyards",
+        "Westbrook Garrison"
+      ],
+      "characters": [
+        "Slock-WoW Forever"
       ],
       "topMobs": []
     },
@@ -6447,6 +6569,62 @@
       "topMobs": []
     },
     {
+      "name": "Searing Gorge",
+      "mapID": 1427,
+      "timeSpent": 60,
+      "visits": 1,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 1,
+      "subZones": [
+        "Firewatch Ridge",
+        "The Cauldron",
+        "The Sea of Cinders"
+      ],
+      "characters": [
+        "Slock-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
+      "name": "Burning Steppes",
+      "mapID": 1428,
+      "timeSpent": 41,
+      "visits": 1,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 1,
+      "subZones": [
+        "Blackrock Mountain",
+        "Blackrock Stronghold",
+        "Draco'dar"
+      ],
+      "characters": [
+        "Slock-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
+      "name": "Duskwood",
+      "mapID": 1431,
+      "timeSpent": 40,
+      "visits": 1,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 1,
+      "subZones": [
+        "The Darkened Bank",
+        "The Hushed Bank"
+      ],
+      "characters": [
+        "Slock-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
       "name": "Crypt",
       "mapID": 1417,
       "timeSpent": 31,
@@ -6460,6 +6638,21 @@
       ],
       "characters": [
         "Rog-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
+      "name": "Westfall",
+      "mapID": 1436,
+      "timeSpent": 10,
+      "visits": 1,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 1,
+      "subZones": [],
+      "characters": [
+        "Slock-WoW Forever"
       ],
       "topMobs": []
     }
@@ -18130,6 +18323,57 @@
       "sessionsCount": 14,
       "firstSeen": 1797154898,
       "lastSeen": 1797432409
+    },
+    {
+      "key": "Slock-WoW Forever|skill:185",
+      "skillKey": "skill:185",
+      "name": "Cooking",
+      "skillID": 185,
+      "character": "Slock-WoW Forever",
+      "characters": [
+        "Slock-WoW Forever"
+      ],
+      "rankStart": 171,
+      "rankEnd": 171,
+      "max": 225,
+      "delta": 0,
+      "sessionsCount": 1,
+      "firstSeen": 1797432425,
+      "lastSeen": 1797433435
+    },
+    {
+      "key": "Slock-WoW Forever|skill:182",
+      "skillKey": "skill:182",
+      "name": "Herbalism",
+      "skillID": 182,
+      "character": "Slock-WoW Forever",
+      "characters": [
+        "Slock-WoW Forever"
+      ],
+      "rankStart": 199,
+      "rankEnd": 199,
+      "max": 225,
+      "delta": 0,
+      "sessionsCount": 1,
+      "firstSeen": 1797432425,
+      "lastSeen": 1797433435
+    },
+    {
+      "key": "Slock-WoW Forever|skill:197",
+      "skillKey": "skill:197",
+      "name": "Tailoring",
+      "skillID": 197,
+      "character": "Slock-WoW Forever",
+      "characters": [
+        "Slock-WoW Forever"
+      ],
+      "rankStart": 126,
+      "rankEnd": 126,
+      "max": 150,
+      "delta": 0,
+      "sessionsCount": 1,
+      "firstSeen": 1797432425,
+      "lastSeen": 1797433435
     }
   ],
   "gathered": [
