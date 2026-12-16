@@ -1,26 +1,66 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T11:52:47.458Z",
-  "contentHash": "45a273ec173eeae4",
+  "updatedAt": "2026-12-16T14:46:53.272Z",
+  "contentHash": "aeff14d5f3031c43",
   "totals": {
-    "sessions": 16,
+    "sessions": 17,
     "characters": 1,
-    "duration": 54570,
-    "goldDelta": 225873,
-    "goldPerHour": 14901,
-    "zones": 19,
-    "mobs": 199,
-    "items": 148,
-    "kills": 824,
-    "drops": 423,
-    "questsAccepted": 27,
-    "questsCompleted": 26,
+    "duration": 60692,
+    "goldDelta": 285760,
+    "goldPerHour": 16950,
+    "zones": 20,
+    "mobs": 209,
+    "items": 162,
+    "kills": 973,
+    "drops": 492,
+    "questsAccepted": 31,
+    "questsCompleted": 31,
     "dungeons": 6
   },
   "characters": [
     "Rog-WoW Forever"
   ],
   "sessions": [
+    {
+      "id": "Rog-WoW Forever-1797426287",
+      "file": "Rog-WoW_Forever-1797426287.json",
+      "isLive": false,
+      "character": {
+        "name": "Rog",
+        "realm": "WoW Forever",
+        "fullName": "Rog-WoW Forever",
+        "class": "ROGUE",
+        "classLocalized": "Rogue",
+        "levelStart": 35,
+        "levelEnd": 36,
+        "faction": "Alliance"
+      },
+      "startTime": 1797426287,
+      "endTime": 1797432409,
+      "duration": 6122,
+      "goldStart": 845425,
+      "goldEnd": 905312,
+      "moneyIn": 71910,
+      "moneyOut": 12023,
+      "goldDelta": 59887,
+      "goldPerHour": 35216,
+      "currentZone": "Ironforge",
+      "zonesOrder": [
+        "Arathi Highlands",
+        "Crypt",
+        "Wetlands",
+        "Loch Modan",
+        "Dun Morogh",
+        "Ironforge"
+      ],
+      "totals": {
+        "kills": 149,
+        "drops": 69,
+        "questsAccepted": 4,
+        "questsCompleted": 5,
+        "dungeons": 0
+      }
+    },
     {
       "id": "Rog-WoW Forever-1797419498",
       "file": "Rog-WoW_Forever-1797419498.json",

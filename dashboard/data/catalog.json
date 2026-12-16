@@ -2,6 +2,602 @@
   "schemaVersion": 2,
   "farming": [
     {
+      "id": "Rog-WoW Forever-1797426287",
+      "zones": [
+        {
+          "name": "Arathi Highlands",
+          "seconds": 4998,
+          "mobs": [
+            {
+              "name": "Syndicate Prowler",
+              "kills": 63,
+              "drops": [
+                {
+                  "itemID": 4732,
+                  "itemName": "Glyphed Cloak",
+                  "count": 1,
+                  "vendor": 2632,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 3874,
+                  "itemName": "Plans: Polished Steel Boots",
+                  "count": 1,
+                  "vendor": 1100,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 13,
+                  "vendor": 150,
+                  "directCount": 13
+                },
+                {
+                  "itemID": 4506,
+                  "itemName": "Stromgarde Badge",
+                  "count": 11,
+                  "vendor": 0,
+                  "directCount": 11
+                },
+                {
+                  "itemID": 4424,
+                  "itemName": "Scroll of Spirit III",
+                  "count": 1,
+                  "vendor": 100,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 1708,
+                  "itemName": "Sweet Nectar",
+                  "count": 1,
+                  "vendor": 50,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 5113,
+                  "itemName": "Mark of the Syndicate",
+                  "count": 4,
+                  "vendor": 250,
+                  "directCount": 4
+                },
+                {
+                  "itemID": 3815,
+                  "itemName": "Double Mail Vest",
+                  "count": 1,
+                  "vendor": 1475,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 3802,
+                  "itemName": "Hardened Leather Bracers",
+                  "count": 1,
+                  "vendor": 627,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 3780,
+                  "itemName": "Long-barreled Musket",
+                  "count": 1,
+                  "vendor": 1877,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Syndicate Conjuror",
+              "kills": 29,
+              "drops": [
+                {
+                  "itemID": 9848,
+                  "itemName": "Conjurer's Gloves of the Whale",
+                  "count": 1,
+                  "vendor": 1584,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 7,
+                  "vendor": 150,
+                  "directCount": 7
+                },
+                {
+                  "itemID": 4506,
+                  "itemName": "Stromgarde Badge",
+                  "count": 5,
+                  "vendor": 0,
+                  "directCount": 5
+                },
+                {
+                  "itemID": 4338,
+                  "itemName": "Mageweave Cloth",
+                  "count": 1,
+                  "vendor": 250,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 6986,
+                  "itemName": "Crimson Lotus",
+                  "count": 1,
+                  "vendor": 50,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 5113,
+                  "itemName": "Mark of the Syndicate",
+                  "count": 1,
+                  "vendor": 250,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Voidwalker Minion",
+              "kills": 25,
+              "drops": []
+            },
+            {
+              "name": "Syndicate Magus",
+              "kills": 9,
+              "drops": [
+                {
+                  "itemID": 3345,
+                  "itemName": "Silk Wizard Hat",
+                  "count": 1,
+                  "vendor": 2720,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 5,
+                  "vendor": 150,
+                  "directCount": 5
+                }
+              ]
+            },
+            {
+              "name": "Boulderfist Mauler",
+              "kills": 5,
+              "drops": [
+                {
+                  "itemID": 213422,
+                  "itemName": "Illegible Recipe",
+                  "count": 1,
+                  "vendor": 0,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Witherbark Berserker",
+              "kills": 4,
+              "drops": []
+            },
+            {
+              "name": "Highland Thrasher",
+              "kills": 3,
+              "drops": [
+                {
+                  "itemID": 3685,
+                  "itemName": "Raptor Egg",
+                  "count": 2,
+                  "vendor": 71,
+                  "directCount": 2
+                },
+                {
+                  "itemID": 4461,
+                  "itemName": "Raptor Hide",
+                  "count": 1,
+                  "vendor": 208,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 1696,
+                  "itemName": "Curved Raptor Talon",
+                  "count": 1,
+                  "vendor": 606,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Boulderfist Shaman",
+              "kills": 2,
+              "drops": [
+                {
+                  "itemID": 1708,
+                  "itemName": "Sweet Nectar",
+                  "count": 1,
+                  "vendor": 50,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Lord Falconcrest",
+              "kills": 2,
+              "drops": [
+                {
+                  "itemID": 4517,
+                  "itemName": "Falconcrest's Head",
+                  "count": 1,
+                  "vendor": 0,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Otto",
+              "kills": 2,
+              "drops": [
+                {
+                  "itemID": 4516,
+                  "itemName": "Otto's Head",
+                  "count": 1,
+                  "vendor": 0,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Boulderfist Brute",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Darbel Montrose",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Marez Cowl",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 4515,
+                  "itemName": "Marez's Head",
+                  "count": 1,
+                  "vendor": 0,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 3814,
+                  "itemName": "Double Mail Shoulderpads",
+                  "count": 1,
+                  "vendor": 1891,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Plains Creeper",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 5637,
+                  "itemName": "Large Fang",
+                  "count": 1,
+                  "vendor": 75,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 878,
+                  "itemName": "Fist-sized Spinneret",
+                  "count": 1,
+                  "vendor": 56,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Succubus Minion",
+              "kills": 1,
+              "drops": []
+            }
+          ]
+        },
+        {
+          "name": "Crypt",
+          "seconds": 31,
+          "mobs": []
+        },
+        {
+          "name": "Wetlands",
+          "seconds": 92,
+          "mobs": []
+        },
+        {
+          "name": "Loch Modan",
+          "seconds": 30,
+          "mobs": []
+        },
+        {
+          "name": "Dun Morogh",
+          "seconds": 80,
+          "mobs": []
+        },
+        {
+          "name": "Ironforge",
+          "seconds": 865,
+          "mobs": []
+        }
+      ],
+      "nodes": [
+        {
+          "key": "item:2836",
+          "itemID": 2836,
+          "itemName": "Coarse Stone",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 15,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:3369",
+          "itemID": 3369,
+          "itemName": "Grave Moss",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 25,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:3358",
+          "itemID": 3358,
+          "itemName": "Khadgar's Whisker",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 175,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:3357",
+          "itemID": 3357,
+          "itemName": "Liferoot",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 75,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:2319",
+          "itemID": 2319,
+          "itemName": "Medium Leather",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 6,
+          "category": "Pelli",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 50,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:1708",
+          "itemID": 1708,
+          "itemName": "Sweet Nectar",
+          "quality": 1,
+          "classID": 0,
+          "subclassID": 5,
+          "category": "Consumabili",
+          "count": 3,
+          "fromObject": 1,
+          "fromCreature": 2,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 50,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:2771",
+          "itemID": 2771,
+          "itemName": "Tin Ore",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 25,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:2838",
+          "itemID": 2838,
+          "itemName": "Heavy Stone",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 2,
+          "fromObject": 2,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 60,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:2772",
+          "itemID": 2772,
+          "itemName": "Iron Ore",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 2,
+          "fromObject": 2,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 150,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:3827",
+          "itemID": 3827,
+          "itemName": "Mana Potion",
+          "quality": 1,
+          "classID": 0,
+          "subclassID": 1,
+          "category": "Consumabili",
+          "count": 2,
+          "fromObject": 2,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 120,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:4305",
+          "itemID": 4305,
+          "itemName": "Bolt of Silk Cloth",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 5,
+          "category": "Stoffe",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 600,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:2776",
+          "itemID": 2776,
+          "itemName": "Gold Ore",
+          "quality": 2,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 500,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:4539",
+          "itemID": 4539,
+          "itemName": "Goldenbark Apple",
+          "quality": 1,
+          "classID": 0,
+          "subclassID": 5,
+          "category": "Consumabili",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 50,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:4544",
+          "itemID": 4544,
+          "itemName": "Mulgore Spice Bread",
+          "quality": 1,
+          "classID": 0,
+          "subclassID": 5,
+          "category": "Consumabili",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 50,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:1707",
+          "itemID": 1707,
+          "itemName": "Stormwind Brie",
+          "quality": 1,
+          "classID": 0,
+          "subclassID": 5,
+          "category": "Consumabili",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 62,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        }
+      ]
+    },
+    {
       "id": "Rog-WoW Forever-1797419498",
       "zones": [
         {
@@ -5168,35 +5764,37 @@
       "class": "ROGUE",
       "classLocalized": "Rogue",
       "faction": "Alliance",
-      "sessionsCount": 16,
-      "totalDuration": 54570,
-      "totalGoldDelta": 225873,
-      "totalKills": 824,
-      "totalDrops": 423,
-      "questsAccepted": 27,
-      "questsCompleted": 26,
+      "sessionsCount": 17,
+      "totalDuration": 60692,
+      "totalGoldDelta": 285760,
+      "totalKills": 973,
+      "totalDrops": 492,
+      "questsAccepted": 31,
+      "questsCompleted": 31,
       "dungeonsCount": 6,
       "levelMin": 33,
-      "levelMax": 35,
+      "levelMax": 36,
       "firstSeen": 1797012234,
-      "lastSeen": 1797421962,
-      "goldPerHour": 14901
+      "lastSeen": 1797432409,
+      "goldPerHour": 16950
     }
   ],
   "zones": [
     {
       "name": "Arathi Highlands",
       "mapID": 1417,
-      "timeSpent": 8780,
-      "visits": 4,
-      "kills": 109,
-      "killsPerHour": 44.7,
-      "dropsCount": 126,
-      "sessionsCount": 4,
+      "timeSpent": 13778,
+      "visits": 6,
+      "kills": 258,
+      "killsPerHour": 67.4,
+      "dropsCount": 195,
+      "sessionsCount": 5,
       "subZones": [
+        "Boulder'gor",
         "Boulderfist Hall",
         "Circle of East Binding",
         "Circle of Inner Binding",
+        "Circle of Outer Binding",
         "Circle of West Binding",
         "Dabyrie's Farmstead",
         "Faldir's Cove",
@@ -5207,6 +5805,7 @@
         "Stromgarde Keep",
         "Thandol Span",
         "The Drowned Reef",
+        "The Sanctum",
         "Thoradin's Wall",
         "Witherbark Village"
       ],
@@ -5215,40 +5814,40 @@
       ],
       "topMobs": [
         {
+          "name": "Syndicate Prowler",
+          "kills": 63
+        },
+        {
+          "name": "Syndicate Conjuror",
+          "kills": 29
+        },
+        {
+          "name": "Voidwalker Minion",
+          "kills": 25
+        },
+        {
           "name": "Plains Creeper",
-          "kills": 17
+          "kills": 18
         },
         {
           "name": "Witherbark Headhunter",
           "kills": 16
         },
         {
-          "name": "Syndicate Mercenary",
-          "kills": 13
-        },
-        {
           "name": "Highland Thrasher",
-          "kills": 10
-        },
-        {
-          "name": "Syndicate Highwayman",
-          "kills": 10
-        },
-        {
-          "name": "Witherbark Axe Thrower",
-          "kills": 9
+          "kills": 13
         }
       ]
     },
     {
       "name": "Wetlands",
       "mapID": 1437,
-      "timeSpent": 5472,
-      "visits": 18,
+      "timeSpent": 5564,
+      "visits": 19,
       "kills": 50,
-      "killsPerHour": 32.9,
+      "killsPerHour": 32.4,
       "dropsCount": 39,
-      "sessionsCount": 12,
+      "sessionsCount": 13,
       "subZones": [
         "Angerfang Encampment",
         "Baradin Bay",
@@ -5467,12 +6066,12 @@
     {
       "name": "Ironforge",
       "mapID": 1455,
-      "timeSpent": 4072,
-      "visits": 6,
+      "timeSpent": 4937,
+      "visits": 7,
       "kills": 0,
       "killsPerHour": 0,
       "dropsCount": 0,
-      "sessionsCount": 5,
+      "sessionsCount": 6,
       "subZones": [
         "Hall of Explorers",
         "Ironforge",
@@ -5735,12 +6334,12 @@
     {
       "name": "Dun Morogh",
       "mapID": 1426,
-      "timeSpent": 471,
-      "visits": 7,
+      "timeSpent": 551,
+      "visits": 8,
       "kills": 0,
       "killsPerHour": 0,
       "dropsCount": 0,
-      "sessionsCount": 5,
+      "sessionsCount": 6,
       "subZones": [
         "Amberstill Ranch",
         "Gates of Ironforge",
@@ -5830,15 +6429,34 @@
     {
       "name": "Loch Modan",
       "mapID": 1432,
-      "timeSpent": 38,
+      "timeSpent": 68,
+      "visits": 2,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 2,
+      "subZones": [
+        "Algaz Station",
+        "Silver Stream Mine",
+        "Stonewrought Dam",
+        "The Loch"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
+      "name": "Crypt",
+      "mapID": 1417,
+      "timeSpent": 31,
       "visits": 1,
       "kills": 0,
       "killsPerHour": 0,
       "dropsCount": 0,
       "sessionsCount": 1,
       "subZones": [
-        "Stonewrought Dam",
-        "The Loch"
+        "Stromgarde Keep"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -5847,6 +6465,121 @@
     }
   ],
   "mobs": [
+    {
+      "name": "Syndicate Prowler",
+      "npcID": 2588,
+      "totalKills": 63,
+      "totalDrops": 35,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4732",
+          "itemID": 4732,
+          "itemName": "Glyphed Cloak",
+          "icon": "inv_chest_cloth_14",
+          "quality": 2,
+          "count": 1,
+          "vendor": 2632,
+          "dropRate": 1.6
+        },
+        {
+          "key": "item:3874",
+          "itemID": 3874,
+          "itemName": "Plans: Polished Steel Boots",
+          "icon": "inv_scroll_06",
+          "quality": 2,
+          "count": 1,
+          "vendor": 1100,
+          "dropRate": 1.6
+        },
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 13,
+          "vendor": 150,
+          "dropRate": 20.6
+        },
+        {
+          "key": "item:4506",
+          "itemID": 4506,
+          "itemName": "Stromgarde Badge",
+          "icon": "inv_jewelry_amulet_06",
+          "quality": 1,
+          "count": 11,
+          "vendor": 0,
+          "dropRate": 17.5
+        },
+        {
+          "key": "item:4424",
+          "itemID": 4424,
+          "itemName": "Scroll of Spirit III",
+          "icon": "inv_scroll_01",
+          "quality": 1,
+          "count": 1,
+          "vendor": 100,
+          "dropRate": 1.6
+        },
+        {
+          "key": "item:1708",
+          "itemID": 1708,
+          "itemName": "Sweet Nectar",
+          "icon": "inv_drink_12",
+          "quality": 1,
+          "count": 1,
+          "vendor": 50,
+          "dropRate": 1.6
+        },
+        {
+          "key": "item:5113",
+          "itemID": 5113,
+          "itemName": "Mark of the Syndicate",
+          "icon": "inv_jewelry_talisman_05",
+          "quality": 0,
+          "count": 4,
+          "vendor": 250,
+          "dropRate": 6.3
+        },
+        {
+          "key": "item:3815",
+          "itemID": 3815,
+          "itemName": "Double Mail Vest",
+          "icon": "inv_chest_chain",
+          "quality": 0,
+          "count": 1,
+          "vendor": 1475,
+          "dropRate": 1.6
+        },
+        {
+          "key": "item:3802",
+          "itemID": 3802,
+          "itemName": "Hardened Leather Bracers",
+          "icon": "inv_bracer_07",
+          "quality": 0,
+          "count": 1,
+          "vendor": 627,
+          "dropRate": 1.6
+        },
+        {
+          "key": "item:3780",
+          "itemID": 3780,
+          "itemName": "Long-barreled Musket",
+          "icon": "inv_weapon_rifle_01",
+          "quality": 0,
+          "count": 1,
+          "vendor": 1877,
+          "dropRate": 1.6
+        }
+      ]
+    },
     {
       "name": "Scarlet Gallant",
       "npcID": null,
@@ -5880,6 +6613,96 @@
       "sessionsCount": 1,
       "zones": [
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Syndicate Conjuror",
+      "npcID": 2590,
+      "totalKills": 29,
+      "totalDrops": 16,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:9848",
+          "itemID": 9848,
+          "itemName": "Conjurer's Gloves of the Whale",
+          "icon": "inv_gauntlets_22",
+          "quality": 2,
+          "count": 1,
+          "vendor": 1584,
+          "dropRate": 3.4
+        },
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 7,
+          "vendor": 150,
+          "dropRate": 24.1
+        },
+        {
+          "key": "item:4506",
+          "itemID": 4506,
+          "itemName": "Stromgarde Badge",
+          "icon": "inv_jewelry_amulet_06",
+          "quality": 1,
+          "count": 5,
+          "vendor": 0,
+          "dropRate": 17.2
+        },
+        {
+          "key": "item:4338",
+          "itemID": 4338,
+          "itemName": "Mageweave Cloth",
+          "icon": "inv_fabric_mageweave_01",
+          "quality": 1,
+          "count": 1,
+          "vendor": 250,
+          "dropRate": 3.4
+        },
+        {
+          "key": "item:6986",
+          "itemID": 6986,
+          "itemName": "Crimson Lotus",
+          "icon": "inv_misc_herb_19",
+          "quality": 0,
+          "count": 1,
+          "vendor": 50,
+          "dropRate": 3.4
+        },
+        {
+          "key": "item:5113",
+          "itemID": 5113,
+          "itemName": "Mark of the Syndicate",
+          "icon": "inv_jewelry_talisman_05",
+          "quality": 0,
+          "count": 1,
+          "vendor": 250,
+          "dropRate": 3.4
+        }
+      ]
+    },
+    {
+      "name": "Voidwalker Minion",
+      "npcID": 8996,
+      "totalKills": 27,
+      "totalDrops": 0,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands",
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -5972,9 +6795,9 @@
     {
       "name": "Plains Creeper",
       "npcID": 2563,
-      "totalKills": 17,
-      "totalDrops": 30,
-      "sessionsCount": 2,
+      "totalKills": 18,
+      "totalDrops": 32,
+      "sessionsCount": 3,
       "zones": [
         "Arathi Highlands"
       ],
@@ -5990,7 +6813,7 @@
           "quality": 2,
           "count": 1,
           "vendor": 1442,
-          "dropRate": 5.9
+          "dropRate": 5.6
         },
         {
           "key": "item:1081",
@@ -6000,7 +6823,7 @@
           "quality": 1,
           "count": 5,
           "vendor": 50,
-          "dropRate": 29.4
+          "dropRate": 27.8
         },
         {
           "key": "item:2251",
@@ -6010,7 +6833,7 @@
           "quality": 1,
           "count": 5,
           "vendor": 12,
-          "dropRate": 29.4
+          "dropRate": 27.8
         },
         {
           "key": "item:3182",
@@ -6020,7 +6843,7 @@
           "quality": 1,
           "count": 3,
           "vendor": 387,
-          "dropRate": 17.6
+          "dropRate": 16.7
         },
         {
           "key": "item:5637",
@@ -6028,9 +6851,9 @@
           "itemName": "Large Fang",
           "icon": "inv_misc_bone_08",
           "quality": 1,
-          "count": 1,
+          "count": 2,
           "vendor": 75,
-          "dropRate": 5.9
+          "dropRate": 11.1
         },
         {
           "key": "item:4337",
@@ -6040,7 +6863,7 @@
           "quality": 1,
           "count": 1,
           "vendor": 750,
-          "dropRate": 5.9
+          "dropRate": 5.6
         },
         {
           "key": "item:1074",
@@ -6050,7 +6873,7 @@
           "quality": 0,
           "count": 8,
           "vendor": 491,
-          "dropRate": 47.1
+          "dropRate": 44.4
         },
         {
           "key": "item:878",
@@ -6058,9 +6881,9 @@
           "itemName": "Fist-sized Spinneret",
           "icon": "inv_misc_monsterspidercarapace_01",
           "quality": 0,
-          "count": 5,
+          "count": 6,
           "vendor": 56,
-          "dropRate": 29.4
+          "dropRate": 33.3
         },
         {
           "key": "item:4585",
@@ -6070,7 +6893,7 @@
           "quality": 0,
           "count": 1,
           "vendor": 583,
-          "dropRate": 5.9
+          "dropRate": 5.6
         }
       ]
     },
@@ -6216,6 +7039,81 @@
         "Rog-WoW Forever"
       ],
       "drops": []
+    },
+    {
+      "name": "Highland Thrasher",
+      "npcID": 2560,
+      "totalKills": 13,
+      "totalDrops": 14,
+      "sessionsCount": 3,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:10289",
+          "itemID": 10289,
+          "itemName": "Durable Hat of the Sorcerer",
+          "icon": "inv_helmet_15",
+          "quality": 2,
+          "count": 1,
+          "vendor": 1557,
+          "dropRate": 7.7
+        },
+        {
+          "key": "item:3685",
+          "itemID": 3685,
+          "itemName": "Raptor Egg",
+          "icon": "inv_egg_03",
+          "quality": 1,
+          "count": 6,
+          "vendor": 71,
+          "dropRate": 46.2
+        },
+        {
+          "key": "item:4461",
+          "itemID": 4461,
+          "itemName": "Raptor Hide",
+          "icon": "inv_misc_monsterscales_01",
+          "quality": 1,
+          "count": 4,
+          "vendor": 208,
+          "dropRate": 30.8
+        },
+        {
+          "key": "item:5637",
+          "itemID": 5637,
+          "itemName": "Large Fang",
+          "icon": "inv_misc_bone_08",
+          "quality": 1,
+          "count": 1,
+          "vendor": 75,
+          "dropRate": 7.7
+        },
+        {
+          "key": "item:12184",
+          "itemID": 12184,
+          "itemName": "Raptor Flesh",
+          "icon": "inv_misc_food_69",
+          "quality": 1,
+          "count": 1,
+          "vendor": 87,
+          "dropRate": 7.7
+        },
+        {
+          "key": "item:1696",
+          "itemID": 1696,
+          "itemName": "Curved Raptor Talon",
+          "icon": "inv_misc_monsterclaw_02",
+          "quality": 0,
+          "count": 1,
+          "vendor": 606,
+          "dropRate": 7.7
+        }
+      ]
     },
     {
       "name": "Syndicate Mercenary",
@@ -6430,71 +7328,6 @@
       "drops": []
     },
     {
-      "name": "Highland Thrasher",
-      "npcID": 2560,
-      "totalKills": 10,
-      "totalDrops": 10,
-      "sessionsCount": 2,
-      "zones": [
-        "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "drops": [
-        {
-          "key": "item:10289",
-          "itemID": 10289,
-          "itemName": "Durable Hat of the Sorcerer",
-          "icon": "inv_helmet_15",
-          "quality": 2,
-          "count": 1,
-          "vendor": 1557,
-          "dropRate": 10
-        },
-        {
-          "key": "item:3685",
-          "itemID": 3685,
-          "itemName": "Raptor Egg",
-          "icon": "inv_egg_03",
-          "quality": 1,
-          "count": 4,
-          "vendor": 71,
-          "dropRate": 40
-        },
-        {
-          "key": "item:4461",
-          "itemID": 4461,
-          "itemName": "Raptor Hide",
-          "icon": "inv_misc_monsterscales_01",
-          "quality": 1,
-          "count": 3,
-          "vendor": 208,
-          "dropRate": 30
-        },
-        {
-          "key": "item:5637",
-          "itemID": 5637,
-          "itemName": "Large Fang",
-          "icon": "inv_misc_bone_08",
-          "quality": 1,
-          "count": 1,
-          "vendor": 75,
-          "dropRate": 10
-        },
-        {
-          "key": "item:12184",
-          "itemID": 12184,
-          "itemName": "Raptor Flesh",
-          "icon": "inv_misc_food_69",
-          "quality": 1,
-          "count": 1,
-          "vendor": 87,
-          "dropRate": 10
-        }
-      ]
-    },
-    {
       "name": "Pesterhide Snarler",
       "npcID": 4249,
       "totalKills": 10,
@@ -6663,6 +7496,41 @@
         "Rog-WoW Forever"
       ],
       "drops": []
+    },
+    {
+      "name": "Syndicate Magus",
+      "npcID": 2591,
+      "totalKills": 9,
+      "totalDrops": 6,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:3345",
+          "itemID": 3345,
+          "itemName": "Silk Wizard Hat",
+          "icon": "inv_helmet_15",
+          "quality": 2,
+          "count": 1,
+          "vendor": 2720,
+          "dropRate": 11.1
+        },
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 5,
+          "vendor": 150,
+          "dropRate": 55.6
+        }
+      ]
     },
     {
       "name": "Witherbark Axe Thrower",
@@ -7239,6 +8107,31 @@
       "drops": []
     },
     {
+      "name": "Boulderfist Mauler",
+      "npcID": 2569,
+      "totalKills": 5,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:213422",
+          "itemID": 213422,
+          "itemName": "Illegible Recipe",
+          "icon": "inv_scroll_16",
+          "quality": 1,
+          "count": 1,
+          "vendor": 0,
+          "dropRate": 20
+        }
+      ]
+    },
+    {
       "name": "Creatura #4540",
       "npcID": 4540,
       "totalKills": 5,
@@ -7809,6 +8702,20 @@
       "drops": []
     },
     {
+      "name": "Witherbark Berserker",
+      "npcID": 2558,
+      "totalKills": 4,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
       "name": "Creatura #247003",
       "npcID": 247003,
       "totalKills": 3,
@@ -8339,6 +9246,21 @@
       "drops": []
     },
     {
+      "name": "Succubus Minion",
+      "npcID": 10928,
+      "totalKills": 3,
+      "totalDrops": 0,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands",
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
       "name": "Arcanist Doan",
       "npcID": null,
       "totalKills": 2,
@@ -8365,6 +9287,45 @@
         "Rog-WoW Forever"
       ],
       "drops": []
+    },
+    {
+      "name": "Boulderfist Brute",
+      "npcID": 2566,
+      "totalKills": 2,
+      "totalDrops": 0,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Boulderfist Shaman",
+      "npcID": 2570,
+      "totalKills": 2,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:1708",
+          "itemID": 1708,
+          "itemName": "Sweet Nectar",
+          "icon": "inv_drink_12",
+          "quality": 1,
+          "count": 1,
+          "vendor": 50,
+          "dropRate": 50
+        }
+      ]
     },
     {
       "name": "Creatura #246600",
@@ -8951,6 +9912,31 @@
       "drops": []
     },
     {
+      "name": "Lord Falconcrest",
+      "npcID": 2597,
+      "totalKills": 2,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4517",
+          "itemID": 4517,
+          "itemName": "Falconcrest's Head",
+          "icon": "inv_misc_head_human_01",
+          "quality": 1,
+          "count": 1,
+          "vendor": 0,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
       "name": "Mountain Lion",
       "npcID": 2406,
       "totalKills": 2,
@@ -9020,6 +10006,31 @@
           "quality": 0,
           "count": 1,
           "vendor": 217,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
+      "name": "Otto",
+      "npcID": 2599,
+      "totalKills": 2,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4516",
+          "itemID": 4516,
+          "itemName": "Otto's Head",
+          "icon": "inv_misc_head_human_01",
+          "quality": 1,
+          "count": 1,
+          "vendor": 0,
           "dropRate": 50
         }
       ]
@@ -9095,20 +10106,6 @@
       "drops": []
     },
     {
-      "name": "Succubus Minion",
-      "npcID": 10928,
-      "totalKills": 2,
-      "totalDrops": 0,
-      "sessionsCount": 1,
-      "zones": [
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "drops": []
-    },
-    {
       "name": "Syndicate Smuggler",
       "npcID": 267065,
       "totalKills": 2,
@@ -9157,20 +10154,6 @@
           "dropRate": 50
         }
       ]
-    },
-    {
-      "name": "Voidwalker Minion",
-      "npcID": 8996,
-      "totalKills": 2,
-      "totalDrops": 0,
-      "sessionsCount": 1,
-      "zones": [
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "drops": []
     },
     {
       "name": "Ward Guardian",
@@ -9382,20 +10365,6 @@
           "dropRate": 100
         }
       ]
-    },
-    {
-      "name": "Boulderfist Brute",
-      "npcID": 2566,
-      "totalKills": 1,
-      "totalDrops": 0,
-      "sessionsCount": 1,
-      "zones": [
-        "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "drops": []
     },
     {
       "name": "Boulderfist Magus",
@@ -10441,6 +11410,20 @@
       ]
     },
     {
+      "name": "Darbel Montrose",
+      "npcID": 2598,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
       "name": "Dark Iron Demolitionist",
       "npcID": 1054,
       "totalKills": 1,
@@ -10827,6 +11810,41 @@
         "Rog-WoW Forever"
       ],
       "drops": []
+    },
+    {
+      "name": "Marez Cowl",
+      "npcID": 2783,
+      "totalKills": 1,
+      "totalDrops": 2,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4515",
+          "itemID": 4515,
+          "itemName": "Marez's Head",
+          "icon": "inv_misc_head_orc_01",
+          "quality": 1,
+          "count": 1,
+          "vendor": 0,
+          "dropRate": 100
+        },
+        {
+          "key": "item:3814",
+          "itemID": 3814,
+          "itemName": "Double Mail Shoulderpads",
+          "icon": "inv_shoulder_07",
+          "quality": 0,
+          "count": 1,
+          "vendor": 1891,
+          "dropRate": 100
+        }
+      ]
     },
     {
       "name": "Mesa Buzzard",
@@ -11904,6 +12922,32 @@
       ]
     },
     {
+      "key": "item:9848",
+      "itemID": 9848,
+      "itemName": "Conjurer's Gloves of the Whale",
+      "icon": "inv_gauntlets_22",
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 1584,
+      "bestDropRate": 3.4,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Syndicate Conjuror",
+          "npcID": 2590,
+          "count": 1,
+          "mobKills": 29,
+          "dropRate": 3.4
+        }
+      ]
+    },
+    {
       "key": "item:9850",
       "itemID": 9850,
       "itemName": "Conjurer's Mantle of Nature Protection",
@@ -11963,7 +13007,7 @@
       "quality": 2,
       "totalCount": 1,
       "vendor": 1557,
-      "bestDropRate": 10,
+      "bestDropRate": 7.7,
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
@@ -11976,8 +13020,8 @@
           "mobName": "Highland Thrasher",
           "npcID": 2560,
           "count": 1,
-          "mobKills": 10,
-          "dropRate": 10
+          "mobKills": 13,
+          "dropRate": 7.7
         }
       ]
     },
@@ -12108,6 +13152,32 @@
           "count": 1,
           "mobKills": 16,
           "dropRate": 6.3
+        }
+      ]
+    },
+    {
+      "key": "item:4732",
+      "itemID": 4732,
+      "itemName": "Glyphed Cloak",
+      "icon": "inv_chest_cloth_14",
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 2632,
+      "bestDropRate": 1.6,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Syndicate Prowler",
+          "npcID": 2588,
+          "count": 1,
+          "mobKills": 63,
+          "dropRate": 1.6
         }
       ]
     },
@@ -12353,7 +13423,7 @@
       "quality": 2,
       "totalCount": 1,
       "vendor": 1442,
-      "bestDropRate": 5.9,
+      "bestDropRate": 5.6,
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
@@ -12366,8 +13436,34 @@
           "mobName": "Plains Creeper",
           "npcID": 2563,
           "count": 1,
-          "mobKills": 17,
-          "dropRate": 5.9
+          "mobKills": 18,
+          "dropRate": 5.6
+        }
+      ]
+    },
+    {
+      "key": "item:3874",
+      "itemID": 3874,
+      "itemName": "Plans: Polished Steel Boots",
+      "icon": "inv_scroll_06",
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 1100,
+      "bestDropRate": 1.6,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Syndicate Prowler",
+          "npcID": 2588,
+          "count": 1,
+          "mobKills": 63,
+          "dropRate": 1.6
         }
       ]
     },
@@ -12524,6 +13620,32 @@
           "count": 1,
           "mobKills": 38,
           "dropRate": 2.6
+        }
+      ]
+    },
+    {
+      "key": "item:3345",
+      "itemID": 3345,
+      "itemName": "Silk Wizard Hat",
+      "icon": "inv_helmet_15",
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 2720,
+      "bestDropRate": 11.1,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Syndicate Magus",
+          "npcID": 2591,
+          "count": 1,
+          "mobKills": 9,
+          "dropRate": 11.1
         }
       ]
     },
@@ -12689,10 +13811,10 @@
       "itemName": "Silk Cloth",
       "icon": "inv_fabric_silk_01",
       "quality": 1,
-      "totalCount": 89,
+      "totalCount": 114,
       "vendor": 150,
       "bestDropRate": 300,
-      "sessionsCount": 5,
+      "sessionsCount": 6,
       "zones": [
         "Arathi Highlands",
         "City of Dalaran",
@@ -12705,6 +13827,13 @@
         "Rog-WoW Forever"
       ],
       "sources": [
+        {
+          "mobName": "Syndicate Prowler",
+          "npcID": 2588,
+          "count": 13,
+          "mobKills": 63,
+          "dropRate": 20.6
+        },
         {
           "mobName": "Syndicate Highwayman",
           "npcID": 2586,
@@ -12727,6 +13856,13 @@
           "dropRate": 100
         },
         {
+          "mobName": "Syndicate Conjuror",
+          "npcID": 2590,
+          "count": 7,
+          "mobKills": 29,
+          "dropRate": 24.1
+        },
+        {
           "mobName": "Creatura #4289",
           "npcID": 4289,
           "count": 6,
@@ -12739,6 +13875,13 @@
           "count": 6,
           "mobKills": 4,
           "dropRate": 150
+        },
+        {
+          "mobName": "Syndicate Magus",
+          "npcID": 2591,
+          "count": 5,
+          "mobKills": 9,
+          "dropRate": 55.6
         },
         {
           "mobName": "Witherbark Headhunter",
@@ -13005,6 +14148,39 @@
       ]
     },
     {
+      "key": "item:4506",
+      "itemID": 4506,
+      "itemName": "Stromgarde Badge",
+      "icon": "inv_jewelry_amulet_06",
+      "quality": 1,
+      "totalCount": 16,
+      "vendor": 0,
+      "bestDropRate": 17.5,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Syndicate Prowler",
+          "npcID": 2588,
+          "count": 11,
+          "mobKills": 63,
+          "dropRate": 17.5
+        },
+        {
+          "mobName": "Syndicate Conjuror",
+          "npcID": 2590,
+          "count": 5,
+          "mobKills": 29,
+          "dropRate": 17.2
+        }
+      ]
+    },
+    {
       "key": "item:2251",
       "itemID": 2251,
       "itemName": "Gooey Spider Leg",
@@ -13026,8 +14202,8 @@
           "mobName": "Plains Creeper",
           "npcID": 2563,
           "count": 5,
-          "mobKills": 17,
-          "dropRate": 29.4
+          "mobKills": 18,
+          "dropRate": 27.8
         },
         {
           "mobName": "Cave Stalker",
@@ -13074,8 +14250,8 @@
           "mobName": "Plains Creeper",
           "npcID": 2563,
           "count": 5,
-          "mobKills": 17,
-          "dropRate": 29.4
+          "mobKills": 18,
+          "dropRate": 27.8
         },
         {
           "mobName": "Cave Stalker",
@@ -13214,6 +14390,87 @@
       ]
     },
     {
+      "key": "item:3685",
+      "itemID": 3685,
+      "itemName": "Raptor Egg",
+      "icon": "inv_egg_03",
+      "quality": 1,
+      "totalCount": 7,
+      "vendor": 71,
+      "bestDropRate": 50,
+      "sessionsCount": 3,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Highland Thrasher",
+          "npcID": 2560,
+          "count": 6,
+          "mobKills": 13,
+          "dropRate": 46.2
+        },
+        {
+          "mobName": "Highland Strider",
+          "npcID": 2559,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
+      "key": "item:4338",
+      "itemID": 4338,
+      "itemName": "Mageweave Cloth",
+      "icon": "inv_fabric_mageweave_01",
+      "quality": 1,
+      "totalCount": 5,
+      "vendor": 250,
+      "bestDropRate": 200,
+      "sessionsCount": 4,
+      "zones": [
+        "Arathi Highlands",
+        "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4298",
+          "npcID": 4298,
+          "count": 2,
+          "mobKills": 1,
+          "dropRate": 200
+        },
+        {
+          "mobName": "Syndicate Conjuror",
+          "npcID": 2590,
+          "count": 1,
+          "mobKills": 29,
+          "dropRate": 3.4
+        },
+        {
+          "mobName": "Syndicate Mercenary",
+          "npcID": 2589,
+          "count": 1,
+          "mobKills": 13,
+          "dropRate": 7.7
+        },
+        {
+          "mobName": "Witherbark Headhunter",
+          "npcID": 2556,
+          "count": 1,
+          "mobKills": 16,
+          "dropRate": 6.3
+        }
+      ]
+    },
+    {
       "key": "item:279472",
       "itemID": 279472,
       "itemName": "Pristine Pesterhide Pelt",
@@ -13240,15 +14497,15 @@
       ]
     },
     {
-      "key": "item:3685",
-      "itemID": 3685,
-      "itemName": "Raptor Egg",
-      "icon": "inv_egg_03",
+      "key": "item:4461",
+      "itemID": 4461,
+      "itemName": "Raptor Hide",
+      "icon": "inv_misc_monsterscales_01",
       "quality": 1,
       "totalCount": 5,
-      "vendor": 71,
+      "vendor": 208,
       "bestDropRate": 50,
-      "sessionsCount": 2,
+      "sessionsCount": 3,
       "zones": [
         "Arathi Highlands"
       ],
@@ -13260,8 +14517,8 @@
           "mobName": "Highland Thrasher",
           "npcID": 2560,
           "count": 4,
-          "mobKills": 10,
-          "dropRate": 40
+          "mobKills": 13,
+          "dropRate": 30.8
         },
         {
           "mobName": "Highland Strider",
@@ -13320,15 +14577,15 @@
       ]
     },
     {
-      "key": "item:4338",
-      "itemID": 4338,
-      "itemName": "Mageweave Cloth",
-      "icon": "inv_fabric_mageweave_01",
+      "key": "item:1708",
+      "itemID": 1708,
+      "itemName": "Sweet Nectar",
+      "icon": "inv_drink_12",
       "quality": 1,
-      "totalCount": 4,
-      "vendor": 250,
-      "bestDropRate": 200,
-      "sessionsCount": 3,
+      "totalCount": 5,
+      "vendor": 50,
+      "bestDropRate": 66.7,
+      "sessionsCount": 2,
       "zones": [
         "Arathi Highlands",
         "Scarlet Monastery"
@@ -13338,39 +14595,47 @@
       ],
       "sources": [
         {
-          "mobName": "Creatura #4298",
-          "npcID": 4298,
+          "mobName": "Creatura #4308",
+          "npcID": 4308,
           "count": 2,
-          "mobKills": 1,
-          "dropRate": 200
+          "mobKills": 3,
+          "dropRate": 66.7
         },
         {
-          "mobName": "Syndicate Mercenary",
-          "npcID": 2589,
+          "mobName": "Boulderfist Shaman",
+          "npcID": 2570,
           "count": 1,
-          "mobKills": 13,
-          "dropRate": 7.7
+          "mobKills": 2,
+          "dropRate": 50
         },
         {
-          "mobName": "Witherbark Headhunter",
-          "npcID": 2556,
+          "mobName": "Creatura #4306",
+          "npcID": 4306,
           "count": 1,
-          "mobKills": 16,
-          "dropRate": 6.3
+          "mobKills": 3,
+          "dropRate": 33.3
+        },
+        {
+          "mobName": "Syndicate Prowler",
+          "npcID": 2588,
+          "count": 1,
+          "mobKills": 63,
+          "dropRate": 1.6
         }
       ]
     },
     {
-      "key": "item:4461",
-      "itemID": 4461,
-      "itemName": "Raptor Hide",
-      "icon": "inv_misc_monsterscales_01",
+      "key": "item:5637",
+      "itemID": 5637,
+      "itemName": "Large Fang",
+      "icon": "inv_misc_bone_08",
       "quality": 1,
       "totalCount": 4,
-      "vendor": 208,
-      "bestDropRate": 50,
-      "sessionsCount": 2,
+      "vendor": 75,
+      "bestDropRate": 100,
+      "sessionsCount": 3,
       "zones": [
+        "Alterac Mountains",
         "Arathi Highlands"
       ],
       "characters": [
@@ -13378,18 +14643,25 @@
       ],
       "sources": [
         {
-          "mobName": "Highland Thrasher",
-          "npcID": 2560,
-          "count": 3,
-          "mobKills": 10,
-          "dropRate": 30
+          "mobName": "Plains Creeper",
+          "npcID": 2563,
+          "count": 2,
+          "mobKills": 18,
+          "dropRate": 11.1
         },
         {
-          "mobName": "Highland Strider",
-          "npcID": 2559,
+          "mobName": "Giant Yeti",
+          "npcID": 2251,
           "count": 1,
-          "mobKills": 2,
-          "dropRate": 50
+          "mobKills": 1,
+          "dropRate": 100
+        },
+        {
+          "mobName": "Highland Thrasher",
+          "npcID": 2560,
+          "count": 1,
+          "mobKills": 13,
+          "dropRate": 7.7
         }
       ]
     },
@@ -13534,47 +14806,6 @@
       ]
     },
     {
-      "key": "item:5637",
-      "itemID": 5637,
-      "itemName": "Large Fang",
-      "icon": "inv_misc_bone_08",
-      "quality": 1,
-      "totalCount": 3,
-      "vendor": 75,
-      "bestDropRate": 100,
-      "sessionsCount": 2,
-      "zones": [
-        "Alterac Mountains",
-        "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Giant Yeti",
-          "npcID": 2251,
-          "count": 1,
-          "mobKills": 1,
-          "dropRate": 100
-        },
-        {
-          "mobName": "Highland Thrasher",
-          "npcID": 2560,
-          "count": 1,
-          "mobKills": 10,
-          "dropRate": 10
-        },
-        {
-          "mobName": "Plains Creeper",
-          "npcID": 2563,
-          "count": 1,
-          "mobKills": 17,
-          "dropRate": 5.9
-        }
-      ]
-    },
-    {
       "key": "item:3182",
       "itemID": 3182,
       "itemName": "Spider's Silk",
@@ -13582,7 +14813,7 @@
       "quality": 1,
       "totalCount": 3,
       "vendor": 387,
-      "bestDropRate": 17.6,
+      "bestDropRate": 16.7,
       "sessionsCount": 2,
       "zones": [
         "Arathi Highlands"
@@ -13595,41 +14826,8 @@
           "mobName": "Plains Creeper",
           "npcID": 2563,
           "count": 3,
-          "mobKills": 17,
-          "dropRate": 17.6
-        }
-      ]
-    },
-    {
-      "key": "item:1708",
-      "itemID": 1708,
-      "itemName": "Sweet Nectar",
-      "icon": "inv_drink_12",
-      "quality": 1,
-      "totalCount": 3,
-      "vendor": 50,
-      "bestDropRate": 66.7,
-      "sessionsCount": 1,
-      "zones": [
-        "Scarlet Monastery"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Creatura #4308",
-          "npcID": 4308,
-          "count": 2,
-          "mobKills": 3,
-          "dropRate": 66.7
-        },
-        {
-          "mobName": "Creatura #4306",
-          "npcID": 4306,
-          "count": 1,
-          "mobKills": 3,
-          "dropRate": 33.3
+          "mobKills": 18,
+          "dropRate": 16.7
         }
       ]
     },
@@ -13781,8 +14979,8 @@
           "mobName": "Highland Thrasher",
           "npcID": 2560,
           "count": 1,
-          "mobKills": 10,
-          "dropRate": 10
+          "mobKills": 13,
+          "dropRate": 7.7
         }
       ]
     },
@@ -13943,6 +15141,32 @@
       ]
     },
     {
+      "key": "item:4517",
+      "itemID": 4517,
+      "itemName": "Falconcrest's Head",
+      "icon": "inv_misc_head_human_01",
+      "quality": 1,
+      "totalCount": 1,
+      "vendor": 0,
+      "bestDropRate": 50,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Lord Falconcrest",
+          "npcID": 2597,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
       "key": "item:1710",
       "itemID": 1710,
       "itemName": "Greater Healing Potion",
@@ -14021,6 +15245,58 @@
       ]
     },
     {
+      "key": "item:213422",
+      "itemID": 213422,
+      "itemName": "Illegible Recipe",
+      "icon": "inv_scroll_16",
+      "quality": 1,
+      "totalCount": 1,
+      "vendor": 0,
+      "bestDropRate": 20,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Boulderfist Mauler",
+          "npcID": 2569,
+          "count": 1,
+          "mobKills": 5,
+          "dropRate": 20
+        }
+      ]
+    },
+    {
+      "key": "item:4515",
+      "itemID": 4515,
+      "itemName": "Marez's Head",
+      "icon": "inv_misc_head_orc_01",
+      "quality": 1,
+      "totalCount": 1,
+      "vendor": 0,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Marez Cowl",
+          "npcID": 2783,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
       "key": "item:3770",
       "itemID": 3770,
       "itemName": "Mutton Chop",
@@ -14073,6 +15349,32 @@
       ]
     },
     {
+      "key": "item:4516",
+      "itemID": 4516,
+      "itemName": "Otto's Head",
+      "icon": "inv_misc_head_human_01",
+      "quality": 1,
+      "totalCount": 1,
+      "vendor": 0,
+      "bestDropRate": 50,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Otto",
+          "npcID": 2599,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
       "key": "item:5792",
       "itemID": 5792,
       "itemName": "Razorflank's Medallion",
@@ -14095,6 +15397,32 @@
           "count": 1,
           "mobKills": 1,
           "dropRate": 100
+        }
+      ]
+    },
+    {
+      "key": "item:4424",
+      "itemID": 4424,
+      "itemName": "Scroll of Spirit III",
+      "icon": "inv_scroll_01",
+      "quality": 1,
+      "totalCount": 1,
+      "vendor": 100,
+      "bestDropRate": 1.6,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Syndicate Prowler",
+          "npcID": 2588,
+          "count": 1,
+          "mobKills": 63,
+          "dropRate": 1.6
         }
       ]
     },
@@ -14236,7 +15564,7 @@
       "quality": 1,
       "totalCount": 1,
       "vendor": 750,
-      "bestDropRate": 5.9,
+      "bestDropRate": 5.6,
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
@@ -14249,8 +15577,8 @@
           "mobName": "Plains Creeper",
           "npcID": 2563,
           "count": 1,
-          "mobKills": 17,
-          "dropRate": 5.9
+          "mobKills": 18,
+          "dropRate": 5.6
         }
       ]
     },
@@ -14510,48 +15838,15 @@
       ]
     },
     {
-      "key": "item:1074",
-      "itemID": 1074,
-      "itemName": "Hard Spider Leg Tip",
-      "icon": "inv_misc_monsterspidercarapace_01",
-      "quality": 0,
-      "totalCount": 11,
-      "vendor": 491,
-      "bestDropRate": 47.1,
-      "sessionsCount": 2,
-      "zones": [
-        "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Plains Creeper",
-          "npcID": 2563,
-          "count": 8,
-          "mobKills": 17,
-          "dropRate": 47.1
-        },
-        {
-          "mobName": "Giant Plains Creeper",
-          "npcID": 2565,
-          "count": 3,
-          "mobKills": 7,
-          "dropRate": 42.9
-        }
-      ]
-    },
-    {
       "key": "item:878",
       "itemID": 878,
       "itemName": "Fist-sized Spinneret",
       "icon": "inv_misc_monsterspidercarapace_01",
       "quality": 0,
-      "totalCount": 10,
+      "totalCount": 11,
       "vendor": 56,
       "bestDropRate": 42.9,
-      "sessionsCount": 3,
+      "sessionsCount": 4,
       "zones": [
         "Arathi Highlands",
         "Wetlands"
@@ -14563,9 +15858,9 @@
         {
           "mobName": "Plains Creeper",
           "npcID": 2563,
-          "count": 5,
-          "mobKills": 17,
-          "dropRate": 29.4
+          "count": 6,
+          "mobKills": 18,
+          "dropRate": 33.3
         },
         {
           "mobName": "Giant Plains Creeper",
@@ -14580,6 +15875,93 @@
           "count": 2,
           "mobKills": 8,
           "dropRate": 25
+        }
+      ]
+    },
+    {
+      "key": "item:1074",
+      "itemID": 1074,
+      "itemName": "Hard Spider Leg Tip",
+      "icon": "inv_misc_monsterspidercarapace_01",
+      "quality": 0,
+      "totalCount": 11,
+      "vendor": 491,
+      "bestDropRate": 44.4,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Plains Creeper",
+          "npcID": 2563,
+          "count": 8,
+          "mobKills": 18,
+          "dropRate": 44.4
+        },
+        {
+          "mobName": "Giant Plains Creeper",
+          "npcID": 2565,
+          "count": 3,
+          "mobKills": 7,
+          "dropRate": 42.9
+        }
+      ]
+    },
+    {
+      "key": "item:5113",
+      "itemID": 5113,
+      "itemName": "Mark of the Syndicate",
+      "icon": "inv_jewelry_talisman_05",
+      "quality": 0,
+      "totalCount": 8,
+      "vendor": 250,
+      "bestDropRate": 14.3,
+      "sessionsCount": 3,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Syndicate Prowler",
+          "npcID": 2588,
+          "count": 4,
+          "mobKills": 63,
+          "dropRate": 6.3
+        },
+        {
+          "mobName": "Syndicate Conjuror",
+          "npcID": 2590,
+          "count": 1,
+          "mobKills": 29,
+          "dropRate": 3.4
+        },
+        {
+          "mobName": "Syndicate Highwayman",
+          "npcID": 2586,
+          "count": 1,
+          "mobKills": 10,
+          "dropRate": 10
+        },
+        {
+          "mobName": "Syndicate Mercenary",
+          "npcID": 2589,
+          "count": 1,
+          "mobKills": 13,
+          "dropRate": 7.7
+        },
+        {
+          "mobName": "Syndicate Pathstalker",
+          "npcID": 2587,
+          "count": 1,
+          "mobKills": 7,
+          "dropRate": 14.3
         }
       ]
     },
@@ -14640,6 +16022,46 @@
           "count": 4,
           "mobKills": 25,
           "dropRate": 16
+        }
+      ]
+    },
+    {
+      "key": "item:6986",
+      "itemID": 6986,
+      "itemName": "Crimson Lotus",
+      "icon": "inv_misc_herb_19",
+      "quality": 0,
+      "totalCount": 3,
+      "vendor": 50,
+      "bestDropRate": 10,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Syndicate Conjuror",
+          "npcID": 2590,
+          "count": 1,
+          "mobKills": 29,
+          "dropRate": 3.4
+        },
+        {
+          "mobName": "Syndicate Highwayman",
+          "npcID": 2586,
+          "count": 1,
+          "mobKills": 10,
+          "dropRate": 10
+        },
+        {
+          "mobName": "Syndicate Mercenary",
+          "npcID": 2589,
+          "count": 1,
+          "mobKills": 13,
+          "dropRate": 7.7
         }
       ]
     },
@@ -14776,46 +16198,6 @@
       ]
     },
     {
-      "key": "item:5113",
-      "itemID": 5113,
-      "itemName": "Mark of the Syndicate",
-      "icon": "inv_jewelry_talisman_05",
-      "quality": 0,
-      "totalCount": 3,
-      "vendor": 250,
-      "bestDropRate": 14.3,
-      "sessionsCount": 2,
-      "zones": [
-        "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Syndicate Highwayman",
-          "npcID": 2586,
-          "count": 1,
-          "mobKills": 10,
-          "dropRate": 10
-        },
-        {
-          "mobName": "Syndicate Mercenary",
-          "npcID": 2589,
-          "count": 1,
-          "mobKills": 13,
-          "dropRate": 7.7
-        },
-        {
-          "mobName": "Syndicate Pathstalker",
-          "npcID": 2587,
-          "count": 1,
-          "mobKills": 7,
-          "dropRate": 14.3
-        }
-      ]
-    },
-    {
       "key": "item:1822",
       "itemID": 1822,
       "itemName": "Cedar Walking Stick",
@@ -14850,15 +16232,15 @@
       ]
     },
     {
-      "key": "item:6986",
-      "itemID": 6986,
-      "itemName": "Crimson Lotus",
-      "icon": "inv_misc_herb_19",
+      "key": "item:3814",
+      "itemID": 3814,
+      "itemName": "Double Mail Shoulderpads",
+      "icon": "inv_shoulder_07",
       "quality": 0,
       "totalCount": 2,
-      "vendor": 50,
-      "bestDropRate": 10,
-      "sessionsCount": 1,
+      "vendor": 1891,
+      "bestDropRate": 100,
+      "sessionsCount": 2,
       "zones": [
         "Arathi Highlands"
       ],
@@ -14867,18 +16249,18 @@
       ],
       "sources": [
         {
-          "mobName": "Syndicate Highwayman",
-          "npcID": 2586,
+          "mobName": "Marez Cowl",
+          "npcID": 2783,
           "count": 1,
-          "mobKills": 10,
-          "dropRate": 10
+          "mobKills": 1,
+          "dropRate": 100
         },
         {
-          "mobName": "Syndicate Mercenary",
-          "npcID": 2589,
+          "mobName": "Witherbark Headhunter",
+          "npcID": 2556,
           "count": 1,
-          "mobKills": 13,
-          "dropRate": 7.7
+          "mobKills": 16,
+          "dropRate": 6.3
         }
       ]
     },
@@ -14910,8 +16292,8 @@
           "mobName": "Plains Creeper",
           "npcID": 2563,
           "count": 1,
-          "mobKills": 17,
-          "dropRate": 5.9
+          "mobKills": 18,
+          "dropRate": 5.6
         }
       ]
     },
@@ -15164,6 +16546,32 @@
       ]
     },
     {
+      "key": "item:1696",
+      "itemID": 1696,
+      "itemName": "Curved Raptor Talon",
+      "icon": "inv_misc_monsterclaw_02",
+      "quality": 0,
+      "totalCount": 1,
+      "vendor": 606,
+      "bestDropRate": 7.7,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Highland Thrasher",
+          "npcID": 2560,
+          "count": 1,
+          "mobKills": 13,
+          "dropRate": 7.7
+        }
+      ]
+    },
+    {
       "key": "item:5636",
       "itemID": 5636,
       "itemName": "Delicate Feather",
@@ -15190,14 +16598,14 @@
       ]
     },
     {
-      "key": "item:3814",
-      "itemID": 3814,
-      "itemName": "Double Mail Shoulderpads",
-      "icon": "inv_shoulder_07",
+      "key": "item:3815",
+      "itemID": 3815,
+      "itemName": "Double Mail Vest",
+      "icon": "inv_chest_chain",
       "quality": 0,
       "totalCount": 1,
-      "vendor": 1891,
-      "bestDropRate": 6.3,
+      "vendor": 1475,
+      "bestDropRate": 1.6,
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
@@ -15207,11 +16615,37 @@
       ],
       "sources": [
         {
-          "mobName": "Witherbark Headhunter",
-          "npcID": 2556,
+          "mobName": "Syndicate Prowler",
+          "npcID": 2588,
           "count": 1,
-          "mobKills": 16,
-          "dropRate": 6.3
+          "mobKills": 63,
+          "dropRate": 1.6
+        }
+      ]
+    },
+    {
+      "key": "item:3802",
+      "itemID": 3802,
+      "itemName": "Hardened Leather Bracers",
+      "icon": "inv_bracer_07",
+      "quality": 0,
+      "totalCount": 1,
+      "vendor": 627,
+      "bestDropRate": 1.6,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Syndicate Prowler",
+          "npcID": 2588,
+          "count": 1,
+          "mobKills": 63,
+          "dropRate": 1.6
         }
       ]
     },
@@ -15316,6 +16750,32 @@
           "count": 1,
           "mobKills": 1,
           "dropRate": 100
+        }
+      ]
+    },
+    {
+      "key": "item:3780",
+      "itemID": 3780,
+      "itemName": "Long-barreled Musket",
+      "icon": "inv_weapon_rifle_01",
+      "quality": 0,
+      "totalCount": 1,
+      "vendor": 1877,
+      "bestDropRate": 1.6,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Syndicate Prowler",
+          "npcID": 2588,
+          "count": 1,
+          "mobKills": 63,
+          "dropRate": 1.6
         }
       ]
     },
@@ -15555,6 +17015,123 @@
     }
   ],
   "quests": [
+    {
+      "questID": 693,
+      "title": "Wand over Fist",
+      "zone": "Arathi Highlands",
+      "status": "accepted",
+      "timestamp": 1797431097,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797426287"
+    },
+    {
+      "questID": 691,
+      "title": "Worth Its Weight in Gold",
+      "zone": "Arathi Highlands",
+      "status": "completed",
+      "timestamp": 1797431082,
+      "xpReward": 3500,
+      "moneyReward": 7500,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797426287"
+    },
+    {
+      "questID": 95315,
+      "title": "The Riverglades Report",
+      "zone": "Arathi Highlands",
+      "status": "accepted",
+      "timestamp": 1797431029,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797426287"
+    },
+    {
+      "questID": 685,
+      "title": "WANTED: Otto and Falconcrest",
+      "zone": "Arathi Highlands",
+      "status": "completed",
+      "timestamp": 1797431020,
+      "xpReward": 3900,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797426287"
+    },
+    {
+      "questID": 684,
+      "title": "WANTED: Marez Cowl",
+      "zone": "Arathi Highlands",
+      "status": "completed",
+      "timestamp": 1797431014,
+      "xpReward": 3750,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797426287"
+    },
+    {
+      "questID": 682,
+      "title": "Stromgarde Badges",
+      "zone": "Arathi Highlands",
+      "status": "completed",
+      "timestamp": 1797431006,
+      "xpReward": 3550,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797426287"
+    },
+    {
+      "questID": 92867,
+      "title": "Ground to Keep",
+      "zone": "Arathi Highlands",
+      "status": "completed",
+      "timestamp": 1797430634,
+      "xpReward": 3000,
+      "moneyReward": 4500,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797426287"
+    },
+    {
+      "questID": 92867,
+      "title": "Ground to Keep",
+      "zone": "Arathi Highlands",
+      "status": "accepted",
+      "timestamp": 1797427947,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797426287"
+    },
+    {
+      "questID": 685,
+      "title": "WANTED: Otto and Falconcrest",
+      "zone": "Arathi Highlands",
+      "status": "accepted",
+      "timestamp": 1797427166,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797426287"
+    },
     {
       "questID": 691,
       "title": "Worth Its Weight in Gold",
@@ -16479,12 +18056,12 @@
         "Rog-WoW Forever"
       ],
       "rankStart": 102,
-      "rankEnd": 150,
+      "rankEnd": 151,
       "max": 225,
-      "delta": 48,
-      "sessionsCount": 13,
+      "delta": 49,
+      "sessionsCount": 14,
       "firstSeen": 1797154898,
-      "lastSeen": 1797421962
+      "lastSeen": 1797432409
     },
     {
       "key": "Rog-WoW Forever|skill:182",
@@ -16496,12 +18073,12 @@
         "Rog-WoW Forever"
       ],
       "rankStart": 178,
-      "rankEnd": 214,
+      "rankEnd": 216,
       "max": 300,
-      "delta": 36,
-      "sessionsCount": 13,
+      "delta": 38,
+      "sessionsCount": 14,
       "firstSeen": 1797154898,
-      "lastSeen": 1797421962
+      "lastSeen": 1797432409
     },
     {
       "key": "Rog-WoW Forever|skill:185",
@@ -16516,9 +18093,9 @@
       "rankEnd": 27,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 13,
+      "sessionsCount": 14,
       "firstSeen": 1797154898,
-      "lastSeen": 1797421962
+      "lastSeen": 1797432409
     },
     {
       "key": "Rog-WoW Forever|skill:129",
@@ -16533,9 +18110,9 @@
       "rankEnd": 150,
       "max": 225,
       "delta": 0,
-      "sessionsCount": 13,
+      "sessionsCount": 14,
       "firstSeen": 1797154898,
-      "lastSeen": 1797421962
+      "lastSeen": 1797432409
     },
     {
       "key": "Rog-WoW Forever|skill:356",
@@ -16550,37 +18127,12 @@
       "rankEnd": 1,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 13,
+      "sessionsCount": 14,
       "firstSeen": 1797154898,
-      "lastSeen": 1797421962
+      "lastSeen": 1797432409
     }
   ],
   "gathered": [
-    {
-      "key": "item:2771",
-      "itemID": 2771,
-      "itemName": "Tin Ore",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 7,
-      "category": "Minerali",
-      "totalCount": 105,
-      "fromObject": 105,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 25,
-      "sessionsCount": 8,
-      "zones": [
-        "Arathi Highlands",
-        "Silverpine Forest",
-        "Thousand Needles",
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
     {
       "key": "item:4306",
       "itemID": 4306,
@@ -16589,13 +18141,13 @@
       "classID": 7,
       "subclassID": 5,
       "category": "Stoffe",
-      "totalCount": 89,
+      "totalCount": 114,
       "fromObject": 0,
-      "fromCreature": 89,
+      "fromCreature": 114,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 150,
-      "sessionsCount": 5,
+      "sessionsCount": 6,
       "zones": [
         "Arathi Highlands",
         "City of Dalaran",
@@ -16609,6 +18161,31 @@
       ]
     },
     {
+      "key": "item:2771",
+      "itemID": 2771,
+      "itemName": "Tin Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "totalCount": 108,
+      "fromObject": 108,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 25,
+      "sessionsCount": 9,
+      "zones": [
+        "Arathi Highlands",
+        "Silverpine Forest",
+        "Thousand Needles",
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:2838",
       "itemID": 2838,
       "itemName": "Heavy Stone",
@@ -16616,13 +18193,13 @@
       "classID": 7,
       "subclassID": 7,
       "category": "Minerali",
-      "totalCount": 69,
-      "fromObject": 69,
+      "totalCount": 71,
+      "fromObject": 71,
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 60,
-      "sessionsCount": 4,
+      "sessionsCount": 5,
       "zones": [
         "Alterac Mountains",
         "Arathi Highlands",
@@ -16643,13 +18220,13 @@
       "classID": 7,
       "subclassID": 7,
       "category": "Minerali",
-      "totalCount": 66,
-      "fromObject": 66,
+      "totalCount": 68,
+      "fromObject": 68,
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 150,
-      "sessionsCount": 4,
+      "sessionsCount": 5,
       "zones": [
         "Alterac Mountains",
         "Arathi Highlands",
@@ -16669,13 +18246,13 @@
       "classID": 7,
       "subclassID": 7,
       "category": "Minerali",
-      "totalCount": 60,
-      "fromObject": 60,
+      "totalCount": 63,
+      "fromObject": 63,
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 15,
-      "sessionsCount": 8,
+      "sessionsCount": 9,
       "zones": [
         "Arathi Highlands",
         "Silverpine Forest",
@@ -16760,6 +18337,28 @@
       ]
     },
     {
+      "key": "item:3358",
+      "itemID": 3358,
+      "itemName": "Khadgar's Whisker",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 22,
+      "fromObject": 22,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 175,
+      "sessionsCount": 4,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:3356",
       "itemID": 3356,
       "itemName": "Kingsblood",
@@ -16778,28 +18377,6 @@
         "Arathi Highlands",
         "Thousand Needles",
         "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:3358",
-      "itemID": 3358,
-      "itemName": "Khadgar's Whisker",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 9,
-      "category": "Erbe",
-      "totalCount": 19,
-      "fromObject": 19,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 175,
-      "sessionsCount": 3,
-      "zones": [
-        "Arathi Highlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -16828,6 +18405,28 @@
       ]
     },
     {
+      "key": "item:4506",
+      "itemID": 4506,
+      "itemName": "Stromgarde Badge",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 16,
+      "fromObject": 0,
+      "fromCreature": 16,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:3818",
       "itemID": 3818,
       "itemName": "Fadeleaf",
@@ -16847,6 +18446,31 @@
         "Dustwallow Marsh",
         "Razorfen Kraul",
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3357",
+      "itemID": 3357,
+      "itemName": "Liferoot",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 15,
+      "fromObject": 15,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 75,
+      "sessionsCount": 5,
+      "zones": [
+        "Arathi Highlands",
+        "Dalaran",
+        "Scarlet Monastery",
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -16921,24 +18545,22 @@
       ]
     },
     {
-      "key": "item:3357",
-      "itemID": 3357,
-      "itemName": "Liferoot",
-      "quality": 1,
+      "key": "item:878",
+      "itemID": 878,
+      "itemName": "Fist-sized Spinneret",
+      "quality": 0,
       "classID": 7,
-      "subclassID": 9,
-      "category": "Erbe",
-      "totalCount": 12,
-      "fromObject": 12,
-      "fromCreature": 0,
+      "subclassID": 11,
+      "category": "Beni commerciali",
+      "totalCount": 11,
+      "fromObject": 0,
+      "fromCreature": 11,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 75,
+      "vendor": 56,
       "sessionsCount": 4,
       "zones": [
         "Arathi Highlands",
-        "Dalaran",
-        "Scarlet Monastery",
         "Wetlands"
       ],
       "characters": [
@@ -16993,29 +18615,6 @@
       ]
     },
     {
-      "key": "item:878",
-      "itemID": 878,
-      "itemName": "Fist-sized Spinneret",
-      "quality": 0,
-      "classID": 7,
-      "subclassID": 11,
-      "category": "Beni commerciali",
-      "totalCount": 10,
-      "fromObject": 0,
-      "fromCreature": 10,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 56,
-      "sessionsCount": 3,
-      "zones": [
-        "Arathi Highlands",
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
       "key": "item:5809",
       "itemID": 5809,
       "itemName": "Highperch Venom Sac",
@@ -17060,6 +18659,28 @@
       ]
     },
     {
+      "key": "item:5113",
+      "itemID": 5113,
+      "itemName": "Mark of the Syndicate",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 8,
+      "fromObject": 0,
+      "fromCreature": 8,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 250,
+      "sessionsCount": 3,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:3174",
       "itemID": 3174,
       "itemName": "Spider Ichor",
@@ -17076,6 +18697,52 @@
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:1707",
+      "itemID": 1707,
+      "itemName": "Stormwind Brie",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 5,
+      "category": "Consumabili",
+      "totalCount": 8,
+      "fromObject": 3,
+      "fromCreature": 5,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 62,
+      "sessionsCount": 3,
+      "zones": [
+        "Arathi Highlands",
+        "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:1708",
+      "itemID": 1708,
+      "itemName": "Sweet Nectar",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 5,
+      "category": "Consumabili",
+      "totalCount": 8,
+      "fromObject": 3,
+      "fromCreature": 5,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 50,
+      "sessionsCount": 3,
+      "zones": [
+        "Arathi Highlands",
+        "Scarlet Monastery"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -17104,23 +18771,22 @@
       ]
     },
     {
-      "key": "item:1707",
-      "itemID": 1707,
-      "itemName": "Stormwind Brie",
+      "key": "item:3685",
+      "itemID": 3685,
+      "itemName": "Raptor Egg",
       "quality": 1,
-      "classID": 0,
-      "subclassID": 5,
-      "category": "Consumabili",
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
       "totalCount": 7,
-      "fromObject": 2,
-      "fromCreature": 5,
+      "fromObject": 0,
+      "fromCreature": 7,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 62,
-      "sessionsCount": 2,
+      "vendor": 71,
+      "sessionsCount": 3,
       "zones": [
-        "Arathi Highlands",
-        "Scarlet Monastery"
+        "Arathi Highlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -17151,6 +18817,29 @@
       ]
     },
     {
+      "key": "item:2319",
+      "itemID": 2319,
+      "itemName": "Medium Leather",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 6,
+      "category": "Pelli",
+      "totalCount": 6,
+      "fromObject": 6,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 50,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands",
+        "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:2775",
       "itemID": 2775,
       "itemName": "Silver Ore",
@@ -17167,6 +18856,29 @@
       "sessionsCount": 2,
       "zones": [
         "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:4338",
+      "itemID": 4338,
+      "itemName": "Mageweave Cloth",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 5,
+      "category": "Stoffe",
+      "totalCount": 5,
+      "fromObject": 0,
+      "fromCreature": 5,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 250,
+      "sessionsCount": 4,
+      "zones": [
+        "Arathi Highlands",
+        "Scarlet Monastery"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -17218,45 +18930,22 @@
       ]
     },
     {
-      "key": "item:3685",
-      "itemID": 3685,
-      "itemName": "Raptor Egg",
+      "key": "item:4461",
+      "itemID": 4461,
+      "itemName": "Raptor Hide",
       "quality": 1,
       "classID": 7,
-      "subclassID": 8,
-      "category": "Cibo e pesce",
+      "subclassID": 6,
+      "category": "Pelli",
       "totalCount": 5,
       "fromObject": 0,
       "fromCreature": 5,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 71,
-      "sessionsCount": 2,
+      "vendor": 208,
+      "sessionsCount": 3,
       "zones": [
         "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:1708",
-      "itemID": 1708,
-      "itemName": "Sweet Nectar",
-      "quality": 1,
-      "classID": 0,
-      "subclassID": 5,
-      "category": "Consumabili",
-      "totalCount": 5,
-      "fromObject": 2,
-      "fromCreature": 3,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 50,
-      "sessionsCount": 2,
-      "zones": [
-        "Arathi Highlands",
-        "Scarlet Monastery"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -17285,6 +18974,52 @@
       ]
     },
     {
+      "key": "item:4539",
+      "itemID": 4539,
+      "itemName": "Goldenbark Apple",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 5,
+      "category": "Consumabili",
+      "totalCount": 4,
+      "fromObject": 4,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 50,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands",
+        "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3369",
+      "itemID": 3369,
+      "itemName": "Grave Moss",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 4,
+      "fromObject": 4,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 25,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands",
+        "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:4234",
       "itemID": 4234,
       "itemName": "Heavy Leather",
@@ -17301,6 +19036,29 @@
       "sessionsCount": 1,
       "zones": [
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:5637",
+      "itemID": 5637,
+      "itemName": "Large Fang",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 11,
+      "category": "Beni commerciali",
+      "totalCount": 4,
+      "fromObject": 0,
+      "fromCreature": 4,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 75,
+      "sessionsCount": 3,
+      "zones": [
+        "Alterac Mountains",
+        "Arathi Highlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -17329,45 +19087,23 @@
       ]
     },
     {
-      "key": "item:4338",
-      "itemID": 4338,
-      "itemName": "Mageweave Cloth",
+      "key": "item:3827",
+      "itemID": 3827,
+      "itemName": "Mana Potion",
       "quality": 1,
-      "classID": 7,
-      "subclassID": 5,
-      "category": "Stoffe",
+      "classID": 0,
+      "subclassID": 1,
+      "category": "Consumabili",
       "totalCount": 4,
-      "fromObject": 0,
-      "fromCreature": 4,
+      "fromObject": 2,
+      "fromCreature": 2,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 250,
-      "sessionsCount": 3,
+      "vendor": 120,
+      "sessionsCount": 2,
       "zones": [
         "Arathi Highlands",
         "Scarlet Monastery"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:4461",
-      "itemID": 4461,
-      "itemName": "Raptor Hide",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 6,
-      "category": "Pelli",
-      "totalCount": 4,
-      "fromObject": 0,
-      "fromCreature": 4,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 208,
-      "sessionsCount": 2,
-      "zones": [
-        "Arathi Highlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -17575,6 +19311,28 @@
       ]
     },
     {
+      "key": "item:6986",
+      "itemID": 6986,
+      "itemName": "Crimson Lotus",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 3,
+      "fromObject": 0,
+      "fromCreature": 3,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 50,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:4607",
       "itemID": 4607,
       "itemName": "Delicious Cave Mold",
@@ -17636,28 +19394,6 @@
       "zones": [
         "Razorfen Kraul",
         "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:4539",
-      "itemID": 4539,
-      "itemName": "Goldenbark Apple",
-      "quality": 1,
-      "classID": 0,
-      "subclassID": 5,
-      "category": "Consumabili",
-      "totalCount": 3,
-      "fromObject": 3,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 50,
-      "sessionsCount": 1,
-      "zones": [
-        "Scarlet Monastery"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -17731,29 +19467,6 @@
       ]
     },
     {
-      "key": "item:5637",
-      "itemID": 5637,
-      "itemName": "Large Fang",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 11,
-      "category": "Beni commerciali",
-      "totalCount": 3,
-      "fromObject": 0,
-      "fromCreature": 3,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 75,
-      "sessionsCount": 2,
-      "zones": [
-        "Alterac Mountains",
-        "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
       "key": "item:276160",
       "itemID": 276160,
       "itemName": "Mana Fragment",
@@ -17776,43 +19489,22 @@
       ]
     },
     {
-      "key": "item:5113",
-      "itemID": 5113,
-      "itemName": "Mark of the Syndicate",
-      "quality": 0,
-      "classID": 15,
-      "subclassID": 0,
-      "category": "Miscellanea",
-      "totalCount": 3,
-      "fromObject": 0,
-      "fromCreature": 3,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 250,
-      "sessionsCount": 2,
-      "zones": [
-        "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:2319",
-      "itemID": 2319,
-      "itemName": "Medium Leather",
+      "key": "item:4544",
+      "itemID": 4544,
+      "itemName": "Mulgore Spice Bread",
       "quality": 1,
-      "classID": 7,
-      "subclassID": 6,
-      "category": "Pelli",
+      "classID": 0,
+      "subclassID": 5,
+      "category": "Consumabili",
       "totalCount": 3,
       "fromObject": 3,
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 50,
-      "sessionsCount": 1,
+      "sessionsCount": 2,
       "zones": [
+        "Arathi Highlands",
         "Scarlet Monastery"
       ],
       "characters": [
@@ -17911,20 +19603,20 @@
       ]
     },
     {
-      "key": "item:6986",
-      "itemID": 6986,
-      "itemName": "Crimson Lotus",
+      "key": "item:3814",
+      "itemID": 3814,
+      "itemName": "Double Mail Shoulderpads",
       "quality": 0,
-      "classID": 15,
-      "subclassID": 0,
-      "category": "Miscellanea",
+      "classID": 4,
+      "subclassID": 3,
+      "category": "Armature",
       "totalCount": 2,
       "fromObject": 0,
       "fromCreature": 2,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 50,
-      "sessionsCount": 1,
+      "vendor": 1891,
+      "sessionsCount": 2,
       "zones": [
         "Arathi Highlands"
       ],
@@ -17992,6 +19684,29 @@
       "vendor": 3472,
       "sessionsCount": 1,
       "zones": [
+        "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2776",
+      "itemID": 2776,
+      "itemName": "Gold Ore",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "totalCount": 2,
+      "fromObject": 2,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 500,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands",
         "Scarlet Monastery"
       ],
       "characters": [
@@ -18169,50 +19884,6 @@
       "sessionsCount": 1,
       "zones": [
         "Alterac Mountains"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:3827",
-      "itemID": 3827,
-      "itemName": "Mana Potion",
-      "quality": 1,
-      "classID": 0,
-      "subclassID": 1,
-      "category": "Consumabili",
-      "totalCount": 2,
-      "fromObject": 0,
-      "fromCreature": 2,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 120,
-      "sessionsCount": 1,
-      "zones": [
-        "Scarlet Monastery"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:4544",
-      "itemID": 4544,
-      "itemName": "Mulgore Spice Bread",
-      "quality": 1,
-      "classID": 0,
-      "subclassID": 5,
-      "category": "Consumabili",
-      "totalCount": 2,
-      "fromObject": 2,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 50,
-      "sessionsCount": 1,
-      "zones": [
-        "Scarlet Monastery"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -18616,6 +20287,28 @@
       ]
     },
     {
+      "key": "item:4305",
+      "itemID": 4305,
+      "itemName": "Bolt of Silk Cloth",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 5,
+      "category": "Stoffe",
+      "totalCount": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 600,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:6826",
       "itemID": 6826,
       "itemName": "Brilliant Scale",
@@ -18726,6 +20419,28 @@
       ]
     },
     {
+      "key": "item:9848",
+      "itemID": 9848,
+      "itemName": "Conjurer's Gloves of the Whale",
+      "quality": 2,
+      "classID": 4,
+      "subclassID": 1,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1584,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:9850",
       "itemID": 9850,
       "itemName": "Conjurer's Mantle of Nature Protection",
@@ -18808,6 +20523,28 @@
       "sessionsCount": 1,
       "zones": [
         "City of Dalaran"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:1696",
+      "itemID": 1696,
+      "itemName": "Curved Raptor Talon",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 606,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -18902,9 +20639,9 @@
       ]
     },
     {
-      "key": "item:3814",
-      "itemID": 3814,
-      "itemName": "Double Mail Shoulderpads",
+      "key": "item:3815",
+      "itemID": 3815,
+      "itemName": "Double Mail Vest",
       "quality": 0,
       "classID": 4,
       "subclassID": 3,
@@ -18914,7 +20651,7 @@
       "fromCreature": 1,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 1891,
+      "vendor": 1475,
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
@@ -19100,6 +20837,28 @@
       ]
     },
     {
+      "key": "item:4517",
+      "itemID": 4517,
+      "itemName": "Falconcrest's Head",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:251983",
       "itemID": 251983,
       "itemName": "Fel Infused Blossom",
@@ -19210,6 +20969,28 @@
       ]
     },
     {
+      "key": "item:4732",
+      "itemID": 4732,
+      "itemName": "Glyphed Cloak",
+      "quality": 2,
+      "classID": 4,
+      "subclassID": 1,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 2632,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:3577",
       "itemID": 3577,
       "itemName": "Gold Bar",
@@ -19226,50 +21007,6 @@
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:2776",
-      "itemID": 2776,
-      "itemName": "Gold Ore",
-      "quality": 2,
-      "classID": 7,
-      "subclassID": 7,
-      "category": "Minerali",
-      "totalCount": 1,
-      "fromObject": 1,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 500,
-      "sessionsCount": 1,
-      "zones": [
-        "Scarlet Monastery"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:3369",
-      "itemID": 3369,
-      "itemName": "Grave Moss",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 9,
-      "category": "Erbe",
-      "totalCount": 1,
-      "fromObject": 1,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 25,
-      "sessionsCount": 1,
-      "zones": [
-        "Scarlet Monastery"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -19336,6 +21073,28 @@
       "sessionsCount": 1,
       "zones": [
         "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3802",
+      "itemID": 3802,
+      "itemName": "Hardened Leather Bracers",
+      "quality": 0,
+      "classID": 4,
+      "subclassID": 2,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 627,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -19468,6 +21227,28 @@
       "sessionsCount": 1,
       "zones": [
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:213422",
+      "itemID": 213422,
+      "itemName": "Illegible Recipe",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -19672,6 +21453,28 @@
       ]
     },
     {
+      "key": "item:3780",
+      "itemID": 3780,
+      "itemName": "Long-barreled Musket",
+      "quality": 0,
+      "classID": 2,
+      "subclassID": 3,
+      "category": "Armi",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1877,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:2077",
       "itemID": 2077,
       "itemName": "Magician Staff of the Gorilla",
@@ -19688,6 +21491,28 @@
       "sessionsCount": 1,
       "zones": [
         "City of Dalaran"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:4515",
+      "itemID": 4515,
+      "itemName": "Marez's Head",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -19870,6 +21695,28 @@
       ]
     },
     {
+      "key": "item:4516",
+      "itemID": 4516,
+      "itemName": "Otto's Head",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:7416",
       "itemID": 7416,
       "itemName": "Phalanx Bracers of Strength",
@@ -19908,6 +21755,28 @@
       "sessionsCount": 1,
       "zones": [
         "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3874",
+      "itemID": 3874,
+      "itemName": "Plans: Polished Steel Boots",
+      "quality": 2,
+      "classID": 9,
+      "subclassID": 4,
+      "category": "Ricette",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1100,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -20222,6 +22091,28 @@
       ]
     },
     {
+      "key": "item:4424",
+      "itemID": 4424,
+      "itemName": "Scroll of Spirit III",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 4,
+      "category": "Consumabili",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:213544",
       "itemID": 213544,
       "itemName": "Scroll: TOPAZ YORAK",
@@ -20257,6 +22148,28 @@
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3345",
+      "itemID": 3345,
+      "itemName": "Silk Wizard Hat",
+      "quality": 2,
+      "classID": 4,
+      "subclassID": 1,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 2720,
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
