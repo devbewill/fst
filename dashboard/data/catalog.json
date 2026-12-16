@@ -2,6 +2,198 @@
   "schemaVersion": 2,
   "farming": [
     {
+      "id": "Rog-WoW Forever-1797441057",
+      "zones": [
+        {
+          "name": "Stranglethorn Vale",
+          "seconds": 1674,
+          "mobs": [
+            {
+              "name": "Kurzen Commando",
+              "kills": 6,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 3,
+                  "vendor": 150,
+                  "directCount": 3
+                },
+                {
+                  "itemID": 2592,
+                  "itemName": "Wool Cloth",
+                  "count": 3,
+                  "vendor": 33,
+                  "directCount": 3
+                },
+                {
+                  "itemID": 2751,
+                  "itemName": "Green Hills of Stranglethorn - Page 27",
+                  "count": 1,
+                  "vendor": 375,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Kurzen Elite",
+              "kills": 3,
+              "drops": [
+                {
+                  "itemID": 216616,
+                  "itemName": "Compound Cage Key",
+                  "count": 1,
+                  "vendor": 0,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 5431,
+                  "itemName": "Empty Hip Flask",
+                  "count": 1,
+                  "vendor": 155,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Kurzen Witch Doctor",
+              "kills": 3,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 2,
+                  "vendor": 150,
+                  "directCount": 2
+                },
+                {
+                  "itemID": 2745,
+                  "itemName": "Green Hills of Stranglethorn - Page 21",
+                  "count": 1,
+                  "vendor": 375,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 1707,
+                  "itemName": "Stormwind Brie",
+                  "count": 1,
+                  "vendor": 62,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 3814,
+                  "itemName": "Double Mail Shoulderpads",
+                  "count": 1,
+                  "vendor": 1891,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Kurzen Headshrinker",
+              "kills": 2,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 1,
+                  "vendor": 150,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Kurzen Jungle Fighter",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 2,
+                  "vendor": 150,
+                  "directCount": 2
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "key": "item:2772",
+          "itemID": 2772,
+          "itemName": "Iron Ore",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 9,
+          "fromObject": 9,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 150,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:2838",
+          "itemID": 2838,
+          "itemName": "Heavy Stone",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 5,
+          "fromObject": 5,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 60,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:3358",
+          "itemID": 3358,
+          "itemName": "Khadgar's Whisker",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 2,
+          "fromObject": 2,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 175,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:216617",
+          "itemID": 216617,
+          "itemName": "Kurzen Fighter's Uniform",
+          "quality": 1,
+          "classID": 12,
+          "subclassID": 0,
+          "category": "Oggetti quest",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 0,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        }
+      ]
+    },
+    {
       "id": "Rog-WoW Forever-1797433461",
       "zones": [
         {
@@ -6154,19 +6346,19 @@
       "class": "ROGUE",
       "classLocalized": "Rogue",
       "faction": "Alliance",
-      "sessionsCount": 18,
-      "totalDuration": 63056,
-      "totalGoldDelta": 288278,
-      "totalKills": 995,
-      "totalDrops": 515,
-      "questsAccepted": 37,
-      "questsCompleted": 33,
+      "sessionsCount": 19,
+      "totalDuration": 64731,
+      "totalGoldDelta": 290711,
+      "totalKills": 1010,
+      "totalDrops": 532,
+      "questsAccepted": 38,
+      "questsCompleted": 34,
       "dungeonsCount": 6,
       "levelMin": 33,
       "levelMax": 36,
       "firstSeen": 1797012234,
-      "lastSeen": 1797435825,
-      "goldPerHour": 16458
+      "lastSeen": 1797442732,
+      "goldPerHour": 16168
     },
     {
       "fullName": "Slock-WoW Forever",
@@ -6582,6 +6774,60 @@
       ]
     },
     {
+      "name": "Stranglethorn Vale",
+      "mapID": 1434,
+      "timeSpent": 2863,
+      "visits": 3,
+      "kills": 36,
+      "killsPerHour": 45.3,
+      "dropsCount": 38,
+      "sessionsCount": 3,
+      "subZones": [
+        "Bal'lal Ruins",
+        "Bloodsail Compound",
+        "Booty Bay",
+        "Janeiro's Point",
+        "Kurzen's Compound",
+        "Rebel Camp",
+        "Southern Savage Coast",
+        "The Salty Sailor",
+        "The Salty Sailor Tavern",
+        "The Savage Coast",
+        "The Stockpile",
+        "The Vile Reef"
+      ],
+      "characters": [
+        "Rog-WoW Forever",
+        "Slock-WoW Forever"
+      ],
+      "topMobs": [
+        {
+          "name": "Kurzen Jungle Fighter",
+          "kills": 16
+        },
+        {
+          "name": "Kurzen Commando",
+          "kills": 8
+        },
+        {
+          "name": "Kurzen Elite",
+          "kills": 3
+        },
+        {
+          "name": "Kurzen Witch Doctor",
+          "kills": 3
+        },
+        {
+          "name": "Kurzen Headshrinker",
+          "kills": 2
+        },
+        {
+          "name": "Kurzen Medicine Man",
+          "kills": 2
+        }
+      ]
+    },
+    {
       "name": "Razorfen Kraul",
       "mapID": null,
       "timeSpent": 2582,
@@ -6719,56 +6965,6 @@
         "Rog-WoW Forever"
       ],
       "topMobs": []
-    },
-    {
-      "name": "Stranglethorn Vale",
-      "mapID": 1434,
-      "timeSpent": 1189,
-      "visits": 2,
-      "kills": 21,
-      "killsPerHour": 63.6,
-      "dropsCount": 21,
-      "sessionsCount": 2,
-      "subZones": [
-        "Bal'lal Ruins",
-        "Bloodsail Compound",
-        "Booty Bay",
-        "Janeiro's Point",
-        "Kurzen's Compound",
-        "Rebel Camp",
-        "Southern Savage Coast",
-        "The Salty Sailor",
-        "The Salty Sailor Tavern",
-        "The Savage Coast",
-        "The Stockpile",
-        "The Vile Reef"
-      ],
-      "characters": [
-        "Rog-WoW Forever",
-        "Slock-WoW Forever"
-      ],
-      "topMobs": [
-        {
-          "name": "Kurzen Jungle Fighter",
-          "kills": 15
-        },
-        {
-          "name": "Kurzen Commando",
-          "kills": 2
-        },
-        {
-          "name": "Kurzen Medicine Man",
-          "kills": 2
-        },
-        {
-          "name": "Young Panther",
-          "kills": 1
-        },
-        {
-          "name": "Young Stranglethorn Tiger",
-          "kills": 1
-        }
-      ]
     },
     {
       "name": "Silverpine Forest",
@@ -7502,6 +7698,101 @@
       ]
     },
     {
+      "name": "Kurzen Jungle Fighter",
+      "npcID": 937,
+      "totalKills": 16,
+      "totalDrops": 19,
+      "sessionsCount": 2,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:251388",
+          "itemID": 251388,
+          "itemName": "Plans: Hard Gold Leggings",
+          "icon": null,
+          "quality": 2,
+          "count": 1,
+          "vendor": 950,
+          "dropRate": 6.3
+        },
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 7,
+          "vendor": 150,
+          "dropRate": 43.8
+        },
+        {
+          "key": "item:2592",
+          "itemID": 2592,
+          "itemName": "Wool Cloth",
+          "icon": "inv_fabric_wool_01",
+          "quality": 1,
+          "count": 6,
+          "vendor": 33,
+          "dropRate": 37.5
+        },
+        {
+          "key": "item:2744",
+          "itemID": 2744,
+          "itemName": "Green Hills of Stranglethorn - Page 20",
+          "icon": "inv_misc_note_06",
+          "quality": 1,
+          "count": 1,
+          "vendor": 375,
+          "dropRate": 6.3
+        },
+        {
+          "key": "item:2750",
+          "itemID": 2750,
+          "itemName": "Green Hills of Stranglethorn - Page 26",
+          "icon": "inv_misc_note_06",
+          "quality": 1,
+          "count": 1,
+          "vendor": 375,
+          "dropRate": 6.3
+        },
+        {
+          "key": "item:2728",
+          "itemID": 2728,
+          "itemName": "Green Hills of Stranglethorn - Page 4",
+          "icon": "inv_misc_note_06",
+          "quality": 1,
+          "count": 1,
+          "vendor": 375,
+          "dropRate": 6.3
+        },
+        {
+          "key": "item:3827",
+          "itemID": 3827,
+          "itemName": "Mana Potion",
+          "icon": "inv_potion_72",
+          "quality": 1,
+          "count": 1,
+          "vendor": 120,
+          "dropRate": 6.3
+        },
+        {
+          "key": "item:3811",
+          "itemID": 3811,
+          "itemName": "Double-Stitched Cloak",
+          "icon": "inv_misc_cape_02",
+          "quality": 0,
+          "count": 1,
+          "vendor": 1064,
+          "dropRate": 6.3
+        }
+      ]
+    },
+    {
       "name": "Quilguard Champion",
       "npcID": null,
       "totalKills": 16,
@@ -7627,101 +7918,6 @@
           "count": 1,
           "vendor": 1891,
           "dropRate": 6.3
-        }
-      ]
-    },
-    {
-      "name": "Kurzen Jungle Fighter",
-      "npcID": 937,
-      "totalKills": 15,
-      "totalDrops": 17,
-      "sessionsCount": 1,
-      "zones": [
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "drops": [
-        {
-          "key": "item:251388",
-          "itemID": 251388,
-          "itemName": "Plans: Hard Gold Leggings",
-          "icon": null,
-          "quality": 2,
-          "count": 1,
-          "vendor": 950,
-          "dropRate": 6.7
-        },
-        {
-          "key": "item:2592",
-          "itemID": 2592,
-          "itemName": "Wool Cloth",
-          "icon": "inv_fabric_wool_01",
-          "quality": 1,
-          "count": 6,
-          "vendor": 33,
-          "dropRate": 40
-        },
-        {
-          "key": "item:4306",
-          "itemID": 4306,
-          "itemName": "Silk Cloth",
-          "icon": "inv_fabric_silk_01",
-          "quality": 1,
-          "count": 5,
-          "vendor": 150,
-          "dropRate": 33.3
-        },
-        {
-          "key": "item:2744",
-          "itemID": 2744,
-          "itemName": "Green Hills of Stranglethorn - Page 20",
-          "icon": "inv_misc_note_06",
-          "quality": 1,
-          "count": 1,
-          "vendor": 375,
-          "dropRate": 6.7
-        },
-        {
-          "key": "item:2750",
-          "itemID": 2750,
-          "itemName": "Green Hills of Stranglethorn - Page 26",
-          "icon": "inv_misc_note_06",
-          "quality": 1,
-          "count": 1,
-          "vendor": 375,
-          "dropRate": 6.7
-        },
-        {
-          "key": "item:2728",
-          "itemID": 2728,
-          "itemName": "Green Hills of Stranglethorn - Page 4",
-          "icon": "inv_misc_note_06",
-          "quality": 1,
-          "count": 1,
-          "vendor": 375,
-          "dropRate": 6.7
-        },
-        {
-          "key": "item:3827",
-          "itemID": 3827,
-          "itemName": "Mana Potion",
-          "icon": "inv_potion_72",
-          "quality": 1,
-          "count": 1,
-          "vendor": 120,
-          "dropRate": 6.7
-        },
-        {
-          "key": "item:3811",
-          "itemID": 3811,
-          "itemName": "Double-Stitched Cloak",
-          "icon": "inv_misc_cape_02",
-          "quality": 0,
-          "count": 1,
-          "vendor": 1064,
-          "dropRate": 6.7
         }
       ]
     },
@@ -8449,6 +8645,51 @@
         "Rog-WoW Forever"
       ],
       "drops": []
+    },
+    {
+      "name": "Kurzen Commando",
+      "npcID": 938,
+      "totalKills": 8,
+      "totalDrops": 8,
+      "sessionsCount": 2,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 4,
+          "vendor": 150,
+          "dropRate": 50
+        },
+        {
+          "key": "item:2592",
+          "itemID": 2592,
+          "itemName": "Wool Cloth",
+          "icon": "inv_fabric_wool_01",
+          "quality": 1,
+          "count": 3,
+          "vendor": 33,
+          "dropRate": 37.5
+        },
+        {
+          "key": "item:2751",
+          "itemID": 2751,
+          "itemName": "Green Hills of Stranglethorn - Page 27",
+          "icon": "inv_misc_note_06",
+          "quality": 1,
+          "count": 1,
+          "vendor": 375,
+          "dropRate": 12.5
+        }
+      ]
     },
     {
       "name": "Mana Echo",
@@ -9840,6 +10081,96 @@
       ]
     },
     {
+      "name": "Kurzen Elite",
+      "npcID": 939,
+      "totalKills": 3,
+      "totalDrops": 2,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:216616",
+          "itemID": 216616,
+          "itemName": "Compound Cage Key",
+          "icon": "inv_misc_key_04",
+          "quality": 1,
+          "count": 1,
+          "vendor": 0,
+          "dropRate": 33.3
+        },
+        {
+          "key": "item:5431",
+          "itemID": 5431,
+          "itemName": "Empty Hip Flask",
+          "icon": "inv_drink_01",
+          "quality": 0,
+          "count": 1,
+          "vendor": 155,
+          "dropRate": 33.3
+        }
+      ]
+    },
+    {
+      "name": "Kurzen Witch Doctor",
+      "npcID": 942,
+      "totalKills": 3,
+      "totalDrops": 5,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 2,
+          "vendor": 150,
+          "dropRate": 66.7
+        },
+        {
+          "key": "item:2745",
+          "itemID": 2745,
+          "itemName": "Green Hills of Stranglethorn - Page 21",
+          "icon": "inv_misc_note_06",
+          "quality": 1,
+          "count": 1,
+          "vendor": 375,
+          "dropRate": 33.3
+        },
+        {
+          "key": "item:1707",
+          "itemID": 1707,
+          "itemName": "Stormwind Brie",
+          "icon": "inv_misc_food_38",
+          "quality": 1,
+          "count": 1,
+          "vendor": 62,
+          "dropRate": 33.3
+        },
+        {
+          "key": "item:3814",
+          "itemID": 3814,
+          "itemName": "Double Mail Shoulderpads",
+          "icon": "inv_shoulder_07",
+          "quality": 0,
+          "count": 1,
+          "vendor": 1891,
+          "dropRate": 33.3
+        }
+      ]
+    },
+    {
       "name": "Maddened Rotclaw",
       "npcID": 271334,
       "totalKills": 3,
@@ -10611,8 +10942,8 @@
       "drops": []
     },
     {
-      "name": "Kurzen Commando",
-      "npcID": 938,
+      "name": "Kurzen Headshrinker",
+      "npcID": 941,
       "totalKills": 2,
       "totalDrops": 1,
       "sessionsCount": 1,
@@ -14282,7 +14613,7 @@
       "quality": 2,
       "totalCount": 1,
       "vendor": 950,
-      "bestDropRate": 6.7,
+      "bestDropRate": 6.3,
       "sessionsCount": 1,
       "zones": [
         "Stranglethorn Vale"
@@ -14295,8 +14626,8 @@
           "mobName": "Kurzen Jungle Fighter",
           "npcID": 937,
           "count": 1,
-          "mobKills": 15,
-          "dropRate": 6.7
+          "mobKills": 16,
+          "dropRate": 6.3
         }
       ]
     },
@@ -14670,10 +15001,10 @@
       "itemName": "Silk Cloth",
       "icon": "inv_fabric_silk_01",
       "quality": 1,
-      "totalCount": 120,
+      "totalCount": 128,
       "vendor": 150,
       "bestDropRate": 300,
-      "sessionsCount": 7,
+      "sessionsCount": 8,
       "zones": [
         "Arathi Highlands",
         "City of Dalaran",
@@ -14716,6 +15047,13 @@
           "dropRate": 100
         },
         {
+          "mobName": "Kurzen Jungle Fighter",
+          "npcID": 937,
+          "count": 7,
+          "mobKills": 16,
+          "dropRate": 43.8
+        },
+        {
           "mobName": "Syndicate Conjuror",
           "npcID": 2590,
           "count": 7,
@@ -14735,13 +15073,6 @@
           "count": 6,
           "mobKills": 4,
           "dropRate": 150
-        },
-        {
-          "mobName": "Kurzen Jungle Fighter",
-          "npcID": 937,
-          "count": 5,
-          "mobKills": 15,
-          "dropRate": 33.3
         },
         {
           "mobName": "Syndicate Magus",
@@ -14770,6 +15101,13 @@
           "count": 4,
           "mobKills": 5,
           "dropRate": 80
+        },
+        {
+          "mobName": "Kurzen Commando",
+          "npcID": 938,
+          "count": 4,
+          "mobKills": 8,
+          "dropRate": 50
         },
         {
           "mobName": "Witherbark Witch Doctor",
@@ -14856,6 +15194,13 @@
           "dropRate": 200
         },
         {
+          "mobName": "Kurzen Witch Doctor",
+          "npcID": 942,
+          "count": 2,
+          "mobKills": 3,
+          "dropRate": 66.7
+        },
+        {
           "mobName": "Scarlet Disciple",
           "npcID": 4285,
           "count": 2,
@@ -14898,8 +15243,8 @@
           "dropRate": 50
         },
         {
-          "mobName": "Kurzen Commando",
-          "npcID": 938,
+          "mobName": "Kurzen Headshrinker",
+          "npcID": 941,
           "count": 1,
           "mobKills": 2,
           "dropRate": 50
@@ -14912,10 +15257,10 @@
       "itemName": "Wool Cloth",
       "icon": "inv_fabric_wool_01",
       "quality": 1,
-      "totalCount": 33,
+      "totalCount": 36,
       "vendor": 33,
       "bestDropRate": 300,
-      "sessionsCount": 6,
+      "sessionsCount": 7,
       "zones": [
         "Arathi Highlands",
         "Razorfen Kraul",
@@ -14933,8 +15278,8 @@
           "mobName": "Kurzen Jungle Fighter",
           "npcID": 937,
           "count": 6,
-          "mobKills": 15,
-          "dropRate": 40
+          "mobKills": 16,
+          "dropRate": 37.5
         },
         {
           "mobName": "Creatura #4287",
@@ -14956,6 +15301,13 @@
           "count": 3,
           "mobKills": 1,
           "dropRate": 300
+        },
+        {
+          "mobName": "Kurzen Commando",
+          "npcID": 938,
+          "count": 3,
+          "mobKills": 8,
+          "dropRate": 37.5
         },
         {
           "mobName": "Witherbark Headhunter",
@@ -15305,6 +15657,61 @@
       ]
     },
     {
+      "key": "item:1707",
+      "itemID": 1707,
+      "itemName": "Stormwind Brie",
+      "icon": "inv_misc_food_38",
+      "quality": 1,
+      "totalCount": 6,
+      "vendor": 62,
+      "bestDropRate": 100,
+      "sessionsCount": 2,
+      "zones": [
+        "Scarlet Monastery",
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4287",
+          "npcID": 4287,
+          "count": 2,
+          "mobKills": 7,
+          "dropRate": 28.6
+        },
+        {
+          "mobName": "Creatura #3975",
+          "npcID": 3975,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        },
+        {
+          "mobName": "Creatura #4299",
+          "npcID": 4299,
+          "count": 1,
+          "mobKills": 4,
+          "dropRate": 25
+        },
+        {
+          "mobName": "Creatura #6575",
+          "npcID": 6575,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
+        },
+        {
+          "mobName": "Kurzen Witch Doctor",
+          "npcID": 942,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
+        }
+      ]
+    },
+    {
       "key": "item:4338",
       "itemID": 4338,
       "itemName": "Mageweave Cloth",
@@ -15408,53 +15815,6 @@
           "count": 1,
           "mobKills": 2,
           "dropRate": 50
-        }
-      ]
-    },
-    {
-      "key": "item:1707",
-      "itemID": 1707,
-      "itemName": "Stormwind Brie",
-      "icon": "inv_misc_food_38",
-      "quality": 1,
-      "totalCount": 5,
-      "vendor": 62,
-      "bestDropRate": 100,
-      "sessionsCount": 1,
-      "zones": [
-        "Scarlet Monastery"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Creatura #4287",
-          "npcID": 4287,
-          "count": 2,
-          "mobKills": 7,
-          "dropRate": 28.6
-        },
-        {
-          "mobName": "Creatura #3975",
-          "npcID": 3975,
-          "count": 1,
-          "mobKills": 1,
-          "dropRate": 100
-        },
-        {
-          "mobName": "Creatura #4299",
-          "npcID": 4299,
-          "count": 1,
-          "mobKills": 4,
-          "dropRate": 25
-        },
-        {
-          "mobName": "Creatura #6575",
-          "npcID": 6575,
-          "count": 1,
-          "mobKills": 3,
-          "dropRate": 33.3
         }
       ]
     },
@@ -15723,8 +16083,8 @@
           "mobName": "Kurzen Jungle Fighter",
           "npcID": 937,
           "count": 1,
-          "mobKills": 15,
-          "dropRate": 6.7
+          "mobKills": 16,
+          "dropRate": 6.3
         }
       ]
     },
@@ -15979,6 +16339,32 @@
       ]
     },
     {
+      "key": "item:216616",
+      "itemID": 216616,
+      "itemName": "Compound Cage Key",
+      "icon": "inv_misc_key_04",
+      "quality": 1,
+      "totalCount": 1,
+      "vendor": 0,
+      "bestDropRate": 33.3,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Kurzen Elite",
+          "npcID": 939,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
+        }
+      ]
+    },
+    {
       "key": "item:215376",
       "itemID": 215376,
       "itemName": "Crusader's Mace",
@@ -16142,7 +16528,7 @@
       "quality": 1,
       "totalCount": 1,
       "vendor": 375,
-      "bestDropRate": 6.7,
+      "bestDropRate": 6.3,
       "sessionsCount": 1,
       "zones": [
         "Stranglethorn Vale"
@@ -16155,8 +16541,34 @@
           "mobName": "Kurzen Jungle Fighter",
           "npcID": 937,
           "count": 1,
-          "mobKills": 15,
-          "dropRate": 6.7
+          "mobKills": 16,
+          "dropRate": 6.3
+        }
+      ]
+    },
+    {
+      "key": "item:2745",
+      "itemID": 2745,
+      "itemName": "Green Hills of Stranglethorn - Page 21",
+      "icon": "inv_misc_note_06",
+      "quality": 1,
+      "totalCount": 1,
+      "vendor": 375,
+      "bestDropRate": 33.3,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Kurzen Witch Doctor",
+          "npcID": 942,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
         }
       ]
     },
@@ -16168,7 +16580,7 @@
       "quality": 1,
       "totalCount": 1,
       "vendor": 375,
-      "bestDropRate": 6.7,
+      "bestDropRate": 6.3,
       "sessionsCount": 1,
       "zones": [
         "Stranglethorn Vale"
@@ -16181,8 +16593,34 @@
           "mobName": "Kurzen Jungle Fighter",
           "npcID": 937,
           "count": 1,
-          "mobKills": 15,
-          "dropRate": 6.7
+          "mobKills": 16,
+          "dropRate": 6.3
+        }
+      ]
+    },
+    {
+      "key": "item:2751",
+      "itemID": 2751,
+      "itemName": "Green Hills of Stranglethorn - Page 27",
+      "icon": "inv_misc_note_06",
+      "quality": 1,
+      "totalCount": 1,
+      "vendor": 375,
+      "bestDropRate": 12.5,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Kurzen Commando",
+          "npcID": 938,
+          "count": 1,
+          "mobKills": 8,
+          "dropRate": 12.5
         }
       ]
     },
@@ -16194,7 +16632,7 @@
       "quality": 1,
       "totalCount": 1,
       "vendor": 375,
-      "bestDropRate": 6.7,
+      "bestDropRate": 6.3,
       "sessionsCount": 1,
       "zones": [
         "Stranglethorn Vale"
@@ -16207,8 +16645,8 @@
           "mobName": "Kurzen Jungle Fighter",
           "npcID": 937,
           "count": 1,
-          "mobKills": 15,
-          "dropRate": 6.7
+          "mobKills": 16,
+          "dropRate": 6.3
         }
       ]
     },
@@ -17112,6 +17550,47 @@
       ]
     },
     {
+      "key": "item:3814",
+      "itemID": 3814,
+      "itemName": "Double Mail Shoulderpads",
+      "icon": "inv_shoulder_07",
+      "quality": 0,
+      "totalCount": 3,
+      "vendor": 1891,
+      "bestDropRate": 100,
+      "sessionsCount": 3,
+      "zones": [
+        "Arathi Highlands",
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Kurzen Witch Doctor",
+          "npcID": 942,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
+        },
+        {
+          "mobName": "Marez Cowl",
+          "npcID": 2783,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        },
+        {
+          "mobName": "Witherbark Headhunter",
+          "npcID": 2556,
+          "count": 1,
+          "mobKills": 16,
+          "dropRate": 6.3
+        }
+      ]
+    },
+    {
       "key": "item:6438",
       "itemID": 6438,
       "itemName": "Dull Elemental Bracer",
@@ -17274,39 +17753,6 @@
           "count": 1,
           "mobKills": 2,
           "dropRate": 50
-        }
-      ]
-    },
-    {
-      "key": "item:3814",
-      "itemID": 3814,
-      "itemName": "Double Mail Shoulderpads",
-      "icon": "inv_shoulder_07",
-      "quality": 0,
-      "totalCount": 2,
-      "vendor": 1891,
-      "bestDropRate": 100,
-      "sessionsCount": 2,
-      "zones": [
-        "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Marez Cowl",
-          "npcID": 2783,
-          "count": 1,
-          "mobKills": 1,
-          "dropRate": 100
-        },
-        {
-          "mobName": "Witherbark Headhunter",
-          "npcID": 2556,
-          "count": 1,
-          "mobKills": 16,
-          "dropRate": 6.3
         }
       ]
     },
@@ -17677,7 +18123,7 @@
       "quality": 0,
       "totalCount": 1,
       "vendor": 1064,
-      "bestDropRate": 6.7,
+      "bestDropRate": 6.3,
       "sessionsCount": 1,
       "zones": [
         "Stranglethorn Vale"
@@ -17690,8 +18136,34 @@
           "mobName": "Kurzen Jungle Fighter",
           "npcID": 937,
           "count": 1,
-          "mobKills": 15,
-          "dropRate": 6.7
+          "mobKills": 16,
+          "dropRate": 6.3
+        }
+      ]
+    },
+    {
+      "key": "item:5431",
+      "itemID": 5431,
+      "itemName": "Empty Hip Flask",
+      "icon": "inv_drink_01",
+      "quality": 0,
+      "totalCount": 1,
+      "vendor": 155,
+      "bestDropRate": 33.3,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Kurzen Elite",
+          "npcID": 939,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
         }
       ]
     },
@@ -18139,6 +18611,32 @@
     }
   ],
   "quests": [
+    {
+      "questID": 97048,
+      "title": "Returning to Port",
+      "zone": "Stranglethorn Vale",
+      "status": "accepted",
+      "timestamp": 1797442673,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797441057"
+    },
+    {
+      "questID": 97047,
+      "title": "The Cook in the Cage",
+      "zone": "Stranglethorn Vale",
+      "status": "completed",
+      "timestamp": 1797442671,
+      "xpReward": 2850,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797441057"
+    },
     {
       "questID": 97047,
       "title": "The Cook in the Cage",
@@ -19284,12 +19782,12 @@
         "Rog-WoW Forever"
       ],
       "rankStart": 102,
-      "rankEnd": 153,
+      "rankEnd": 156,
       "max": 225,
-      "delta": 51,
-      "sessionsCount": 15,
+      "delta": 54,
+      "sessionsCount": 16,
       "firstSeen": 1797154898,
-      "lastSeen": 1797435825
+      "lastSeen": 1797442732
     },
     {
       "key": "Rog-WoW Forever|skill:182",
@@ -19301,12 +19799,12 @@
         "Rog-WoW Forever"
       ],
       "rankStart": 178,
-      "rankEnd": 217,
+      "rankEnd": 218,
       "max": 300,
-      "delta": 39,
-      "sessionsCount": 15,
+      "delta": 40,
+      "sessionsCount": 16,
       "firstSeen": 1797154898,
-      "lastSeen": 1797435825
+      "lastSeen": 1797442732
     },
     {
       "key": "Rog-WoW Forever|skill:185",
@@ -19321,9 +19819,9 @@
       "rankEnd": 27,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 15,
+      "sessionsCount": 16,
       "firstSeen": 1797154898,
-      "lastSeen": 1797435825
+      "lastSeen": 1797442732
     },
     {
       "key": "Rog-WoW Forever|skill:129",
@@ -19338,9 +19836,9 @@
       "rankEnd": 150,
       "max": 225,
       "delta": 0,
-      "sessionsCount": 15,
+      "sessionsCount": 16,
       "firstSeen": 1797154898,
-      "lastSeen": 1797435825
+      "lastSeen": 1797442732
     },
     {
       "key": "Rog-WoW Forever|skill:356",
@@ -19355,9 +19853,9 @@
       "rankEnd": 1,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 15,
+      "sessionsCount": 16,
       "firstSeen": 1797154898,
-      "lastSeen": 1797435825
+      "lastSeen": 1797442732
     },
     {
       "key": "Slock-WoW Forever|skill:185",
@@ -19420,13 +19918,13 @@
       "classID": 7,
       "subclassID": 5,
       "category": "Stoffe",
-      "totalCount": 120,
+      "totalCount": 128,
       "fromObject": 0,
-      "fromCreature": 120,
+      "fromCreature": 128,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 150,
-      "sessionsCount": 7,
+      "sessionsCount": 8,
       "zones": [
         "Arathi Highlands",
         "City of Dalaran",
@@ -19467,26 +19965,25 @@
       ]
     },
     {
-      "key": "item:2838",
-      "itemID": 2838,
-      "itemName": "Heavy Stone",
+      "key": "item:2772",
+      "itemID": 2772,
+      "itemName": "Iron Ore",
       "quality": 1,
       "classID": 7,
       "subclassID": 7,
       "category": "Minerali",
-      "totalCount": 72,
-      "fromObject": 72,
+      "totalCount": 80,
+      "fromObject": 80,
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 60,
-      "sessionsCount": 6,
+      "vendor": 150,
+      "sessionsCount": 7,
       "zones": [
         "Alterac Mountains",
         "Arathi Highlands",
         "Dustwallow Marsh",
         "Razorfen Kraul",
-        "Scarlet Monastery",
         "Stranglethorn Vale",
         "Thousand Needles"
       ],
@@ -19495,25 +19992,26 @@
       ]
     },
     {
-      "key": "item:2772",
-      "itemID": 2772,
-      "itemName": "Iron Ore",
+      "key": "item:2838",
+      "itemID": 2838,
+      "itemName": "Heavy Stone",
       "quality": 1,
       "classID": 7,
       "subclassID": 7,
       "category": "Minerali",
-      "totalCount": 71,
-      "fromObject": 71,
+      "totalCount": 77,
+      "fromObject": 77,
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 150,
-      "sessionsCount": 6,
+      "vendor": 60,
+      "sessionsCount": 7,
       "zones": [
         "Alterac Mountains",
         "Arathi Highlands",
         "Dustwallow Marsh",
         "Razorfen Kraul",
+        "Scarlet Monastery",
         "Stranglethorn Vale",
         "Thousand Needles"
       ],
@@ -19555,13 +20053,13 @@
       "classID": 7,
       "subclassID": 5,
       "category": "Stoffe",
-      "totalCount": 33,
+      "totalCount": 36,
       "fromObject": 0,
-      "fromCreature": 33,
+      "fromCreature": 36,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 33,
-      "sessionsCount": 6,
+      "sessionsCount": 7,
       "zones": [
         "Arathi Highlands",
         "Razorfen Kraul",
@@ -19598,6 +20096,29 @@
       ]
     },
     {
+      "key": "item:3358",
+      "itemID": 3358,
+      "itemName": "Khadgar's Whisker",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 25,
+      "fromObject": 25,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 175,
+      "sessionsCount": 6,
+      "zones": [
+        "Arathi Highlands",
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:3355",
       "itemID": 3355,
       "itemName": "Wild Steelbloom",
@@ -19616,29 +20137,6 @@
         "Arathi Highlands",
         "Thousand Needles",
         "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:3358",
-      "itemID": 3358,
-      "itemName": "Khadgar's Whisker",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 9,
-      "category": "Erbe",
-      "totalCount": 23,
-      "fromObject": 23,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 175,
-      "sessionsCount": 5,
-      "zones": [
-        "Arathi Highlands",
-        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -19969,6 +20467,30 @@
       ]
     },
     {
+      "key": "item:1707",
+      "itemID": 1707,
+      "itemName": "Stormwind Brie",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 5,
+      "category": "Consumabili",
+      "totalCount": 9,
+      "fromObject": 3,
+      "fromCreature": 6,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 62,
+      "sessionsCount": 4,
+      "zones": [
+        "Arathi Highlands",
+        "Scarlet Monastery",
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:5113",
       "itemID": 5113,
       "itemName": "Mark of the Syndicate",
@@ -20007,29 +20529,6 @@
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:1707",
-      "itemID": 1707,
-      "itemName": "Stormwind Brie",
-      "quality": 1,
-      "classID": 0,
-      "subclassID": 5,
-      "category": "Consumabili",
-      "totalCount": 8,
-      "fromObject": 3,
-      "fromCreature": 5,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 62,
-      "sessionsCount": 3,
-      "zones": [
-        "Arathi Highlands",
-        "Scarlet Monastery"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -20690,6 +21189,29 @@
       ]
     },
     {
+      "key": "item:3814",
+      "itemID": 3814,
+      "itemName": "Double Mail Shoulderpads",
+      "quality": 0,
+      "classID": 4,
+      "subclassID": 3,
+      "category": "Armature",
+      "totalCount": 3,
+      "fromObject": 0,
+      "fromCreature": 3,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1891,
+      "sessionsCount": 3,
+      "zones": [
+        "Arathi Highlands",
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:6438",
       "itemID": 6438,
       "itemName": "Dull Elemental Bracer",
@@ -20909,28 +21431,6 @@
       "zones": [
         "City of Dalaran",
         "Razorfen Kraul"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:3814",
-      "itemID": 3814,
-      "itemName": "Double Mail Shoulderpads",
-      "quality": 0,
-      "classID": 4,
-      "subclassID": 3,
-      "category": "Armature",
-      "totalCount": 2,
-      "fromObject": 0,
-      "fromCreature": 2,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 1891,
-      "sessionsCount": 2,
-      "zones": [
-        "Arathi Highlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -21731,6 +22231,28 @@
       ]
     },
     {
+      "key": "item:216616",
+      "itemID": 216616,
+      "itemName": "Compound Cage Key",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:9851",
       "itemID": 9851,
       "itemName": "Conjurer's Breeches of Spirit",
@@ -22149,6 +22671,28 @@
       ]
     },
     {
+      "key": "item:5431",
+      "itemID": 5431,
+      "itemName": "Empty Hip Flask",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 155,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:273034",
       "itemID": 273034,
       "itemName": "Ephemeral Grips",
@@ -22435,9 +22979,53 @@
       ]
     },
     {
+      "key": "item:2745",
+      "itemID": 2745,
+      "itemName": "Green Hills of Stranglethorn - Page 21",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 375,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:2750",
       "itemID": 2750,
       "itemName": "Green Hills of Stranglethorn - Page 26",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 375,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2751",
+      "itemID": 2751,
+      "itemName": "Green Hills of Stranglethorn - Page 27",
       "quality": 1,
       "classID": 12,
       "subclassID": 0,
@@ -22737,6 +23325,28 @@
       "sessionsCount": 1,
       "zones": [
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:216617",
+      "itemID": 216617,
+      "itemName": "Kurzen Fighter's Uniform",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"

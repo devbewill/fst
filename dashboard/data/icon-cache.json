@@ -29,7 +29,9 @@
   "2592": "inv_fabric_wool_01",
   "2728": "inv_misc_note_06",
   "2744": "inv_misc_note_06",
+  "2745": "inv_misc_note_06",
   "2750": "inv_misc_note_06",
+  "2751": "inv_misc_note_06",
   "2771": "inv_ore_tin_01",
   "2816": "inv_mace_07",
   "2836": "inv_stone_09",
@@ -86,6 +88,7 @@
   "5113": "inv_jewelry_talisman_05",
   "5136": "inv_misc_pelt_bear_ruin_05",
   "5137": "inv_misc_eye_01",
+  "5431": "inv_drink_01",
   "5468": "inv_misc_fish_04",
   "5524": "inv_misc_shell_02",
   "5635": "inv_misc_monsterclaw_03",
@@ -152,5 +155,6 @@
   "213544": "inv_scroll_11",
   "215374": "inv_sword_20",
   "215376": "inv_mace_03",
-  "216483": "inv_hammer_20"
+  "216483": "inv_hammer_20",
+  "216616": "inv_misc_key_04"
 }
