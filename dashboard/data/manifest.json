@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T18:38:26.200Z",
-  "contentHash": "cc0eaa58d5a7c1a9",
+  "updatedAt": "2026-12-16T22:16:29.938Z",
+  "contentHash": "b30d5f49c3982679",
   "totals": {
-    "sessions": 21,
+    "sessions": 22,
     "characters": 2,
-    "duration": 66525,
-    "goldDelta": 291514,
-    "goldPerHour": 15775,
+    "duration": 72217,
+    "goldDelta": 386929,
+    "goldPerHour": 19288,
     "zones": 28,
-    "mobs": 225,
-    "items": 181,
-    "kills": 1021,
-    "drops": 542,
-    "questsAccepted": 38,
-    "questsCompleted": 34,
+    "mobs": 234,
+    "items": 190,
+    "kills": 1064,
+    "drops": 578,
+    "questsAccepted": 52,
+    "questsCompleted": 40,
     "dungeons": 6
   },
   "characters": [
@@ -22,6 +22,41 @@
     "Slock-WoW Forever"
   ],
   "sessions": [
+    {
+      "id": "Rog-WoW Forever-1797453691",
+      "file": "Rog-WoW_Forever-1797453691.json",
+      "isLive": false,
+      "character": {
+        "name": "Rog",
+        "realm": "WoW Forever",
+        "fullName": "Rog-WoW Forever",
+        "class": "ROGUE",
+        "classLocalized": "Rogue",
+        "levelStart": 36,
+        "levelEnd": 36,
+        "faction": "Alliance"
+      },
+      "startTime": 1797453691,
+      "endTime": 1797459383,
+      "duration": 5692,
+      "goldStart": 911678,
+      "goldEnd": 1007093,
+      "moneyIn": 98415,
+      "moneyOut": 3000,
+      "goldDelta": 95415,
+      "goldPerHour": 60347,
+      "currentZone": "Stranglethorn Vale",
+      "zonesOrder": [
+        "Stranglethorn Vale"
+      ],
+      "totals": {
+        "kills": 43,
+        "drops": 36,
+        "questsAccepted": 14,
+        "questsCompleted": 6,
+        "dungeons": 0
+      }
+    },
     {
       "id": "Rog-WoW Forever-1797445517",
       "file": "Rog-WoW_Forever-1797445517.json",
