@@ -1,0 +1,803 @@
+{
+  "id": "Rog-WoW Forever-1797433461",
+  "file": "Rog-WoW_Forever-1797433461.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-WoW Forever",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 36,
+    "levelEnd": 36,
+    "faction": "Alliance"
+  },
+  "startTime": 1797433461,
+  "endTime": 1797435825,
+  "lastUpdateTime": 1797435825,
+  "duration": 2364,
+  "goldStart": 905312,
+  "goldEnd": 907830,
+  "moneyIn": 5944,
+  "moneyOut": 3426,
+  "goldDelta": 2518,
+  "goldPerHour": 3835,
+  "currentZone": "Stranglethorn Vale",
+  "zonesOrder": [
+    "Ironforge",
+    "Deeprun Tram",
+    "Stormwind City",
+    "Elwynn Forest",
+    "Duskwood",
+    "Scarlet Raven Tavern",
+    "Stranglethorn Vale"
+  ],
+  "zones": {
+    "Ironforge": {
+      "name": "Ironforge",
+      "mapID": 1455,
+      "subZones": [
+        "Ironforge",
+        "The Military Ward",
+        "Tinker Town"
+      ],
+      "visits": 1,
+      "timeSpent": 182,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Deeprun Tram": {
+      "name": "Deeprun Tram",
+      "mapID": null,
+      "subZones": [],
+      "visits": 1,
+      "timeSpent": 224,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Stormwind City": {
+      "name": "Stormwind City",
+      "mapID": 1453,
+      "subZones": [
+        "Cathedral Square",
+        "Dwarven District",
+        "Old Town",
+        "The Canals",
+        "The Park",
+        "Trade District",
+        "Valley of Heroes"
+      ],
+      "visits": 1,
+      "timeSpent": 536,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Elwynn Forest": {
+      "name": "Elwynn Forest",
+      "mapID": 1429,
+      "subZones": [
+        "Fargodeep Mine"
+      ],
+      "visits": 1,
+      "timeSpent": 40,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Duskwood": {
+      "name": "Duskwood",
+      "mapID": 1431,
+      "subZones": [
+        "Brightwood Grove",
+        "Darkshire",
+        "Raven Hill Cemetery",
+        "The Yorgen Farmstead"
+      ],
+      "visits": 2,
+      "timeSpent": 449,
+      "killsTotal": 1,
+      "mobs": [
+        {
+          "name": "Defias Night Runner",
+          "npcID": 215,
+          "kills": 1,
+          "drops": [
+            {
+              "itemID": 422,
+              "itemName": "Dwarven Mild",
+              "icon": "inv_misc_food_07",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 25
+            },
+            {
+              "itemID": 1798,
+              "itemName": "Rawhide Cloak",
+              "icon": "inv_misc_cape_07",
+              "quality": 0,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 279
+            }
+          ]
+        }
+      ]
+    },
+    "Scarlet Raven Tavern": {
+      "name": "Scarlet Raven Tavern",
+      "mapID": 1431,
+      "subZones": [],
+      "visits": 1,
+      "timeSpent": 5,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Stranglethorn Vale": {
+      "name": "Stranglethorn Vale",
+      "mapID": 1434,
+      "subZones": [
+        "Kurzen's Compound",
+        "Rebel Camp",
+        "The Stockpile"
+      ],
+      "visits": 1,
+      "timeSpent": 926,
+      "killsTotal": 21,
+      "mobs": [
+        {
+          "name": "Kurzen Jungle Fighter",
+          "npcID": 937,
+          "kills": 15,
+          "drops": [
+            {
+              "itemID": 251388,
+              "itemName": "Plans: Hard Gold Leggings",
+              "icon": null,
+              "quality": 2,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 950
+            },
+            {
+              "itemID": 2592,
+              "itemName": "Wool Cloth",
+              "icon": "inv_fabric_wool_01",
+              "quality": 1,
+              "count": 6,
+              "directCount": 6,
+              "vendor": 33
+            },
+            {
+              "itemID": 4306,
+              "itemName": "Silk Cloth",
+              "icon": "inv_fabric_silk_01",
+              "quality": 1,
+              "count": 5,
+              "directCount": 5,
+              "vendor": 150
+            },
+            {
+              "itemID": 2744,
+              "itemName": "Green Hills of Stranglethorn - Page 20",
+              "icon": "inv_misc_note_06",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 375
+            },
+            {
+              "itemID": 2750,
+              "itemName": "Green Hills of Stranglethorn - Page 26",
+              "icon": "inv_misc_note_06",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 375
+            },
+            {
+              "itemID": 2728,
+              "itemName": "Green Hills of Stranglethorn - Page 4",
+              "icon": "inv_misc_note_06",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 375
+            },
+            {
+              "itemID": 3827,
+              "itemName": "Mana Potion",
+              "icon": "inv_potion_72",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 120
+            },
+            {
+              "itemID": 3811,
+              "itemName": "Double-Stitched Cloak",
+              "icon": "inv_misc_cape_02",
+              "quality": 0,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 1064
+            }
+          ]
+        },
+        {
+          "name": "Kurzen Commando",
+          "npcID": 938,
+          "kills": 2,
+          "drops": [
+            {
+              "itemID": 4306,
+              "itemName": "Silk Cloth",
+              "icon": "inv_fabric_silk_01",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 150
+            }
+          ]
+        },
+        {
+          "name": "Kurzen Medicine Man",
+          "npcID": 940,
+          "kills": 2,
+          "drops": [
+            {
+              "itemID": 3818,
+              "itemName": "Fadeleaf",
+              "icon": "inv_misc_herb_12",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 125
+            }
+          ]
+        },
+        {
+          "name": "Young Panther",
+          "npcID": 683,
+          "kills": 1,
+          "drops": []
+        },
+        {
+          "name": "Young Stranglethorn Tiger",
+          "npcID": 681,
+          "kills": 1,
+          "drops": [
+            {
+              "itemID": 12202,
+              "itemName": "Tiger Meat",
+              "icon": "inv_misc_food_14",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 87
+            },
+            {
+              "itemID": 1687,
+              "itemName": "Retractable Claw",
+              "icon": "inv_misc_monsterclaw_03",
+              "quality": 0,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 243
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "quests": {
+    "accepted": [
+      {
+        "questID": 79624,
+        "title": "Anyone Can Cook",
+        "zone": "Deeprun Tram",
+        "timestamp": 1797433708
+      },
+      {
+        "questID": 204,
+        "title": "Bad Medicine",
+        "zone": "Stranglethorn Vale",
+        "timestamp": 1797434995
+      },
+      {
+        "questID": 210,
+        "title": "Krazek's Cookery",
+        "zone": "Stranglethorn Vale",
+        "timestamp": 1797435237
+      },
+      {
+        "questID": 203,
+        "title": "The Second Rebellion",
+        "zone": "Stranglethorn Vale",
+        "timestamp": 1797435263
+      },
+      {
+        "questID": 93443,
+        "title": "Lost Shipping Crate",
+        "zone": "Stranglethorn Vale",
+        "timestamp": 1797435274
+      },
+      {
+        "questID": 97047,
+        "title": "The Cook in the Cage",
+        "zone": "Stranglethorn Vale",
+        "timestamp": 1797435437
+      }
+    ],
+    "completed": [
+      {
+        "questID": 98156,
+        "title": "Packaged Pristine Pelts",
+        "zone": "Stormwind City",
+        "timestamp": 1797433997,
+        "xpReward": 1400,
+        "moneyReward": 1300
+      },
+      {
+        "questID": 204,
+        "title": "Bad Medicine",
+        "zone": "Stranglethorn Vale",
+        "timestamp": 1797435222,
+        "xpReward": 2700,
+        "moneyReward": 0
+      }
+    ]
+  },
+  "dungeons": [],
+  "skills": [
+    {
+      "key": "skill:185",
+      "name": "Cooking",
+      "id": 185,
+      "rankStart": 27,
+      "rankEnd": 27,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:129",
+      "name": "First Aid",
+      "id": 129,
+      "rankStart": 150,
+      "rankEnd": 150,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:356",
+      "name": "Fishing",
+      "id": 356,
+      "rankStart": 1,
+      "rankEnd": 1,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:182",
+      "name": "Herbalism",
+      "id": 182,
+      "rankStart": 216,
+      "rankEnd": 217,
+      "delta": 1,
+      "max": 300
+    },
+    {
+      "key": "skill:186",
+      "name": "Mining",
+      "id": 186,
+      "rankStart": 151,
+      "rankEnd": 153,
+      "delta": 2,
+      "max": 225
+    }
+  ],
+  "gathering": [
+    {
+      "key": "item:4306",
+      "itemID": 4306,
+      "itemName": "Silk Cloth",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 5,
+      "category": "Stoffe",
+      "count": 6,
+      "fromObject": 0,
+      "fromCreature": 6,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:2592",
+      "itemID": 2592,
+      "itemName": "Wool Cloth",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 5,
+      "category": "Stoffe",
+      "count": 6,
+      "fromObject": 0,
+      "fromCreature": 6,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 33,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:2770",
+      "itemID": 2770,
+      "itemName": "Copper Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 5,
+      "zones": [
+        "Duskwood"
+      ]
+    },
+    {
+      "key": "item:2772",
+      "itemID": 2772,
+      "itemName": "Iron Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:2771",
+      "itemID": 2771,
+      "itemName": "Tin Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 25,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:785",
+      "itemID": 785,
+      "itemName": "Mageroyal",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 2,
+      "fromObject": 2,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 20,
+      "zones": [
+        "Duskwood"
+      ]
+    },
+    {
+      "key": "item:2835",
+      "itemID": 2835,
+      "itemName": "Rough Stone",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 2,
+      "fromObject": 2,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 2,
+      "zones": [
+        "Duskwood"
+      ]
+    },
+    {
+      "key": "item:2836",
+      "itemID": 2836,
+      "itemName": "Coarse Stone",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 15,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:3811",
+      "itemID": 3811,
+      "itemName": "Double-Stitched Cloak",
+      "quality": 0,
+      "classID": 4,
+      "subclassID": 1,
+      "category": "Armature",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1064,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:422",
+      "itemID": 422,
+      "itemName": "Dwarven Mild",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 5,
+      "category": "Consumabili",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 25,
+      "zones": [
+        "Duskwood"
+      ]
+    },
+    {
+      "key": "item:3818",
+      "itemID": 3818,
+      "itemName": "Fadeleaf",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 125,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:2744",
+      "itemID": 2744,
+      "itemName": "Green Hills of Stranglethorn - Page 20",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 375,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:2750",
+      "itemID": 2750,
+      "itemName": "Green Hills of Stranglethorn - Page 26",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 375,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:2728",
+      "itemID": 2728,
+      "itemName": "Green Hills of Stranglethorn - Page 4",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 375,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:2838",
+      "itemID": 2838,
+      "itemName": "Heavy Stone",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 60,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:3358",
+      "itemID": 3358,
+      "itemName": "Khadgar's Whisker",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 175,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:3827",
+      "itemID": 3827,
+      "itemName": "Mana Potion",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 1,
+      "category": "Consumabili",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 120,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:251388",
+      "itemID": 251388,
+      "itemName": "Plans: Hard Gold Leggings",
+      "quality": 2,
+      "classID": 9,
+      "subclassID": 4,
+      "category": "Ricette",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 950,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:1798",
+      "itemID": 1798,
+      "itemName": "Rawhide Cloak",
+      "quality": 0,
+      "classID": 4,
+      "subclassID": 1,
+      "category": "Armature",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 279,
+      "zones": [
+        "Duskwood"
+      ]
+    },
+    {
+      "key": "item:1687",
+      "itemID": 1687,
+      "itemName": "Retractable Claw",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 243,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:12202",
+      "itemID": 12202,
+      "itemName": "Tiger Meat",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 87,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:2634",
+      "itemID": 2634,
+      "itemName": "Venom Fern Extract",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "count": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    }
+  ],
+  "totals": {
+    "kills": 22,
+    "drops": 23,
+    "questsAccepted": 6,
+    "questsCompleted": 2,
+    "dungeons": 0
+  }
+}

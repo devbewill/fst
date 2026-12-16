@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T15:04:00.291Z",
-  "contentHash": "792ebaaf09efe484",
+  "updatedAt": "2026-12-16T15:43:50.728Z",
+  "contentHash": "90c035faa92986db",
   "totals": {
-    "sessions": 18,
+    "sessions": 19,
     "characters": 2,
-    "duration": 61702,
-    "goldDelta": 285148,
-    "goldPerHour": 16637,
-    "zones": 26,
-    "mobs": 209,
-    "items": 162,
-    "kills": 973,
-    "drops": 492,
-    "questsAccepted": 31,
-    "questsCompleted": 31,
+    "duration": 64066,
+    "goldDelta": 287666,
+    "goldPerHour": 16165,
+    "zones": 28,
+    "mobs": 215,
+    "items": 172,
+    "kills": 995,
+    "drops": 515,
+    "questsAccepted": 37,
+    "questsCompleted": 33,
     "dungeons": 6
   },
   "characters": [
@@ -22,6 +22,47 @@
     "Slock-WoW Forever"
   ],
   "sessions": [
+    {
+      "id": "Rog-WoW Forever-1797433461",
+      "file": "Rog-WoW_Forever-1797433461.json",
+      "isLive": false,
+      "character": {
+        "name": "Rog",
+        "realm": "WoW Forever",
+        "fullName": "Rog-WoW Forever",
+        "class": "ROGUE",
+        "classLocalized": "Rogue",
+        "levelStart": 36,
+        "levelEnd": 36,
+        "faction": "Alliance"
+      },
+      "startTime": 1797433461,
+      "endTime": 1797435825,
+      "duration": 2364,
+      "goldStart": 905312,
+      "goldEnd": 907830,
+      "moneyIn": 5944,
+      "moneyOut": 3426,
+      "goldDelta": 2518,
+      "goldPerHour": 3835,
+      "currentZone": "Stranglethorn Vale",
+      "zonesOrder": [
+        "Ironforge",
+        "Deeprun Tram",
+        "Stormwind City",
+        "Elwynn Forest",
+        "Duskwood",
+        "Scarlet Raven Tavern",
+        "Stranglethorn Vale"
+      ],
+      "totals": {
+        "kills": 22,
+        "drops": 23,
+        "questsAccepted": 6,
+        "questsCompleted": 2,
+        "dungeons": 0
+      }
+    },
     {
       "id": "Slock-WoW Forever-1797432425",
       "file": "Slock-WoW_Forever-1797432425.json",
