@@ -2,6 +2,959 @@
   "schemaVersion": 2,
   "farming": [
     {
+      "id": "Rog-WoW Forever-1797407368",
+      "zones": [
+        {
+          "name": "Stormwind City",
+          "seconds": 871,
+          "mobs": []
+        },
+        {
+          "name": "Wetlands",
+          "seconds": 241,
+          "mobs": []
+        },
+        {
+          "name": "Dustwallow Marsh",
+          "seconds": 1529,
+          "mobs": [
+            {
+              "name": "Darkfang Spider",
+              "kills": 2,
+              "drops": [
+                {
+                  "itemID": 15352,
+                  "itemName": "Headhunter's Buckler of the Gorilla",
+                  "count": 1,
+                  "vendor": 4101,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 12205,
+                  "itemName": "White Spider Meat",
+                  "count": 2,
+                  "vendor": 112,
+                  "directCount": 2
+                }
+              ]
+            },
+            {
+              "name": "Darkfang Lurker",
+              "kills": 1,
+              "drops": []
+            }
+          ]
+        },
+        {
+          "name": "The Barrens",
+          "seconds": 1670,
+          "mobs": [
+            {
+              "name": "Razorfen Battleguard",
+              "kills": 2,
+              "drops": []
+            },
+            {
+              "name": "Razorfen Thornweaver",
+              "kills": 1,
+              "drops": []
+            }
+          ]
+        },
+        {
+          "name": "Thousand Needles",
+          "seconds": 1613,
+          "mobs": [
+            {
+              "name": "Pesterhide Snarler",
+              "kills": 9,
+              "drops": [
+                {
+                  "itemID": 279472,
+                  "itemName": "Pristine Pesterhide Pelt",
+                  "count": 5,
+                  "vendor": 0,
+                  "directCount": 5
+                },
+                {
+                  "itemID": 5635,
+                  "itemName": "Sharp Claw",
+                  "count": 1,
+                  "vendor": 45,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 3402,
+                  "itemName": "Soft Patch of Fur",
+                  "count": 3,
+                  "vendor": 602,
+                  "directCount": 3
+                }
+              ]
+            },
+            {
+              "name": "Galak Mauler",
+              "kills": 4,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 3,
+                  "vendor": 150,
+                  "directCount": 3
+                }
+              ]
+            },
+            {
+              "name": "Thundering Boulderkin",
+              "kills": 2,
+              "drops": [
+                {
+                  "itemID": 5741,
+                  "itemName": "Rock Chip",
+                  "count": 1,
+                  "vendor": 111,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Gravelsnout Digger",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 2592,
+                  "itemName": "Wool Cloth",
+                  "count": 2,
+                  "vendor": 33,
+                  "directCount": 2
+                }
+              ]
+            },
+            {
+              "name": "Gravelsnout Surveyor",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 14187,
+                  "itemName": "Raincaller Cuffs of the Prophet",
+                  "count": 1,
+                  "vendor": 717,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 4538,
+                  "itemName": "Snapvine Watermelon",
+                  "count": 1,
+                  "vendor": 25,
+                  "directCount": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Feralas",
+          "seconds": 365,
+          "mobs": []
+        },
+        {
+          "name": "Razorfen Kraul",
+          "seconds": 2582,
+          "mobs": [
+            {
+              "name": "Quilguard Champion",
+              "kills": 16,
+              "drops": []
+            },
+            {
+              "name": "Razorfen Defender",
+              "kills": 10,
+              "drops": []
+            },
+            {
+              "name": "Kraul Bat",
+              "kills": 9,
+              "drops": []
+            },
+            {
+              "name": "Greater Kraul Bat",
+              "kills": 7,
+              "drops": []
+            },
+            {
+              "name": "Razorfen Totemic",
+              "kills": 7,
+              "drops": []
+            },
+            {
+              "name": "Death's Head Sage",
+              "kills": 5,
+              "drops": []
+            },
+            {
+              "name": "Razorfen Beast Trainer",
+              "kills": 5,
+              "drops": []
+            },
+            {
+              "name": "Creatura #4442",
+              "kills": 4,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 6,
+                  "vendor": 150,
+                  "directCount": 6
+                },
+                {
+                  "itemID": 1826,
+                  "itemName": "Rock Maul",
+                  "count": 1,
+                  "vendor": 1765,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 2221,
+                  "itemName": "Targe Shield",
+                  "count": 1,
+                  "vendor": 910,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Creatura #4514",
+              "kills": 4,
+              "drops": [
+                {
+                  "itemID": 14194,
+                  "itemName": "Raincaller Cord of the Eagle",
+                  "count": 2,
+                  "vendor": 756,
+                  "directCount": 1,
+                  "inferredCount": 1
+                },
+                {
+                  "itemID": 3172,
+                  "itemName": "Boar Intestines",
+                  "count": 1,
+                  "vendor": 18,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 3403,
+                  "itemName": "Ivory Boar Tusk",
+                  "count": 2,
+                  "vendor": 321,
+                  "directCount": 2
+                },
+                {
+                  "itemID": 2295,
+                  "itemName": "Large Boar Tusk",
+                  "count": 1,
+                  "vendor": 70,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Death's Head Seer",
+              "kills": 4,
+              "drops": []
+            },
+            {
+              "name": "Razorfen Earthbreaker",
+              "kills": 4,
+              "drops": []
+            },
+            {
+              "name": "Creatura #4511",
+              "kills": 3,
+              "drops": [
+                {
+                  "itemID": 15269,
+                  "itemName": "Massive Battle Axe of the Bear",
+                  "count": 1,
+                  "vendor": 3036,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 3172,
+                  "itemName": "Boar Intestines",
+                  "count": 2,
+                  "vendor": 18,
+                  "directCount": 2
+                },
+                {
+                  "itemID": 3403,
+                  "itemName": "Ivory Boar Tusk",
+                  "count": 1,
+                  "vendor": 321,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 2295,
+                  "itemName": "Large Boar Tusk",
+                  "count": 1,
+                  "vendor": 70,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Creatura #4538",
+              "kills": 3,
+              "drops": [
+                {
+                  "itemID": 15132,
+                  "itemName": "Cutthroat's Armguards of Intellect",
+                  "count": 1,
+                  "vendor": 1017,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 14210,
+                  "itemName": "Vital Cape of the Bandit",
+                  "count": 1,
+                  "vendor": 1636,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 11393,
+                  "itemName": "Small Bat Skull",
+                  "count": 1,
+                  "vendor": 780,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Razorfen Beastmaster",
+              "kills": 3,
+              "drops": []
+            },
+            {
+              "name": "Razorfen Stalker",
+              "kills": 3,
+              "drops": []
+            },
+            {
+              "name": "Creatura #4530",
+              "kills": 2,
+              "drops": [
+                {
+                  "itemID": 15118,
+                  "itemName": "Rigid Tunic of Healing",
+                  "count": 1,
+                  "vendor": 1562,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 1822,
+                  "itemName": "Cedar Walking Stick",
+                  "count": 1,
+                  "vendor": 1096,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Death's Head Acolyte",
+              "kills": 2,
+              "drops": []
+            },
+            {
+              "name": "Death's Head Adept",
+              "kills": 2,
+              "drops": []
+            },
+            {
+              "name": "Razorfen Groundshaker",
+              "kills": 2,
+              "drops": []
+            },
+            {
+              "name": "Rotting Agam'ar",
+              "kills": 2,
+              "drops": []
+            },
+            {
+              "name": "Ward Guardian",
+              "kills": 2,
+              "drops": []
+            },
+            {
+              "name": "Agathelos the Raging",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Aggem Thorncurse",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Charlga Razorflank",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Creatura #4420",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 274161,
+                  "itemName": "Quillord Mail Leggings",
+                  "count": 1,
+                  "vendor": 4836,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 14414,
+                  "itemName": "Stonecloth Belt",
+                  "count": 1,
+                  "vendor": 1276,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Creatura #4421",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 6692,
+                  "itemName": "Pronged Reaver",
+                  "count": 1,
+                  "vendor": 8681,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 5792,
+                  "itemName": "Razorflank's Medallion",
+                  "count": 1,
+                  "vendor": 0,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Creatura #4422",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 6690,
+                  "itemName": "Ferine Leggings",
+                  "count": 1,
+                  "vendor": 3946,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 251351,
+                  "itemName": "Plans: Guard's Chain Helm",
+                  "count": 1,
+                  "vendor": 500,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Creatura #4424",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 6681,
+                  "itemName": "Thornspike",
+                  "count": 2,
+                  "vendor": 6522,
+                  "directCount": 2
+                }
+              ]
+            },
+            {
+              "name": "Creatura #4428",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 2816,
+                  "itemName": "Death Speaker Scepter",
+                  "count": 1,
+                  "vendor": 7175,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Creatura #4436",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 5825,
+                  "itemName": "Treshala's Pendant",
+                  "count": 1,
+                  "vendor": 0,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Creatura #4437",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 2592,
+                  "itemName": "Wool Cloth",
+                  "count": 3,
+                  "vendor": 33,
+                  "directCount": 3
+                }
+              ]
+            },
+            {
+              "name": "Creatura #4516",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 1,
+                  "vendor": 150,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Creatura #4519",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 2592,
+                  "itemName": "Wool Cloth",
+                  "count": 3,
+                  "vendor": 33,
+                  "directCount": 3
+                }
+              ]
+            },
+            {
+              "name": "Creatura #4520",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 3,
+                  "vendor": 150,
+                  "directCount": 3
+                },
+                {
+                  "itemID": 1205,
+                  "itemName": "Melon Juice",
+                  "count": 1,
+                  "vendor": 25,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Creatura #4525",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 3,
+                  "vendor": 150,
+                  "directCount": 3
+                }
+              ]
+            },
+            {
+              "name": "Creatura #4539",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 5635,
+                  "itemName": "Sharp Claw",
+                  "count": 1,
+                  "vendor": 45,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 11394,
+                  "itemName": "Bat Heart",
+                  "count": 1,
+                  "vendor": 580,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Creatura #4541",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 9774,
+                  "itemName": "Greenweave Vest of Fire Protection",
+                  "count": 1,
+                  "vendor": 1374,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Creatura #4623",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 2,
+                  "vendor": 150,
+                  "directCount": 2
+                }
+              ]
+            },
+            {
+              "name": "Creatura #6168",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 274152,
+                  "itemName": "Roogug's Severed Head",
+                  "count": 2,
+                  "vendor": 2073,
+                  "directCount": 2
+                }
+              ]
+            },
+            {
+              "name": "Death Speaker Jargba",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 14402,
+                  "itemName": "Resilient Bands",
+                  "count": 1,
+                  "vendor": 837,
+                  "inferredCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Overlord Ramtusk",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Razorfen Dustweaver",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Razorfen Spearhide",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Roogug",
+              "kills": 1,
+              "drops": []
+            }
+          ]
+        },
+        {
+          "name": "Dun Morogh",
+          "seconds": 48,
+          "mobs": []
+        },
+        {
+          "name": "Ironforge",
+          "seconds": 597,
+          "mobs": []
+        }
+      ],
+      "nodes": [
+        {
+          "key": "item:2772",
+          "itemID": 2772,
+          "itemName": "Iron Ore",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 12,
+          "fromObject": 12,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 150,
+          "zones": [
+            "Dustwallow Marsh",
+            "Razorfen Kraul",
+            "Thousand Needles"
+          ]
+        },
+        {
+          "key": "item:2838",
+          "itemID": 2838,
+          "itemName": "Heavy Stone",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 9,
+          "fromObject": 9,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 60,
+          "zones": [
+            "Dustwallow Marsh",
+            "Razorfen Kraul",
+            "Thousand Needles"
+          ]
+        },
+        {
+          "key": "item:3818",
+          "itemID": 3818,
+          "itemName": "Fadeleaf",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 6,
+          "fromObject": 6,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 125,
+          "zones": [
+            "Dustwallow Marsh",
+            "Razorfen Kraul"
+          ]
+        },
+        {
+          "key": "item:2771",
+          "itemID": 2771,
+          "itemName": "Tin Ore",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 6,
+          "fromObject": 6,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 25,
+          "zones": [
+            "Thousand Needles"
+          ]
+        },
+        {
+          "key": "item:3356",
+          "itemID": 3356,
+          "itemName": "Kingsblood",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 5,
+          "fromObject": 5,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 30,
+          "zones": [
+            "Thousand Needles"
+          ]
+        },
+        {
+          "key": "item:2450",
+          "itemID": 2450,
+          "itemName": "Briarthorn",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 4,
+          "fromObject": 4,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 25,
+          "zones": [
+            "Razorfen Kraul"
+          ]
+        },
+        {
+          "key": "item:1205",
+          "itemID": 1205,
+          "itemName": "Melon Juice",
+          "quality": 1,
+          "classID": 0,
+          "subclassID": 5,
+          "category": "Consumabili",
+          "count": 4,
+          "fromObject": 3,
+          "fromCreature": 1,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 25,
+          "zones": [
+            "Razorfen Kraul"
+          ]
+        },
+        {
+          "key": "item:3355",
+          "itemID": 3355,
+          "itemName": "Wild Steelbloom",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 50,
+          "zones": [
+            "Thousand Needles"
+          ]
+        },
+        {
+          "key": "item:2453",
+          "itemID": 2453,
+          "itemName": "Bruiseweed",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 2,
+          "fromObject": 2,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 25,
+          "zones": [
+            "Thousand Needles"
+          ]
+        },
+        {
+          "key": "item:2836",
+          "itemID": 2836,
+          "itemName": "Coarse Stone",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 2,
+          "fromObject": 2,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 15,
+          "zones": [
+            "Thousand Needles"
+          ]
+        },
+        {
+          "key": "item:422",
+          "itemID": 422,
+          "itemName": "Dwarven Mild",
+          "quality": 1,
+          "classID": 0,
+          "subclassID": 5,
+          "category": "Consumabili",
+          "count": 2,
+          "fromObject": 2,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 25,
+          "zones": [
+            "Razorfen Kraul"
+          ]
+        },
+        {
+          "key": "item:5791",
+          "itemID": 5791,
+          "itemName": "Henrig Lonebrow's Journal",
+          "quality": 1,
+          "classID": 12,
+          "subclassID": 0,
+          "category": "Oggetti quest",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 0,
+          "zones": [
+            "Thousand Needles"
+          ]
+        },
+        {
+          "key": "item:1529",
+          "itemID": 1529,
+          "itemName": "Jade",
+          "quality": 2,
+          "classID": 7,
+          "subclassID": 11,
+          "category": "Beni commerciali",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 700,
+          "zones": [
+            "Razorfen Kraul"
+          ]
+        },
+        {
+          "key": "item:2452",
+          "itemID": 2452,
+          "itemName": "Swiftthistle",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 15,
+          "zones": [
+            "Razorfen Kraul"
+          ]
+        },
+        {
+          "key": "item:268417",
+          "itemID": 268417,
+          "itemName": "Unusual Herb Seeds",
+          "quality": 2,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 90,
+          "zones": [
+            "Razorfen Kraul"
+          ]
+        }
+      ]
+    },
+    {
       "id": "Rog-WoW Forever-1797366644",
       "zones": [
         {
@@ -3826,19 +4779,19 @@
       "class": "ROGUE",
       "classLocalized": "Rogue",
       "faction": "Alliance",
-      "sessionsCount": 14,
-      "totalDuration": 42588,
-      "totalGoldDelta": 187307,
-      "totalKills": 645,
-      "totalDrops": 304,
-      "questsAccepted": 15,
-      "questsCompleted": 19,
-      "dungeonsCount": 5,
+      "sessionsCount": 15,
+      "totalDuration": 52106,
+      "totalGoldDelta": 221652,
+      "totalKills": 790,
+      "totalDrops": 380,
+      "questsAccepted": 24,
+      "questsCompleted": 26,
+      "dungeonsCount": 6,
       "levelMin": 33,
-      "levelMax": 34,
+      "levelMax": 35,
       "firstSeen": 1797012234,
-      "lastSeen": 1797385062,
-      "goldPerHour": 15833
+      "lastSeen": 1797416886,
+      "goldPerHour": 15314
     }
   ],
   "zones": [
@@ -4019,12 +4972,12 @@
     {
       "name": "Wetlands",
       "mapID": 1437,
-      "timeSpent": 5143,
-      "visits": 15,
+      "timeSpent": 5384,
+      "visits": 17,
       "kills": 50,
-      "killsPerHour": 35,
+      "killsPerHour": 33.4,
       "dropsCount": 39,
-      "sessionsCount": 10,
+      "sessionsCount": 11,
       "subZones": [
         "Angerfang Encampment",
         "Baradin Bay",
@@ -4080,16 +5033,17 @@
     {
       "name": "Dustwallow Marsh",
       "mapID": 1445,
-      "timeSpent": 3511,
-      "visits": 4,
-      "kills": 3,
-      "killsPerHour": 3.1,
-      "dropsCount": 1,
-      "sessionsCount": 4,
+      "timeSpent": 5040,
+      "visits": 7,
+      "kills": 6,
+      "killsPerHour": 4.3,
+      "dropsCount": 4,
+      "sessionsCount": 5,
       "subZones": [
         "Dustwallow Bay",
         "Foothold Citadel",
         "North Point Tower",
+        "Sentry Point",
         "Shady Rest Inn",
         "The Great Sea",
         "The Quagmire",
@@ -4101,6 +5055,10 @@
       ],
       "topMobs": [
         {
+          "name": "Darkfang Spider",
+          "kills": 3
+        },
+        {
           "name": "Bloodfen Raptor",
           "kills": 1
         },
@@ -4109,20 +5067,67 @@
           "kills": 1
         },
         {
-          "name": "Darkfang Spider",
+          "name": "Darkfang Lurker",
           "kills": 1
+        }
+      ]
+    },
+    {
+      "name": "Thousand Needles",
+      "mapID": 1441,
+      "timeSpent": 3956,
+      "visits": 10,
+      "kills": 59,
+      "killsPerHour": 53.7,
+      "dropsCount": 48,
+      "sessionsCount": 4,
+      "subZones": [
+        "Camp E'thok",
+        "Darkcloud Pinnacle",
+        "Highperch",
+        "Splithoof Crag",
+        "The Great Lift",
+        "Whitereach Post"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "topMobs": [
+        {
+          "name": "Highperch Wyvern",
+          "kills": 25
+        },
+        {
+          "name": "Highperch Consort",
+          "kills": 11
+        },
+        {
+          "name": "Pesterhide Snarler",
+          "kills": 10
+        },
+        {
+          "name": "Galak Mauler",
+          "kills": 4
+        },
+        {
+          "name": "Needles Cougar",
+          "kills": 2
+        },
+        {
+          "name": "Thundering Boulderkin",
+          "kills": 2
         }
       ]
     },
     {
       "name": "Ironforge",
       "mapID": 1455,
-      "timeSpent": 3330,
-      "visits": 4,
+      "timeSpent": 3927,
+      "visits": 5,
       "kills": 0,
       "killsPerHour": 0,
       "dropsCount": 0,
-      "sessionsCount": 3,
+      "sessionsCount": 4,
       "subZones": [
         "Hall of Explorers",
         "Ironforge",
@@ -4172,49 +5177,99 @@
       ]
     },
     {
-      "name": "Thousand Needles",
-      "mapID": 1441,
-      "timeSpent": 2343,
-      "visits": 4,
-      "kills": 42,
-      "killsPerHour": 64.5,
-      "dropsCount": 31,
-      "sessionsCount": 3,
+      "name": "Razorfen Kraul",
+      "mapID": null,
+      "timeSpent": 2582,
+      "visits": 1,
+      "kills": 122,
+      "killsPerHour": 170.1,
+      "dropsCount": 56,
+      "sessionsCount": 1,
       "subZones": [
-        "Darkcloud Pinnacle",
-        "Highperch",
-        "The Great Lift",
-        "Whitereach Post"
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
       ],
       "topMobs": [
         {
-          "name": "Highperch Wyvern",
-          "kills": 25
+          "name": "Quilguard Champion",
+          "kills": 16
         },
         {
-          "name": "Highperch Consort",
-          "kills": 11
+          "name": "Razorfen Defender",
+          "kills": 10
         },
         {
-          "name": "Needles Cougar",
+          "name": "Kraul Bat",
+          "kills": 9
+        },
+        {
+          "name": "Greater Kraul Bat",
+          "kills": 7
+        },
+        {
+          "name": "Razorfen Totemic",
+          "kills": 7
+        },
+        {
+          "name": "Death's Head Sage",
+          "kills": 5
+        }
+      ]
+    },
+    {
+      "name": "The Barrens",
+      "mapID": 1413,
+      "timeSpent": 1892,
+      "visits": 7,
+      "kills": 3,
+      "killsPerHour": 5.7,
+      "dropsCount": 0,
+      "sessionsCount": 3,
+      "subZones": [
+        "Bael Modan",
+        "Blackthorn Ridge",
+        "Razorfen Downs",
+        "Razorfen Kraul",
+        "Southern Barrens",
+        "Southern Gold Road",
+        "The Great Lift"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "topMobs": [
+        {
+          "name": "Razorfen Battleguard",
           "kills": 2
         },
         {
-          "name": "Elder Cloud Serpent",
-          "kills": 1
-        },
-        {
-          "name": "Gravelsnout Forager",
-          "kills": 1
-        },
-        {
-          "name": "Highperch Patriarch",
+          "name": "Razorfen Thornweaver",
           "kills": 1
         }
       ]
+    },
+    {
+      "name": "Stormwind City",
+      "mapID": 1453,
+      "timeSpent": 1489,
+      "visits": 2,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 2,
+      "subZones": [
+        "Mage Quarter",
+        "The Canals",
+        "The Park",
+        "Trade District",
+        "Wizard's Sanctum"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "topMobs": []
     },
     {
       "name": "Hillsbrad Foothills",
@@ -4286,19 +5341,17 @@
       ]
     },
     {
-      "name": "Stormwind City",
-      "mapID": 1453,
-      "timeSpent": 618,
-      "visits": 1,
+      "name": "Feralas",
+      "mapID": 1444,
+      "timeSpent": 463,
+      "visits": 5,
       "kills": 0,
       "killsPerHour": 0,
       "dropsCount": 0,
-      "sessionsCount": 1,
+      "sessionsCount": 2,
       "subZones": [
-        "Mage Quarter",
-        "The Canals",
-        "Trade District",
-        "Wizard's Sanctum"
+        "Lower Wilds",
+        "Thalanaar"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -4348,36 +5401,16 @@
     {
       "name": "Dun Morogh",
       "mapID": 1426,
-      "timeSpent": 351,
-      "visits": 5,
+      "timeSpent": 399,
+      "visits": 6,
       "kills": 0,
       "killsPerHour": 0,
       "dropsCount": 0,
-      "sessionsCount": 3,
+      "sessionsCount": 4,
       "subZones": [
         "Amberstill Ranch",
         "Gates of Ironforge",
         "Misty Pine Refuge"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "topMobs": []
-    },
-    {
-      "name": "The Barrens",
-      "mapID": 1413,
-      "timeSpent": 222,
-      "visits": 2,
-      "kills": 0,
-      "killsPerHour": 0,
-      "dropsCount": 0,
-      "sessionsCount": 2,
-      "subZones": [
-        "Bael Modan",
-        "Southern Barrens",
-        "Southern Gold Road",
-        "The Great Lift"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -4394,23 +5427,6 @@
       "dropsCount": 0,
       "sessionsCount": 2,
       "subZones": [],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "topMobs": []
-    },
-    {
-      "name": "Feralas",
-      "mapID": 1444,
-      "timeSpent": 98,
-      "visits": 1,
-      "kills": 0,
-      "killsPerHour": 0,
-      "dropsCount": 0,
-      "sessionsCount": 1,
-      "subZones": [
-        "Thalanaar"
-      ],
       "characters": [
         "Rog-WoW Forever"
       ],
@@ -4644,6 +5660,20 @@
           "dropRate": 5.9
         }
       ]
+    },
+    {
+      "name": "Quilguard Champion",
+      "npcID": null,
+      "totalKills": 16,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
     },
     {
       "name": "Arcane Manaling",
@@ -4937,6 +5967,65 @@
       ]
     },
     {
+      "name": "Pesterhide Snarler",
+      "npcID": 4249,
+      "totalKills": 10,
+      "totalDrops": 9,
+      "sessionsCount": 2,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:279472",
+          "itemID": 279472,
+          "itemName": "Pristine Pesterhide Pelt",
+          "icon": null,
+          "quality": 1,
+          "count": 5,
+          "vendor": 0,
+          "dropRate": 50
+        },
+        {
+          "key": "item:5635",
+          "itemID": 5635,
+          "itemName": "Sharp Claw",
+          "icon": "inv_misc_monsterclaw_03",
+          "quality": 1,
+          "count": 1,
+          "vendor": 45,
+          "dropRate": 10
+        },
+        {
+          "key": "item:3402",
+          "itemID": 3402,
+          "itemName": "Soft Patch of Fur",
+          "icon": "inv_misc_pelt_bear_ruin_05",
+          "quality": 0,
+          "count": 3,
+          "vendor": 602,
+          "dropRate": 30
+        }
+      ]
+    },
+    {
+      "name": "Razorfen Defender",
+      "npcID": null,
+      "totalKills": 10,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
       "name": "Scarlet Guardsman",
       "npcID": null,
       "totalKills": 10,
@@ -5027,6 +6116,20 @@
       "sessionsCount": 1,
       "zones": [
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Kraul Bat",
+      "npcID": null,
+      "totalKills": 9,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -5337,6 +6440,34 @@
       ]
     },
     {
+      "name": "Greater Kraul Bat",
+      "npcID": null,
+      "totalKills": 7,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Razorfen Totemic",
+      "npcID": null,
+      "totalKills": 7,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
       "name": "Scarlet Protector",
       "npcID": null,
       "totalKills": 7,
@@ -5495,6 +6626,20 @@
       ]
     },
     {
+      "name": "Death's Head Sage",
+      "npcID": null,
+      "totalKills": 5,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
       "name": "Dragonmaw Raider",
       "npcID": 1034,
       "totalKills": 5,
@@ -5589,6 +6734,20 @@
       "drops": []
     },
     {
+      "name": "Razorfen Beast Trainer",
+      "npcID": null,
+      "totalKills": 5,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
       "name": "Arcane Echo",
       "npcID": null,
       "totalKills": 4,
@@ -5668,6 +6827,106 @@
       ]
     },
     {
+      "name": "Creatura #4442",
+      "npcID": 4442,
+      "totalKills": 4,
+      "totalDrops": 8,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 6,
+          "vendor": 150,
+          "dropRate": 150
+        },
+        {
+          "key": "item:1826",
+          "itemID": 1826,
+          "itemName": "Rock Maul",
+          "icon": "inv_hammer_09",
+          "quality": 0,
+          "count": 1,
+          "vendor": 1765,
+          "dropRate": 25
+        },
+        {
+          "key": "item:2221",
+          "itemID": 2221,
+          "itemName": "Targe Shield",
+          "icon": "inv_shield_09",
+          "quality": 0,
+          "count": 1,
+          "vendor": 910,
+          "dropRate": 25
+        }
+      ]
+    },
+    {
+      "name": "Creatura #4514",
+      "npcID": 4514,
+      "totalKills": 4,
+      "totalDrops": 6,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:14194",
+          "itemID": 14194,
+          "itemName": "Raincaller Cord of the Eagle",
+          "icon": "inv_misc_bandana_01",
+          "quality": 2,
+          "count": 2,
+          "vendor": 756,
+          "dropRate": 50
+        },
+        {
+          "key": "item:3172",
+          "itemID": 3172,
+          "itemName": "Boar Intestines",
+          "icon": "inv_misc_organ_05",
+          "quality": 1,
+          "count": 1,
+          "vendor": 18,
+          "dropRate": 25
+        },
+        {
+          "key": "item:3403",
+          "itemID": 3403,
+          "itemName": "Ivory Boar Tusk",
+          "icon": "inv_misc_bone_04",
+          "quality": 0,
+          "count": 2,
+          "vendor": 321,
+          "dropRate": 50
+        },
+        {
+          "key": "item:2295",
+          "itemID": 2295,
+          "itemName": "Large Boar Tusk",
+          "icon": "inv_misc_bone_04",
+          "quality": 0,
+          "count": 1,
+          "vendor": 70,
+          "dropRate": 25
+        }
+      ]
+    },
+    {
       "name": "Dark Caster",
       "npcID": null,
       "totalKills": 4,
@@ -5675,6 +6934,20 @@
       "sessionsCount": 1,
       "zones": [
         "City of Dalaran"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Death's Head Seer",
+      "npcID": null,
+      "totalKills": 4,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -5703,6 +6976,31 @@
           "count": 2,
           "vendor": null,
           "dropRate": 50
+        }
+      ]
+    },
+    {
+      "name": "Galak Mauler",
+      "npcID": 4095,
+      "totalKills": 4,
+      "totalDrops": 3,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 3,
+          "vendor": 150,
+          "dropRate": 75
         }
       ]
     },
@@ -5783,6 +7081,20 @@
       "sessionsCount": 1,
       "zones": [
         "City of Dalaran"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Razorfen Earthbreaker",
+      "npcID": null,
+      "totalKills": 4,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -6074,6 +7386,106 @@
       ]
     },
     {
+      "name": "Creatura #4511",
+      "npcID": 4511,
+      "totalKills": 3,
+      "totalDrops": 5,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:15269",
+          "itemID": 15269,
+          "itemName": "Massive Battle Axe of the Bear",
+          "icon": "inv_axe_21",
+          "quality": 2,
+          "count": 1,
+          "vendor": 3036,
+          "dropRate": 33.3
+        },
+        {
+          "key": "item:3172",
+          "itemID": 3172,
+          "itemName": "Boar Intestines",
+          "icon": "inv_misc_organ_05",
+          "quality": 1,
+          "count": 2,
+          "vendor": 18,
+          "dropRate": 66.7
+        },
+        {
+          "key": "item:3403",
+          "itemID": 3403,
+          "itemName": "Ivory Boar Tusk",
+          "icon": "inv_misc_bone_04",
+          "quality": 0,
+          "count": 1,
+          "vendor": 321,
+          "dropRate": 33.3
+        },
+        {
+          "key": "item:2295",
+          "itemID": 2295,
+          "itemName": "Large Boar Tusk",
+          "icon": "inv_misc_bone_04",
+          "quality": 0,
+          "count": 1,
+          "vendor": 70,
+          "dropRate": 33.3
+        }
+      ]
+    },
+    {
+      "name": "Creatura #4538",
+      "npcID": 4538,
+      "totalKills": 3,
+      "totalDrops": 3,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:15132",
+          "itemID": 15132,
+          "itemName": "Cutthroat's Armguards of Intellect",
+          "icon": "inv_bracer_10",
+          "quality": 2,
+          "count": 1,
+          "vendor": 1017,
+          "dropRate": 33.3
+        },
+        {
+          "key": "item:14210",
+          "itemID": 14210,
+          "itemName": "Vital Cape of the Bandit",
+          "icon": "inv_misc_cape_15",
+          "quality": 2,
+          "count": 1,
+          "vendor": 1636,
+          "dropRate": 33.3
+        },
+        {
+          "key": "item:11393",
+          "itemID": 11393,
+          "itemName": "Small Bat Skull",
+          "icon": "inv_misc_bone_orcskull_01",
+          "quality": 0,
+          "count": 1,
+          "vendor": 780,
+          "dropRate": 33.3
+        }
+      ]
+    },
+    {
       "name": "Creatura #6575",
       "npcID": 6575,
       "totalKills": 3,
@@ -6115,6 +7527,41 @@
           "count": 1,
           "vendor": 33,
           "dropRate": 33.3
+        }
+      ]
+    },
+    {
+      "name": "Darkfang Spider",
+      "npcID": 4413,
+      "totalKills": 3,
+      "totalDrops": 3,
+      "sessionsCount": 2,
+      "zones": [
+        "Dustwallow Marsh"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:15352",
+          "itemID": 15352,
+          "itemName": "Headhunter's Buckler of the Gorilla",
+          "icon": "inv_shield_21",
+          "quality": 2,
+          "count": 1,
+          "vendor": 4101,
+          "dropRate": 33.3
+        },
+        {
+          "key": "item:12205",
+          "itemID": 12205,
+          "itemName": "White Spider Meat",
+          "icon": "inv_misc_food_51",
+          "quality": 1,
+          "count": 2,
+          "vendor": 112,
+          "dropRate": 66.7
         }
       ]
     },
@@ -6161,6 +7608,34 @@
       "sessionsCount": 1,
       "zones": [
         "City of Dalaran"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Razorfen Beastmaster",
+      "npcID": null,
+      "totalKills": 3,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Razorfen Stalker",
+      "npcID": null,
+      "totalKills": 3,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -6529,6 +8004,41 @@
       ]
     },
     {
+      "name": "Creatura #4530",
+      "npcID": 4530,
+      "totalKills": 2,
+      "totalDrops": 2,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:15118",
+          "itemID": 15118,
+          "itemName": "Rigid Tunic of Healing",
+          "icon": "inv_chest_leather_10",
+          "quality": 2,
+          "count": 1,
+          "vendor": 1562,
+          "dropRate": 50
+        },
+        {
+          "key": "item:1822",
+          "itemID": 1822,
+          "itemName": "Cedar Walking Stick",
+          "icon": "inv_staff_08",
+          "quality": 0,
+          "count": 1,
+          "vendor": 1096,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
       "name": "Creatura #4543",
       "npcID": 4543,
       "totalKills": 2,
@@ -6661,6 +8171,34 @@
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Death's Head Acolyte",
+      "npcID": null,
+      "totalKills": 2,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Death's Head Adept",
+      "npcID": null,
+      "totalKills": 2,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -6819,6 +8357,34 @@
       ]
     },
     {
+      "name": "Razorfen Battleguard",
+      "npcID": 7873,
+      "totalKills": 2,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "The Barrens"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Razorfen Groundshaker",
+      "npcID": null,
+      "totalKills": 2,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
       "name": "Risen Terror",
       "npcID": null,
       "totalKills": 2,
@@ -6826,6 +8392,20 @@
       "sessionsCount": 1,
       "zones": [
         "City of Dalaran"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Rotting Agam'ar",
+      "npcID": null,
+      "totalKills": 2,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -6886,6 +8466,31 @@
       ]
     },
     {
+      "name": "Thundering Boulderkin",
+      "npcID": 4120,
+      "totalKills": 2,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:5741",
+          "itemID": 5741,
+          "itemName": "Rock Chip",
+          "icon": "inv_stone_10",
+          "quality": 0,
+          "count": 1,
+          "vendor": 111,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
       "name": "Voidwalker Minion",
       "npcID": 8996,
       "totalKills": 2,
@@ -6893,6 +8498,20 @@
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Ward Guardian",
+      "npcID": null,
+      "totalKills": 2,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -6957,6 +8576,34 @@
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Agathelos the Raging",
+      "npcID": null,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Aggem Thorncurse",
+      "npcID": null,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -7082,6 +8729,20 @@
           "dropRate": 100
         }
       ]
+    },
+    {
+      "name": "Charlga Razorflank",
+      "npcID": null,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
     },
     {
       "name": "Creatura #245999",
@@ -7589,6 +9250,431 @@
       ]
     },
     {
+      "name": "Creatura #4420",
+      "npcID": 4420,
+      "totalKills": 1,
+      "totalDrops": 2,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:274161",
+          "itemID": 274161,
+          "itemName": "Quillord Mail Leggings",
+          "icon": null,
+          "quality": 3,
+          "count": 1,
+          "vendor": 4836,
+          "dropRate": 100
+        },
+        {
+          "key": "item:14414",
+          "itemID": 14414,
+          "itemName": "Stonecloth Belt",
+          "icon": "inv_belt_03",
+          "quality": 2,
+          "count": 1,
+          "vendor": 1276,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "name": "Creatura #4421",
+      "npcID": 4421,
+      "totalKills": 1,
+      "totalDrops": 2,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:6692",
+          "itemID": 6692,
+          "itemName": "Pronged Reaver",
+          "icon": "inv_axe_18",
+          "quality": 3,
+          "count": 1,
+          "vendor": 8681,
+          "dropRate": 100
+        },
+        {
+          "key": "item:5792",
+          "itemID": 5792,
+          "itemName": "Razorflank's Medallion",
+          "icon": "inv_jewelry_talisman_01",
+          "quality": 1,
+          "count": 1,
+          "vendor": 0,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "name": "Creatura #4422",
+      "npcID": 4422,
+      "totalKills": 1,
+      "totalDrops": 2,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:6690",
+          "itemID": 6690,
+          "itemName": "Ferine Leggings",
+          "icon": "inv_pants_14",
+          "quality": 3,
+          "count": 1,
+          "vendor": 3946,
+          "dropRate": 100
+        },
+        {
+          "key": "item:251351",
+          "itemID": 251351,
+          "itemName": "Plans: Guard's Chain Helm",
+          "icon": null,
+          "quality": 3,
+          "count": 1,
+          "vendor": 500,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "name": "Creatura #4424",
+      "npcID": 4424,
+      "totalKills": 1,
+      "totalDrops": 2,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:6681",
+          "itemID": 6681,
+          "itemName": "Thornspike",
+          "icon": "inv_weapon_shortblade_10",
+          "quality": 3,
+          "count": 2,
+          "vendor": 6522,
+          "dropRate": 200
+        }
+      ]
+    },
+    {
+      "name": "Creatura #4428",
+      "npcID": 4428,
+      "totalKills": 1,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:2816",
+          "itemID": 2816,
+          "itemName": "Death Speaker Scepter",
+          "icon": "inv_mace_07",
+          "quality": 3,
+          "count": 1,
+          "vendor": 7175,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "name": "Creatura #4436",
+      "npcID": 4436,
+      "totalKills": 1,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:5825",
+          "itemID": 5825,
+          "itemName": "Treshala's Pendant",
+          "icon": "inv_jewelry_necklace_01",
+          "quality": 1,
+          "count": 1,
+          "vendor": 0,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "name": "Creatura #4437",
+      "npcID": 4437,
+      "totalKills": 1,
+      "totalDrops": 3,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:2592",
+          "itemID": 2592,
+          "itemName": "Wool Cloth",
+          "icon": "inv_fabric_wool_01",
+          "quality": 1,
+          "count": 3,
+          "vendor": 33,
+          "dropRate": 300
+        }
+      ]
+    },
+    {
+      "name": "Creatura #4516",
+      "npcID": 4516,
+      "totalKills": 1,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 1,
+          "vendor": 150,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "name": "Creatura #4519",
+      "npcID": 4519,
+      "totalKills": 1,
+      "totalDrops": 3,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:2592",
+          "itemID": 2592,
+          "itemName": "Wool Cloth",
+          "icon": "inv_fabric_wool_01",
+          "quality": 1,
+          "count": 3,
+          "vendor": 33,
+          "dropRate": 300
+        }
+      ]
+    },
+    {
+      "name": "Creatura #4520",
+      "npcID": 4520,
+      "totalKills": 1,
+      "totalDrops": 4,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 3,
+          "vendor": 150,
+          "dropRate": 300
+        },
+        {
+          "key": "item:1205",
+          "itemID": 1205,
+          "itemName": "Melon Juice",
+          "icon": "inv_drink_09",
+          "quality": 1,
+          "count": 1,
+          "vendor": 25,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "name": "Creatura #4525",
+      "npcID": 4525,
+      "totalKills": 1,
+      "totalDrops": 3,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 3,
+          "vendor": 150,
+          "dropRate": 300
+        }
+      ]
+    },
+    {
+      "name": "Creatura #4539",
+      "npcID": 4539,
+      "totalKills": 1,
+      "totalDrops": 2,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:5635",
+          "itemID": 5635,
+          "itemName": "Sharp Claw",
+          "icon": "inv_misc_monsterclaw_03",
+          "quality": 1,
+          "count": 1,
+          "vendor": 45,
+          "dropRate": 100
+        },
+        {
+          "key": "item:11394",
+          "itemID": 11394,
+          "itemName": "Bat Heart",
+          "icon": "inv_misc_organ_06",
+          "quality": 0,
+          "count": 1,
+          "vendor": 580,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "name": "Creatura #4541",
+      "npcID": 4541,
+      "totalKills": 1,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:9774",
+          "itemID": 9774,
+          "itemName": "Greenweave Vest of Fire Protection",
+          "icon": "inv_chest_cloth_15",
+          "quality": 2,
+          "count": 1,
+          "vendor": 1374,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "name": "Creatura #4623",
+      "npcID": 4623,
+      "totalKills": 1,
+      "totalDrops": 2,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 2,
+          "vendor": 150,
+          "dropRate": 200
+        }
+      ]
+    },
+    {
+      "name": "Creatura #6168",
+      "npcID": 6168,
+      "totalKills": 1,
+      "totalDrops": 2,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:274152",
+          "itemID": 274152,
+          "itemName": "Roogug's Severed Head",
+          "icon": null,
+          "quality": 3,
+          "count": 2,
+          "vendor": 2073,
+          "dropRate": 200
+        }
+      ]
+    },
+    {
       "name": "Creatura #6427",
       "npcID": 6427,
       "totalKills": 1,
@@ -7716,8 +9802,8 @@
       "drops": []
     },
     {
-      "name": "Darkfang Spider",
-      "npcID": 4413,
+      "name": "Darkfang Lurker",
+      "npcID": 4411,
       "totalKills": 1,
       "totalDrops": 0,
       "sessionsCount": 1,
@@ -7728,6 +9814,31 @@
         "Rog-WoW Forever"
       ],
       "drops": []
+    },
+    {
+      "name": "Death Speaker Jargba",
+      "npcID": null,
+      "totalKills": 1,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:14402",
+          "itemID": 14402,
+          "itemName": "Resilient Bands",
+          "icon": "inv_bracer_01",
+          "quality": 2,
+          "count": 1,
+          "vendor": 837,
+          "dropRate": 100
+        }
+      ]
     },
     {
       "name": "Dragonmaw Shadowwarder",
@@ -7871,6 +9982,31 @@
       ]
     },
     {
+      "name": "Gravelsnout Digger",
+      "npcID": 4113,
+      "totalKills": 1,
+      "totalDrops": 2,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:2592",
+          "itemID": 2592,
+          "itemName": "Wool Cloth",
+          "icon": "inv_fabric_wool_01",
+          "quality": 1,
+          "count": 2,
+          "vendor": 33,
+          "dropRate": 200
+        }
+      ]
+    },
+    {
       "name": "Gravelsnout Forager",
       "npcID": 4114,
       "totalKills": 1,
@@ -7883,6 +10019,41 @@
         "Rog-WoW Forever"
       ],
       "drops": []
+    },
+    {
+      "name": "Gravelsnout Surveyor",
+      "npcID": 4116,
+      "totalKills": 1,
+      "totalDrops": 2,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:14187",
+          "itemID": 14187,
+          "itemName": "Raincaller Cuffs of the Prophet",
+          "icon": "inv_bracer_07",
+          "quality": 2,
+          "count": 1,
+          "vendor": 717,
+          "dropRate": 100
+        },
+        {
+          "key": "item:4538",
+          "itemID": 4538,
+          "itemName": "Snapvine Watermelon",
+          "icon": "inv_misc_food_22",
+          "quality": 1,
+          "count": 1,
+          "vendor": 25,
+          "dropRate": 100
+        }
+      ]
     },
     {
       "name": "Herod",
@@ -8022,13 +10193,13 @@
       ]
     },
     {
-      "name": "Pesterhide Snarler",
-      "npcID": 4249,
+      "name": "Overlord Ramtusk",
+      "npcID": null,
       "totalKills": 1,
       "totalDrops": 0,
       "sessionsCount": 1,
       "zones": [
-        "Thousand Needles"
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -8069,6 +10240,62 @@
           "dropRate": 100
         }
       ]
+    },
+    {
+      "name": "Razorfen Dustweaver",
+      "npcID": null,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Razorfen Spearhide",
+      "npcID": null,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Razorfen Thornweaver",
+      "npcID": 7874,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "The Barrens"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Roogug",
+      "npcID": null,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
     },
     {
       "name": "Shade of the Archmage",
@@ -8341,6 +10568,32 @@
       ]
     },
     {
+      "key": "item:274152",
+      "itemID": 274152,
+      "itemName": "Roogug's Severed Head",
+      "icon": null,
+      "quality": 3,
+      "totalCount": 2,
+      "vendor": 2073,
+      "bestDropRate": 200,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #6168",
+          "npcID": 6168,
+          "count": 2,
+          "mobKills": 1,
+          "dropRate": 200
+        }
+      ]
+    },
+    {
       "key": "item:273040",
       "itemID": 273040,
       "itemName": "Spine of the Devourer",
@@ -8360,6 +10613,32 @@
         {
           "mobName": "Creatura #246008",
           "npcID": 246008,
+          "count": 2,
+          "mobKills": 1,
+          "dropRate": 200
+        }
+      ]
+    },
+    {
+      "key": "item:6681",
+      "itemID": 6681,
+      "itemName": "Thornspike",
+      "icon": "inv_weapon_shortblade_10",
+      "quality": 3,
+      "totalCount": 2,
+      "vendor": 6522,
+      "bestDropRate": 200,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4424",
+          "npcID": 4424,
           "count": 2,
           "mobKills": 1,
           "dropRate": 200
@@ -8415,6 +10694,32 @@
           "count": 1,
           "mobKills": 2,
           "dropRate": 50
+        }
+      ]
+    },
+    {
+      "key": "item:2816",
+      "itemID": 2816,
+      "itemName": "Death Speaker Scepter",
+      "icon": "inv_mace_07",
+      "quality": 3,
+      "totalCount": 1,
+      "vendor": 7175,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4428",
+          "npcID": 4428,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
         }
       ]
     },
@@ -8490,6 +10795,32 @@
         {
           "mobName": "Creatura #245999",
           "npcID": 245999,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "key": "item:6690",
+      "itemID": 6690,
+      "itemName": "Ferine Leggings",
+      "icon": "inv_pants_14",
+      "quality": 3,
+      "totalCount": 1,
+      "vendor": 3946,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4422",
+          "npcID": 4422,
           "count": 1,
           "mobKills": 1,
           "dropRate": 100
@@ -8601,6 +10932,32 @@
       ]
     },
     {
+      "key": "item:251351",
+      "itemID": 251351,
+      "itemName": "Plans: Guard's Chain Helm",
+      "icon": null,
+      "quality": 3,
+      "totalCount": 1,
+      "vendor": 500,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4422",
+          "npcID": 4422,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
       "key": "item:274291",
       "itemID": 274291,
       "itemName": "Polished Skullcap",
@@ -8623,6 +10980,58 @@
           "count": 1,
           "mobKills": 2,
           "dropRate": 50
+        }
+      ]
+    },
+    {
+      "key": "item:6692",
+      "itemID": 6692,
+      "itemName": "Pronged Reaver",
+      "icon": "inv_axe_18",
+      "quality": 3,
+      "totalCount": 1,
+      "vendor": 8681,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4421",
+          "npcID": 4421,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "key": "item:274161",
+      "itemID": 274161,
+      "itemName": "Quillord Mail Leggings",
+      "icon": null,
+      "quality": 3,
+      "totalCount": 1,
+      "vendor": 4836,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4420",
+          "npcID": 4420,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
         }
       ]
     },
@@ -8720,6 +11129,32 @@
       ]
     },
     {
+      "key": "item:14194",
+      "itemID": 14194,
+      "itemName": "Raincaller Cord of the Eagle",
+      "icon": "inv_misc_bandana_01",
+      "quality": 2,
+      "totalCount": 2,
+      "vendor": 756,
+      "bestDropRate": 50,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4514",
+          "npcID": 4514,
+          "count": 2,
+          "mobKills": 4,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
       "key": "item:6599",
       "itemID": 6599,
       "itemName": "Battleforge Shield of the Physician",
@@ -8765,6 +11200,32 @@
         {
           "mobName": "Creatura #4295",
           "npcID": 4295,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
+        }
+      ]
+    },
+    {
+      "key": "item:15132",
+      "itemID": 15132,
+      "itemName": "Cutthroat's Armguards of Intellect",
+      "icon": "inv_bracer_10",
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 1017,
+      "bestDropRate": 33.3,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4538",
+          "npcID": 4538,
           "count": 1,
           "mobKills": 3,
           "dropRate": 33.3
@@ -8876,6 +11337,58 @@
       ]
     },
     {
+      "key": "item:9774",
+      "itemID": 9774,
+      "itemName": "Greenweave Vest of Fire Protection",
+      "icon": "inv_chest_cloth_15",
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 1374,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4541",
+          "npcID": 4541,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "key": "item:15352",
+      "itemID": 15352,
+      "itemName": "Headhunter's Buckler of the Gorilla",
+      "icon": "inv_shield_21",
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 4101,
+      "bestDropRate": 33.3,
+      "sessionsCount": 1,
+      "zones": [
+        "Dustwallow Marsh"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Darkfang Spider",
+          "npcID": 4413,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
+        }
+      ]
+    },
+    {
       "key": "item:15259",
       "itemID": 15259,
       "itemName": "Hefty Battlehammer of the Owl",
@@ -8976,6 +11489,32 @@
           "count": 1,
           "mobKills": 2,
           "dropRate": 50
+        }
+      ]
+    },
+    {
+      "key": "item:15269",
+      "itemID": 15269,
+      "itemName": "Massive Battle Axe of the Bear",
+      "icon": "inv_axe_21",
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 3036,
+      "bestDropRate": 33.3,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4511",
+          "npcID": 4511,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
         }
       ]
     },
@@ -9084,6 +11623,84 @@
       ]
     },
     {
+      "key": "item:14187",
+      "itemID": 14187,
+      "itemName": "Raincaller Cuffs of the Prophet",
+      "icon": "inv_bracer_07",
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 717,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Gravelsnout Surveyor",
+          "npcID": 4116,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "key": "item:14402",
+      "itemID": 14402,
+      "itemName": "Resilient Bands",
+      "icon": "inv_bracer_01",
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 837,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Death Speaker Jargba",
+          "npcID": null,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "key": "item:15118",
+      "itemID": 15118,
+      "itemName": "Rigid Tunic of Healing",
+      "icon": "inv_chest_leather_10",
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 1562,
+      "bestDropRate": 50,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4530",
+          "npcID": 4530,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
       "key": "item:7711",
       "itemID": 7711,
       "itemName": "Robe of Doan",
@@ -9132,6 +11749,32 @@
           "count": 1,
           "mobKills": 38,
           "dropRate": 2.6
+        }
+      ]
+    },
+    {
+      "key": "item:14414",
+      "itemID": 14414,
+      "itemName": "Stonecloth Belt",
+      "icon": "inv_belt_03",
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 1276,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4420",
+          "npcID": 4420,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
         }
       ]
     },
@@ -9188,6 +11831,32 @@
       ]
     },
     {
+      "key": "item:14210",
+      "itemID": 14210,
+      "itemName": "Vital Cape of the Bandit",
+      "icon": "inv_misc_cape_15",
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 1636,
+      "bestDropRate": 33.3,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4538",
+          "npcID": 4538,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
+        }
+      ]
+    },
+    {
       "key": "item:248707",
       "itemID": 248707,
       "itemName": "Waylaid Crate: Journeyman Parts",
@@ -9219,14 +11888,16 @@
       "itemName": "Silk Cloth",
       "icon": "inv_fabric_silk_01",
       "quality": 1,
-      "totalCount": 61,
+      "totalCount": 79,
       "vendor": 150,
       "bestDropRate": 300,
-      "sessionsCount": 3,
+      "sessionsCount": 4,
       "zones": [
         "Arathi Highlands",
         "City of Dalaran",
+        "Razorfen Kraul",
         "Scarlet Monastery",
+        "Thousand Needles",
         "Tirisfal Glades"
       ],
       "characters": [
@@ -9262,6 +11933,13 @@
           "dropRate": 300
         },
         {
+          "mobName": "Creatura #4442",
+          "npcID": 4442,
+          "count": 6,
+          "mobKills": 4,
+          "dropRate": 150
+        },
+        {
           "mobName": "Creatura #4306",
           "npcID": 4306,
           "count": 4,
@@ -9276,11 +11954,32 @@
           "dropRate": 80
         },
         {
+          "mobName": "Creatura #4520",
+          "npcID": 4520,
+          "count": 3,
+          "mobKills": 1,
+          "dropRate": 300
+        },
+        {
+          "mobName": "Creatura #4525",
+          "npcID": 4525,
+          "count": 3,
+          "mobKills": 1,
+          "dropRate": 300
+        },
+        {
           "mobName": "Creatura #6575",
           "npcID": 6575,
           "count": 3,
           "mobKills": 3,
           "dropRate": 100
+        },
+        {
+          "mobName": "Galak Mauler",
+          "npcID": 4095,
+          "count": 3,
+          "mobKills": 4,
+          "dropRate": 75
         },
         {
           "mobName": "Creatura #4283",
@@ -9309,6 +12008,13 @@
           "count": 2,
           "mobKills": 3,
           "dropRate": 66.7
+        },
+        {
+          "mobName": "Creatura #4623",
+          "npcID": 4623,
+          "count": 2,
+          "mobKills": 1,
+          "dropRate": 200
         },
         {
           "mobName": "Creatura #6427",
@@ -9353,11 +12059,118 @@
           "dropRate": 100
         },
         {
+          "mobName": "Creatura #4516",
+          "npcID": 4516,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        },
+        {
           "mobName": "Creatura #6426",
           "npcID": 6426,
           "count": 1,
           "mobKills": 2,
           "dropRate": 50
+        }
+      ]
+    },
+    {
+      "key": "item:2592",
+      "itemID": 2592,
+      "itemName": "Wool Cloth",
+      "icon": "inv_fabric_wool_01",
+      "quality": 1,
+      "totalCount": 21,
+      "vendor": 33,
+      "bestDropRate": 300,
+      "sessionsCount": 4,
+      "zones": [
+        "Razorfen Kraul",
+        "Scarlet Monastery",
+        "Silverpine Forest",
+        "Thousand Needles",
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4287",
+          "npcID": 4287,
+          "count": 3,
+          "mobKills": 7,
+          "dropRate": 42.9
+        },
+        {
+          "mobName": "Creatura #4437",
+          "npcID": 4437,
+          "count": 3,
+          "mobKills": 1,
+          "dropRate": 300
+        },
+        {
+          "mobName": "Creatura #4519",
+          "npcID": 4519,
+          "count": 3,
+          "mobKills": 1,
+          "dropRate": 300
+        },
+        {
+          "mobName": "Dragonmaw Infiltrator",
+          "npcID": 271346,
+          "count": 2,
+          "mobKills": 4,
+          "dropRate": 50
+        },
+        {
+          "mobName": "Dragonmaw Raider",
+          "npcID": 1034,
+          "count": 2,
+          "mobKills": 5,
+          "dropRate": 40
+        },
+        {
+          "mobName": "Dragonmaw Reclaimer",
+          "npcID": 271351,
+          "count": 2,
+          "mobKills": 5,
+          "dropRate": 40
+        },
+        {
+          "mobName": "Gravelsnout Digger",
+          "npcID": 4113,
+          "count": 2,
+          "mobKills": 1,
+          "dropRate": 200
+        },
+        {
+          "mobName": "Creatura #4306",
+          "npcID": 4306,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
+        },
+        {
+          "mobName": "Creatura #6426",
+          "npcID": 6426,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        },
+        {
+          "mobName": "Creatura #6575",
+          "npcID": 6575,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
+        },
+        {
+          "mobName": "Ravenclaw Drudger",
+          "npcID": 1974,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
         }
       ]
     },
@@ -9406,83 +12219,6 @@
           "count": 1,
           "mobKills": 4,
           "dropRate": 25
-        }
-      ]
-    },
-    {
-      "key": "item:2592",
-      "itemID": 2592,
-      "itemName": "Wool Cloth",
-      "icon": "inv_fabric_wool_01",
-      "quality": 1,
-      "totalCount": 13,
-      "vendor": 33,
-      "bestDropRate": 100,
-      "sessionsCount": 3,
-      "zones": [
-        "Scarlet Monastery",
-        "Silverpine Forest",
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Creatura #4287",
-          "npcID": 4287,
-          "count": 3,
-          "mobKills": 7,
-          "dropRate": 42.9
-        },
-        {
-          "mobName": "Dragonmaw Infiltrator",
-          "npcID": 271346,
-          "count": 2,
-          "mobKills": 4,
-          "dropRate": 50
-        },
-        {
-          "mobName": "Dragonmaw Raider",
-          "npcID": 1034,
-          "count": 2,
-          "mobKills": 5,
-          "dropRate": 40
-        },
-        {
-          "mobName": "Dragonmaw Reclaimer",
-          "npcID": 271351,
-          "count": 2,
-          "mobKills": 5,
-          "dropRate": 40
-        },
-        {
-          "mobName": "Creatura #4306",
-          "npcID": 4306,
-          "count": 1,
-          "mobKills": 3,
-          "dropRate": 33.3
-        },
-        {
-          "mobName": "Creatura #6426",
-          "npcID": 6426,
-          "count": 1,
-          "mobKills": 2,
-          "dropRate": 50
-        },
-        {
-          "mobName": "Creatura #6575",
-          "npcID": 6575,
-          "count": 1,
-          "mobKills": 3,
-          "dropRate": 33.3
-        },
-        {
-          "mobName": "Ravenclaw Drudger",
-          "npcID": 1974,
-          "count": 1,
-          "mobKills": 1,
-          "dropRate": 100
         }
       ]
     },
@@ -9601,6 +12337,32 @@
       ]
     },
     {
+      "key": "item:279472",
+      "itemID": 279472,
+      "itemName": "Pristine Pesterhide Pelt",
+      "icon": null,
+      "quality": 1,
+      "totalCount": 5,
+      "vendor": 0,
+      "bestDropRate": 50,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Pesterhide Snarler",
+          "npcID": 4249,
+          "count": 5,
+          "mobKills": 10,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
       "key": "item:3685",
       "itemID": 3685,
       "itemName": "Raptor Egg",
@@ -9710,6 +12472,87 @@
           "count": 1,
           "mobKills": 2,
           "dropRate": 50
+        }
+      ]
+    },
+    {
+      "key": "item:5635",
+      "itemID": 5635,
+      "itemName": "Sharp Claw",
+      "icon": "inv_misc_monsterclaw_03",
+      "quality": 1,
+      "totalCount": 4,
+      "vendor": 45,
+      "bestDropRate": 100,
+      "sessionsCount": 2,
+      "zones": [
+        "Razorfen Kraul",
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4539",
+          "npcID": 4539,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        },
+        {
+          "mobName": "Highperch Consort",
+          "npcID": 4109,
+          "count": 1,
+          "mobKills": 11,
+          "dropRate": 9.1
+        },
+        {
+          "mobName": "Highperch Wyvern",
+          "npcID": 4107,
+          "count": 1,
+          "mobKills": 25,
+          "dropRate": 4
+        },
+        {
+          "mobName": "Pesterhide Snarler",
+          "npcID": 4249,
+          "count": 1,
+          "mobKills": 10,
+          "dropRate": 10
+        }
+      ]
+    },
+    {
+      "key": "item:3172",
+      "itemID": 3172,
+      "itemName": "Boar Intestines",
+      "icon": "inv_misc_organ_05",
+      "quality": 1,
+      "totalCount": 3,
+      "vendor": 18,
+      "bestDropRate": 66.7,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4511",
+          "npcID": 4511,
+          "count": 2,
+          "mobKills": 3,
+          "dropRate": 66.7
+        },
+        {
+          "mobName": "Creatura #4514",
+          "npcID": 4514,
+          "count": 1,
+          "mobKills": 4,
+          "dropRate": 25
         }
       ]
     },
@@ -9933,6 +12776,40 @@
       ]
     },
     {
+      "key": "item:1205",
+      "itemID": 1205,
+      "itemName": "Melon Juice",
+      "icon": "inv_drink_09",
+      "quality": 1,
+      "totalCount": 2,
+      "vendor": 25,
+      "bestDropRate": 100,
+      "sessionsCount": 2,
+      "zones": [
+        "City of Dalaran",
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #247016",
+          "npcID": 247016,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
+        },
+        {
+          "mobName": "Creatura #4520",
+          "npcID": 4520,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
       "key": "item:12184",
       "itemID": 12184,
       "itemName": "Raptor Flesh",
@@ -9993,39 +12870,6 @@
       ]
     },
     {
-      "key": "item:5635",
-      "itemID": 5635,
-      "itemName": "Sharp Claw",
-      "icon": "inv_misc_monsterclaw_03",
-      "quality": 1,
-      "totalCount": 2,
-      "vendor": 45,
-      "bestDropRate": 9.1,
-      "sessionsCount": 1,
-      "zones": [
-        "Thousand Needles"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Highperch Consort",
-          "npcID": 4109,
-          "count": 1,
-          "mobKills": 11,
-          "dropRate": 9.1
-        },
-        {
-          "mobName": "Highperch Wyvern",
-          "npcID": 4107,
-          "count": 1,
-          "mobKills": 25,
-          "dropRate": 4
-        }
-      ]
-    },
-    {
       "key": "item:17124",
       "itemID": 17124,
       "itemName": "Syndicate Emblem",
@@ -10048,6 +12892,32 @@
           "count": 2,
           "mobKills": 2,
           "dropRate": 100
+        }
+      ]
+    },
+    {
+      "key": "item:12205",
+      "itemID": 12205,
+      "itemName": "White Spider Meat",
+      "icon": "inv_misc_food_51",
+      "quality": 1,
+      "totalCount": 2,
+      "vendor": 112,
+      "bestDropRate": 66.7,
+      "sessionsCount": 1,
+      "zones": [
+        "Dustwallow Marsh"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Darkfang Spider",
+          "npcID": 4413,
+          "count": 2,
+          "mobKills": 3,
+          "dropRate": 66.7
         }
       ]
     },
@@ -10241,32 +13111,6 @@
       ]
     },
     {
-      "key": "item:1205",
-      "itemID": 1205,
-      "itemName": "Melon Juice",
-      "icon": "inv_drink_09",
-      "quality": 1,
-      "totalCount": 1,
-      "vendor": 25,
-      "bestDropRate": 33.3,
-      "sessionsCount": 1,
-      "zones": [
-        "City of Dalaran"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Creatura #247016",
-          "npcID": 247016,
-          "count": 1,
-          "mobKills": 3,
-          "dropRate": 33.3
-        }
-      ]
-    },
-    {
       "key": "item:3770",
       "itemID": 3770,
       "itemName": "Mutton Chop",
@@ -10315,6 +13159,58 @@
           "count": 1,
           "mobKills": 2,
           "dropRate": 50
+        }
+      ]
+    },
+    {
+      "key": "item:5792",
+      "itemID": 5792,
+      "itemName": "Razorflank's Medallion",
+      "icon": "inv_jewelry_talisman_01",
+      "quality": 1,
+      "totalCount": 1,
+      "vendor": 0,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4421",
+          "npcID": 4421,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "key": "item:4538",
+      "itemID": 4538,
+      "itemName": "Snapvine Watermelon",
+      "icon": "inv_misc_food_22",
+      "quality": 1,
+      "totalCount": 1,
+      "vendor": 25,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Gravelsnout Surveyor",
+          "npcID": 4116,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
         }
       ]
     },
@@ -10445,6 +13341,32 @@
           "count": 1,
           "mobKills": 3,
           "dropRate": 33.3
+        }
+      ]
+    },
+    {
+      "key": "item:5825",
+      "itemID": 5825,
+      "itemName": "Treshala's Pendant",
+      "icon": "inv_jewelry_necklace_01",
+      "quality": 1,
+      "totalCount": 1,
+      "vendor": 0,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4436",
+          "npcID": 4436,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
         }
       ]
     },
@@ -10674,6 +13596,40 @@
       ]
     },
     {
+      "key": "item:3402",
+      "itemID": 3402,
+      "itemName": "Soft Patch of Fur",
+      "icon": "inv_misc_pelt_bear_ruin_05",
+      "quality": 0,
+      "totalCount": 4,
+      "vendor": 602,
+      "bestDropRate": 50,
+      "sessionsCount": 2,
+      "zones": [
+        "Scarlet Monastery",
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Pesterhide Snarler",
+          "npcID": 4249,
+          "count": 3,
+          "mobKills": 10,
+          "dropRate": 30
+        },
+        {
+          "mobName": "Creatura #4304",
+          "npcID": 4304,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
       "key": "item:5136",
       "itemID": 5136,
       "itemName": "Torn Furry Ear",
@@ -10733,6 +13689,39 @@
         {
           "mobName": "Creatura #247003",
           "npcID": 247003,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
+        }
+      ]
+    },
+    {
+      "key": "item:3403",
+      "itemID": 3403,
+      "itemName": "Ivory Boar Tusk",
+      "icon": "inv_misc_bone_04",
+      "quality": 0,
+      "totalCount": 3,
+      "vendor": 321,
+      "bestDropRate": 50,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4514",
+          "npcID": 4514,
+          "count": 2,
+          "mobKills": 4,
+          "dropRate": 50
+        },
+        {
+          "mobName": "Creatura #4511",
+          "npcID": 4511,
           "count": 1,
           "mobKills": 3,
           "dropRate": 33.3
@@ -10839,6 +13828,40 @@
       ]
     },
     {
+      "key": "item:1822",
+      "itemID": 1822,
+      "itemName": "Cedar Walking Stick",
+      "icon": "inv_staff_08",
+      "quality": 0,
+      "totalCount": 2,
+      "vendor": 1096,
+      "bestDropRate": 50,
+      "sessionsCount": 2,
+      "zones": [
+        "City of Dalaran",
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #255071",
+          "npcID": 255071,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        },
+        {
+          "mobName": "Creatura #4530",
+          "npcID": 4530,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
       "key": "item:6986",
       "itemID": 6986,
       "itemName": "Crimson Lotus",
@@ -10931,6 +13954,39 @@
       ]
     },
     {
+      "key": "item:2295",
+      "itemID": 2295,
+      "itemName": "Large Boar Tusk",
+      "icon": "inv_misc_bone_04",
+      "quality": 0,
+      "totalCount": 2,
+      "vendor": 70,
+      "bestDropRate": 33.3,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4511",
+          "npcID": 4511,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
+        },
+        {
+          "mobName": "Creatura #4514",
+          "npcID": 4514,
+          "count": 1,
+          "mobKills": 4,
+          "dropRate": 25
+        }
+      ]
+    },
+    {
       "key": "item:4428",
       "itemID": 4428,
       "itemName": "Spider Palp",
@@ -10960,6 +14016,32 @@
           "count": 1,
           "mobKills": 4,
           "dropRate": 25
+        }
+      ]
+    },
+    {
+      "key": "item:11394",
+      "itemID": 11394,
+      "itemName": "Bat Heart",
+      "icon": "inv_misc_organ_06",
+      "quality": 0,
+      "totalCount": 1,
+      "vendor": 580,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4539",
+          "npcID": 4539,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
         }
       ]
     },
@@ -11009,32 +14091,6 @@
         {
           "mobName": "Mountain Lion",
           "npcID": 2406,
-          "count": 1,
-          "mobKills": 2,
-          "dropRate": 50
-        }
-      ]
-    },
-    {
-      "key": "item:1822",
-      "itemID": 1822,
-      "itemName": "Cedar Walking Stick",
-      "icon": "inv_staff_08",
-      "quality": 0,
-      "totalCount": 1,
-      "vendor": 1096,
-      "bestDropRate": 50,
-      "sessionsCount": 1,
-      "zones": [
-        "City of Dalaran"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Creatura #255071",
-          "npcID": 255071,
           "count": 1,
           "mobKills": 2,
           "dropRate": 50
@@ -11276,28 +14332,80 @@
       ]
     },
     {
-      "key": "item:3402",
-      "itemID": 3402,
-      "itemName": "Soft Patch of Fur",
-      "icon": "inv_misc_pelt_bear_ruin_05",
+      "key": "item:5741",
+      "itemID": 5741,
+      "itemName": "Rock Chip",
+      "icon": "inv_stone_10",
       "quality": 0,
       "totalCount": 1,
-      "vendor": 602,
+      "vendor": 111,
       "bestDropRate": 50,
       "sessionsCount": 1,
       "zones": [
-        "Scarlet Monastery"
+        "Thousand Needles"
       ],
       "characters": [
         "Rog-WoW Forever"
       ],
       "sources": [
         {
-          "mobName": "Creatura #4304",
-          "npcID": 4304,
+          "mobName": "Thundering Boulderkin",
+          "npcID": 4120,
           "count": 1,
           "mobKills": 2,
           "dropRate": 50
+        }
+      ]
+    },
+    {
+      "key": "item:1826",
+      "itemID": 1826,
+      "itemName": "Rock Maul",
+      "icon": "inv_hammer_09",
+      "quality": 0,
+      "totalCount": 1,
+      "vendor": 1765,
+      "bestDropRate": 25,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4442",
+          "npcID": 4442,
+          "count": 1,
+          "mobKills": 4,
+          "dropRate": 25
+        }
+      ]
+    },
+    {
+      "key": "item:11393",
+      "itemID": 11393,
+      "itemName": "Small Bat Skull",
+      "icon": "inv_misc_bone_orcskull_01",
+      "quality": 0,
+      "totalCount": 1,
+      "vendor": 780,
+      "bestDropRate": 33.3,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4538",
+          "npcID": 4538,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
         }
       ]
     },
@@ -11354,6 +14462,32 @@
       ]
     },
     {
+      "key": "item:2221",
+      "itemID": 2221,
+      "itemName": "Targe Shield",
+      "icon": "inv_shield_09",
+      "quality": 0,
+      "totalCount": 1,
+      "vendor": 910,
+      "bestDropRate": 25,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4442",
+          "npcID": 4442,
+          "count": 1,
+          "mobKills": 4,
+          "dropRate": 25
+        }
+      ]
+    },
+    {
       "key": "item:3778",
       "itemID": 3778,
       "itemName": "Taut Compound Bow",
@@ -11381,6 +14515,214 @@
     }
   ],
   "quests": [
+    {
+      "questID": 707,
+      "title": "Ironband Wants You!",
+      "zone": "Ironforge",
+      "status": "accepted",
+      "timestamp": 1797416376,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
+      "questID": 1050,
+      "title": "Mythology of the Titans",
+      "zone": "Ironforge",
+      "status": "completed",
+      "timestamp": 1797416351,
+      "xpReward": 9167,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
+      "questID": 1252,
+      "title": "Lieutenant Paval Reethe",
+      "zone": "Dustwallow Marsh",
+      "status": "completed",
+      "timestamp": 1797415635,
+      "xpReward": 798,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
+      "questID": 1101,
+      "title": "The Crone of the Kraul",
+      "zone": "Feralas",
+      "status": "completed",
+      "timestamp": 1797415044,
+      "xpReward": 8188,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
+      "questID": 1144,
+      "title": "Willix the Importer",
+      "zone": "Razorfen Kraul",
+      "status": "completed",
+      "timestamp": 1797414262,
+      "xpReward": 7467,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
+      "questID": 1142,
+      "title": "Mortality Wanes",
+      "zone": "Razorfen Kraul",
+      "status": "accepted",
+      "timestamp": 1797414203,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
+      "questID": 1144,
+      "title": "Willix the Importer",
+      "zone": "Razorfen Kraul",
+      "status": "accepted",
+      "timestamp": 1797413743,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
+      "questID": 98156,
+      "title": "Packaged Pristine Pelts",
+      "zone": "Feralas",
+      "status": "accepted",
+      "timestamp": 1797411192,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
+      "questID": 98155,
+      "title": "Pristine Pesterhide Pelts",
+      "zone": "Feralas",
+      "status": "completed",
+      "timestamp": 1797411186,
+      "xpReward": 1900,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
+      "questID": 1101,
+      "title": "The Crone of the Kraul",
+      "zone": "Feralas",
+      "status": "accepted",
+      "timestamp": 1797410529,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
+      "questID": 1100,
+      "title": "Lonebrow's Journal",
+      "zone": "Feralas",
+      "status": "completed",
+      "timestamp": 1797410523,
+      "xpReward": 1350,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
+      "questID": 98155,
+      "title": "Pristine Pesterhide Pelts",
+      "zone": "Feralas",
+      "status": "accepted",
+      "timestamp": 1797410511,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
+      "questID": 1100,
+      "title": "Lonebrow's Journal",
+      "zone": "Thousand Needles",
+      "status": "accepted",
+      "timestamp": 1797410306,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
+      "questID": 6626,
+      "title": "A Host of Evil",
+      "zone": "The Barrens",
+      "status": "accepted",
+      "timestamp": 1797409565,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
+      "questID": 1252,
+      "title": "Lieutenant Paval Reethe",
+      "zone": "Dustwallow Marsh",
+      "status": "accepted",
+      "timestamp": 1797409086,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
+      "questID": 92456,
+      "title": "A Green Sample",
+      "zone": "Stormwind City",
+      "status": "completed",
+      "timestamp": 1797407815,
+      "xpReward": 9682,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
     {
       "questID": 92489,
       "title": "Power Overwhelming",
@@ -11826,6 +15168,54 @@
   ],
   "dungeons": [
     {
+      "name": "Razorfen Kraul",
+      "instanceID": 47,
+      "instanceType": "party",
+      "difficultyName": "",
+      "startTime": 1797411980,
+      "endTime": 1797414556,
+      "duration": 2576,
+      "kills": 122,
+      "completed": false,
+      "bossesCount": 6,
+      "bosses": [
+        {
+          "name": "Aggem Thorncurse",
+          "encounterID": 2774,
+          "timestamp": 1797412423
+        },
+        {
+          "name": "Death Speaker Jargba",
+          "encounterID": 2775,
+          "timestamp": 1797412561
+        },
+        {
+          "name": "Overlord Ramtusk",
+          "encounterID": 2776,
+          "timestamp": 1797412732
+        },
+        {
+          "name": "Roogug",
+          "encounterID": 2773,
+          "timestamp": 1797413013
+        },
+        {
+          "name": "Agathelos the Raging",
+          "encounterID": 2777,
+          "timestamp": 1797413283
+        },
+        {
+          "name": "Charlga Razorflank",
+          "encounterID": 2778,
+          "timestamp": 1797413600
+        }
+      ],
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797407368"
+    },
+    {
       "name": "City of Dalaran",
       "instanceID": 2959,
       "instanceType": "party",
@@ -12010,12 +15400,12 @@
         "Rog-WoW Forever"
       ],
       "rankStart": 178,
-      "rankEnd": 210,
-      "max": 225,
-      "delta": 32,
-      "sessionsCount": 11,
+      "rankEnd": 213,
+      "max": 300,
+      "delta": 35,
+      "sessionsCount": 12,
       "firstSeen": 1797154898,
-      "lastSeen": 1797385062
+      "lastSeen": 1797416886
     },
     {
       "key": "Rog-WoW Forever|skill:186",
@@ -12027,12 +15417,12 @@
         "Rog-WoW Forever"
       ],
       "rankStart": 102,
-      "rankEnd": 130,
+      "rankEnd": 136,
       "max": 225,
-      "delta": 28,
-      "sessionsCount": 11,
+      "delta": 34,
+      "sessionsCount": 12,
       "firstSeen": 1797154898,
-      "lastSeen": 1797385062
+      "lastSeen": 1797416886
     },
     {
       "key": "Rog-WoW Forever|skill:185",
@@ -12047,9 +15437,9 @@
       "rankEnd": 27,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 11,
+      "sessionsCount": 12,
       "firstSeen": 1797154898,
-      "lastSeen": 1797385062
+      "lastSeen": 1797416886
     },
     {
       "key": "Rog-WoW Forever|skill:129",
@@ -12064,9 +15454,9 @@
       "rankEnd": 150,
       "max": 225,
       "delta": 0,
-      "sessionsCount": 11,
+      "sessionsCount": 12,
       "firstSeen": 1797154898,
-      "lastSeen": 1797385062
+      "lastSeen": 1797416886
     },
     {
       "key": "Rog-WoW Forever|skill:356",
@@ -12081,9 +15471,9 @@
       "rankEnd": 1,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 11,
+      "sessionsCount": 12,
       "firstSeen": 1797154898,
-      "lastSeen": 1797385062
+      "lastSeen": 1797416886
     }
   ],
   "gathered": [
@@ -12095,16 +15485,17 @@
       "classID": 7,
       "subclassID": 7,
       "category": "Minerali",
-      "totalCount": 96,
-      "fromObject": 96,
+      "totalCount": 102,
+      "fromObject": 102,
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 25,
-      "sessionsCount": 6,
+      "sessionsCount": 7,
       "zones": [
         "Arathi Highlands",
         "Silverpine Forest",
+        "Thousand Needles",
         "Wetlands"
       ],
       "characters": [
@@ -12119,17 +15510,19 @@
       "classID": 7,
       "subclassID": 5,
       "category": "Stoffe",
-      "totalCount": 61,
+      "totalCount": 79,
       "fromObject": 0,
-      "fromCreature": 61,
+      "fromCreature": 79,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 150,
-      "sessionsCount": 3,
+      "sessionsCount": 4,
       "zones": [
         "Arathi Highlands",
         "City of Dalaran",
+        "Razorfen Kraul",
         "Scarlet Monastery",
+        "Thousand Needles",
         "Tirisfal Glades"
       ],
       "characters": [
@@ -12144,16 +15537,17 @@
       "classID": 7,
       "subclassID": 7,
       "category": "Minerali",
-      "totalCount": 56,
-      "fromObject": 56,
+      "totalCount": 58,
+      "fromObject": 58,
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 15,
-      "sessionsCount": 6,
+      "sessionsCount": 7,
       "zones": [
         "Arathi Highlands",
         "Silverpine Forest",
+        "Thousand Needles",
         "Wetlands"
       ],
       "characters": [
@@ -12190,13 +15584,114 @@
       "classID": 7,
       "subclassID": 9,
       "category": "Erbe",
-      "totalCount": 21,
-      "fromObject": 21,
+      "totalCount": 24,
+      "fromObject": 24,
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 50,
-      "sessionsCount": 5,
+      "sessionsCount": 6,
+      "zones": [
+        "Arathi Highlands",
+        "Thousand Needles",
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2838",
+      "itemID": 2838,
+      "itemName": "Heavy Stone",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "totalCount": 22,
+      "fromObject": 22,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 60,
+      "sessionsCount": 3,
+      "zones": [
+        "Alterac Mountains",
+        "Dustwallow Marsh",
+        "Razorfen Kraul",
+        "Scarlet Monastery",
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2592",
+      "itemID": 2592,
+      "itemName": "Wool Cloth",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 5,
+      "category": "Stoffe",
+      "totalCount": 21,
+      "fromObject": 0,
+      "fromCreature": 21,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 33,
+      "sessionsCount": 4,
+      "zones": [
+        "Razorfen Kraul",
+        "Scarlet Monastery",
+        "Silverpine Forest",
+        "Thousand Needles",
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2772",
+      "itemID": 2772,
+      "itemName": "Iron Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "totalCount": 20,
+      "fromObject": 20,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "sessionsCount": 3,
+      "zones": [
+        "Alterac Mountains",
+        "Dustwallow Marsh",
+        "Razorfen Kraul",
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3356",
+      "itemID": 3356,
+      "itemName": "Kingsblood",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 20,
+      "fromObject": 20,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 30,
+      "sessionsCount": 4,
       "zones": [
         "Arathi Highlands",
         "Thousand Needles",
@@ -12251,9 +15746,9 @@
       ]
     },
     {
-      "key": "item:3356",
-      "itemID": 3356,
-      "itemName": "Kingsblood",
+      "key": "item:3818",
+      "itemID": 3818,
+      "itemName": "Fadeleaf",
       "quality": 1,
       "classID": 7,
       "subclassID": 9,
@@ -12263,11 +15758,13 @@
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 30,
-      "sessionsCount": 3,
+      "vendor": 125,
+      "sessionsCount": 4,
       "zones": [
         "Arathi Highlands",
-        "Wetlands"
+        "Dustwallow Marsh",
+        "Razorfen Kraul",
+        "Scarlet Monastery"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -12312,54 +15809,6 @@
       "sessionsCount": 3,
       "zones": [
         "Arathi Highlands",
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:2838",
-      "itemID": 2838,
-      "itemName": "Heavy Stone",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 7,
-      "category": "Minerali",
-      "totalCount": 13,
-      "fromObject": 13,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 60,
-      "sessionsCount": 2,
-      "zones": [
-        "Alterac Mountains",
-        "Scarlet Monastery",
-        "Thousand Needles"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:2592",
-      "itemID": 2592,
-      "itemName": "Wool Cloth",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 5,
-      "category": "Stoffe",
-      "totalCount": 13,
-      "fromObject": 0,
-      "fromCreature": 13,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 33,
-      "sessionsCount": 3,
-      "zones": [
-        "Scarlet Monastery",
-        "Silverpine Forest",
         "Wetlands"
       ],
       "characters": [
@@ -12437,6 +15886,31 @@
       ]
     },
     {
+      "key": "item:2453",
+      "itemID": 2453,
+      "itemName": "Bruiseweed",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 10,
+      "fromObject": 10,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 25,
+      "sessionsCount": 6,
+      "zones": [
+        "Arathi Highlands",
+        "Hillsbrad Foothills",
+        "Thousand Needles",
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:878",
       "itemID": 878,
       "itemName": "Fist-sized Spinneret",
@@ -12475,76 +15949,6 @@
       "vendor": 0,
       "sessionsCount": 1,
       "zones": [
-        "Thousand Needles"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:3818",
-      "itemID": 3818,
-      "itemName": "Fadeleaf",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 9,
-      "category": "Erbe",
-      "totalCount": 9,
-      "fromObject": 9,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 125,
-      "sessionsCount": 3,
-      "zones": [
-        "Arathi Highlands",
-        "Scarlet Monastery"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:2453",
-      "itemID": 2453,
-      "itemName": "Bruiseweed",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 9,
-      "category": "Erbe",
-      "totalCount": 8,
-      "fromObject": 8,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 25,
-      "sessionsCount": 5,
-      "zones": [
-        "Arathi Highlands",
-        "Hillsbrad Foothills",
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:2772",
-      "itemID": 2772,
-      "itemName": "Iron Ore",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 7,
-      "category": "Minerali",
-      "totalCount": 8,
-      "fromObject": 8,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 150,
-      "sessionsCount": 2,
-      "zones": [
-        "Alterac Mountains",
         "Thousand Needles"
       ],
       "characters": [
@@ -12626,16 +16030,62 @@
       "classID": 7,
       "subclassID": 11,
       "category": "Beni commerciali",
-      "totalCount": 5,
-      "fromObject": 1,
+      "totalCount": 6,
+      "fromObject": 2,
       "fromCreature": 4,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 700,
-      "sessionsCount": 3,
+      "sessionsCount": 4,
       "zones": [
         "Arathi Highlands",
-        "City of Dalaran"
+        "City of Dalaran",
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:1205",
+      "itemID": 1205,
+      "itemName": "Melon Juice",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 5,
+      "category": "Consumabili",
+      "totalCount": 5,
+      "fromObject": 3,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 25,
+      "sessionsCount": 2,
+      "zones": [
+        "City of Dalaran",
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:279472",
+      "itemID": 279472,
+      "itemName": "Pristine Pesterhide Pelt",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 5,
+      "fromObject": 0,
+      "fromCreature": 5,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -12681,6 +16131,28 @@
       "zones": [
         "Arathi Highlands",
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2450",
+      "itemID": 2450,
+      "itemName": "Briarthorn",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 4,
+      "fromObject": 4,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 25,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -12753,6 +16225,52 @@
       ]
     },
     {
+      "key": "item:5635",
+      "itemID": 5635,
+      "itemName": "Sharp Claw",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 11,
+      "category": "Beni commerciali",
+      "totalCount": 4,
+      "fromObject": 0,
+      "fromCreature": 4,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 45,
+      "sessionsCount": 2,
+      "zones": [
+        "Razorfen Kraul",
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3402",
+      "itemID": 3402,
+      "itemName": "Soft Patch of Fur",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 4,
+      "fromObject": 0,
+      "fromCreature": 4,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 602,
+      "sessionsCount": 2,
+      "zones": [
+        "Scarlet Monastery",
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:5136",
       "itemID": 5136,
       "itemName": "Torn Furry Ear",
@@ -12791,6 +16309,28 @@
       "sessionsCount": 1,
       "zones": [
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3172",
+      "itemID": 3172,
+      "itemName": "Boar Intestines",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "totalCount": 3,
+      "fromObject": 0,
+      "fromCreature": 3,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 18,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -12863,6 +16403,29 @@
       ]
     },
     {
+      "key": "item:422",
+      "itemID": 422,
+      "itemName": "Dwarven Mild",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 5,
+      "category": "Consumabili",
+      "totalCount": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 25,
+      "sessionsCount": 2,
+      "zones": [
+        "Razorfen Kraul",
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:4539",
       "itemID": 4539,
       "itemName": "Goldenbark Apple",
@@ -12902,6 +16465,28 @@
       "zones": [
         "City of Dalaran",
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3403",
+      "itemID": 3403,
+      "itemName": "Ivory Boar Tusk",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 3,
+      "fromObject": 0,
+      "fromCreature": 3,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 321,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -13132,6 +16717,29 @@
       ]
     },
     {
+      "key": "item:1822",
+      "itemID": 1822,
+      "itemName": "Cedar Walking Stick",
+      "quality": 0,
+      "classID": 2,
+      "subclassID": 10,
+      "category": "Armi",
+      "totalCount": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1096,
+      "sessionsCount": 2,
+      "zones": [
+        "City of Dalaran",
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:6986",
       "itemID": 6986,
       "itemName": "Crimson Lotus",
@@ -13302,6 +16910,28 @@
       "sessionsCount": 1,
       "zones": [
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2295",
+      "itemID": 2295,
+      "itemName": "Large Boar Tusk",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 70,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -13485,22 +17115,22 @@
       ]
     },
     {
-      "key": "item:5635",
-      "itemID": 5635,
-      "itemName": "Sharp Claw",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 11,
-      "category": "Beni commerciali",
+      "key": "item:274152",
+      "itemID": 274152,
+      "itemName": "Roogug's Severed Head",
+      "quality": 3,
+      "classID": 4,
+      "subclassID": 0,
+      "category": "Armature",
       "totalCount": 2,
       "fromObject": 0,
       "fromCreature": 2,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 45,
+      "vendor": 2073,
       "sessionsCount": 1,
       "zones": [
-        "Thousand Needles"
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -13573,6 +17203,28 @@
       ]
     },
     {
+      "key": "item:6681",
+      "itemID": 6681,
+      "itemName": "Thornspike",
+      "quality": 3,
+      "classID": 2,
+      "subclassID": 15,
+      "category": "Armi",
+      "totalCount": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 6522,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:268416",
       "itemID": 268416,
       "itemName": "Uncommon Herb Seeds",
@@ -13611,6 +17263,28 @@
       "sessionsCount": 1,
       "zones": [
         "City of Dalaran"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:12205",
+      "itemID": 12205,
+      "itemName": "White Spider Meat",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "totalCount": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 112,
+      "sessionsCount": 1,
+      "zones": [
+        "Dustwallow Marsh"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -13699,6 +17373,28 @@
       "sessionsCount": 1,
       "zones": [
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:11394",
+      "itemID": 11394,
+      "itemName": "Bat Heart",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 580,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -13837,28 +17533,6 @@
       ]
     },
     {
-      "key": "item:1822",
-      "itemID": 1822,
-      "itemName": "Cedar Walking Stick",
-      "quality": 0,
-      "classID": 2,
-      "subclassID": 10,
-      "category": "Armi",
-      "totalCount": 1,
-      "fromObject": 0,
-      "fromCreature": 1,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 1096,
-      "sessionsCount": 1,
-      "zones": [
-        "City of Dalaran"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
       "key": "item:9850",
       "itemID": 9850,
       "itemName": "Conjurer's Mantle of Nature Protection",
@@ -13947,6 +17621,50 @@
       ]
     },
     {
+      "key": "item:15132",
+      "itemID": 15132,
+      "itemName": "Cutthroat's Armguards of Intellect",
+      "quality": 2,
+      "classID": 4,
+      "subclassID": 2,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1017,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2816",
+      "itemID": 2816,
+      "itemName": "Death Speaker Scepter",
+      "quality": 3,
+      "classID": 2,
+      "subclassID": 4,
+      "category": "Armi",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 7175,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:5636",
       "itemID": 5636,
       "itemName": "Delicate Feather",
@@ -14029,28 +17747,6 @@
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:422",
-      "itemID": 422,
-      "itemName": "Dwarven Mild",
-      "quality": 1,
-      "classID": 0,
-      "subclassID": 5,
-      "category": "Consumabili",
-      "totalCount": 1,
-      "fromObject": 1,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 25,
-      "sessionsCount": 1,
-      "zones": [
-        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -14183,6 +17879,28 @@
       "sessionsCount": 1,
       "zones": [
         "City of Dalaran"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:6690",
+      "itemID": 6690,
+      "itemName": "Ferine Leggings",
+      "quality": 3,
+      "classID": 4,
+      "subclassID": 2,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 3946,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -14343,6 +18061,50 @@
       ]
     },
     {
+      "key": "item:9774",
+      "itemID": 9774,
+      "itemName": "Greenweave Vest of Fire Protection",
+      "quality": 2,
+      "classID": 4,
+      "subclassID": 1,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1374,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:15352",
+      "itemID": 15352,
+      "itemName": "Headhunter's Buckler of the Gorilla",
+      "quality": 2,
+      "classID": 4,
+      "subclassID": 6,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 4101,
+      "sessionsCount": 1,
+      "zones": [
+        "Dustwallow Marsh"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:280397",
       "itemID": 280397,
       "itemName": "Heart of Golm",
@@ -14381,6 +18143,28 @@
       "sessionsCount": 1,
       "zones": [
         "City of Dalaran"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:5791",
+      "itemID": 5791,
+      "itemName": "Henrig Lonebrow's Journal",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -14629,22 +18413,22 @@
       ]
     },
     {
-      "key": "item:1205",
-      "itemID": 1205,
-      "itemName": "Melon Juice",
-      "quality": 1,
-      "classID": 0,
-      "subclassID": 5,
-      "category": "Consumabili",
+      "key": "item:15269",
+      "itemID": 15269,
+      "itemName": "Massive Battle Axe of the Bear",
+      "quality": 2,
+      "classID": 2,
+      "subclassID": 1,
+      "category": "Armi",
       "totalCount": 1,
       "fromObject": 0,
       "fromCreature": 1,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 25,
+      "vendor": 3036,
       "sessionsCount": 1,
       "zones": [
-        "City of Dalaran"
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -14827,6 +18611,28 @@
       ]
     },
     {
+      "key": "item:251351",
+      "itemID": 251351,
+      "itemName": "Plans: Guard's Chain Helm",
+      "quality": 3,
+      "classID": 9,
+      "subclassID": 4,
+      "category": "Ricette",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 500,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:3869",
       "itemID": 3869,
       "itemName": "Plans: Shadow Crescent Axe",
@@ -14865,6 +18671,94 @@
       "sessionsCount": 1,
       "zones": [
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:6692",
+      "itemID": 6692,
+      "itemName": "Pronged Reaver",
+      "quality": 3,
+      "classID": 2,
+      "subclassID": 0,
+      "category": "Armi",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 8681,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:274161",
+      "itemID": 274161,
+      "itemName": "Quillord Mail Leggings",
+      "quality": 3,
+      "classID": 4,
+      "subclassID": 3,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 4836,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:14194",
+      "itemID": 14194,
+      "itemName": "Raincaller Cord of the Eagle",
+      "quality": 2,
+      "classID": 4,
+      "subclassID": 1,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 756,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:14187",
+      "itemID": 14187,
+      "itemName": "Raincaller Cuffs of the Prophet",
+      "quality": 2,
+      "classID": 4,
+      "subclassID": 1,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 717,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -14937,6 +18831,50 @@
       ]
     },
     {
+      "key": "item:5792",
+      "itemID": 5792,
+      "itemName": "Razorflank's Medallion",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:15118",
+      "itemID": 15118,
+      "itemName": "Rigid Tunic of Healing",
+      "quality": 2,
+      "classID": 4,
+      "subclassID": 2,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1562,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:7711",
       "itemID": 7711,
       "itemName": "Robe of Doan",
@@ -14953,6 +18891,72 @@
       "sessionsCount": 1,
       "zones": [
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:5741",
+      "itemID": 5741,
+      "itemName": "Rock Chip",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 111,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:1826",
+      "itemID": 1826,
+      "itemName": "Rock Maul",
+      "quality": 0,
+      "classID": 2,
+      "subclassID": 5,
+      "category": "Armi",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1765,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:11393",
+      "itemID": 11393,
+      "itemName": "Small Bat Skull",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 780,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -14981,6 +18985,28 @@
       ]
     },
     {
+      "key": "item:4538",
+      "itemID": 4538,
+      "itemName": "Snapvine Watermelon",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 5,
+      "category": "Consumabili",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 25,
+      "sessionsCount": 1,
+      "zones": [
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:5468",
       "itemID": 5468,
       "itemName": "Soft Frenzy Flesh",
@@ -14997,28 +19023,6 @@
       "sessionsCount": 1,
       "zones": [
         "Silverpine Forest"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:3402",
-      "itemID": 3402,
-      "itemName": "Soft Patch of Fur",
-      "quality": 0,
-      "classID": 15,
-      "subclassID": 0,
-      "category": "Miscellanea",
-      "totalCount": 1,
-      "fromObject": 0,
-      "fromCreature": 1,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 602,
-      "sessionsCount": 1,
-      "zones": [
-        "Scarlet Monastery"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -15091,6 +19095,28 @@
       ]
     },
     {
+      "key": "item:14414",
+      "itemID": 14414,
+      "itemName": "Stonecloth Belt",
+      "quality": 2,
+      "classID": 4,
+      "subclassID": 1,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1276,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:9808",
       "itemID": 9808,
       "itemName": "Superior Leggings of Healing",
@@ -15135,6 +19161,28 @@
       ]
     },
     {
+      "key": "item:2452",
+      "itemID": 2452,
+      "itemName": "Swiftthistle",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 15,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:5504",
       "itemID": 5504,
       "itemName": "Tangy Clam Meat",
@@ -15151,6 +19199,28 @@
       "sessionsCount": 1,
       "zones": [
         "Western Plaguelands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2221",
+      "itemID": 2221,
+      "itemName": "Targe Shield",
+      "quality": 0,
+      "classID": 4,
+      "subclassID": 6,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 910,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -15283,6 +19353,72 @@
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:5825",
+      "itemID": 5825,
+      "itemName": "Treshala's Pendant",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:268417",
+      "itemID": 268417,
+      "itemName": "Unusual Herb Seeds",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 90,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:14210",
+      "itemID": 14210,
+      "itemName": "Vital Cape of the Bandit",
+      "quality": 2,
+      "classID": 4,
+      "subclassID": 1,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1636,
+      "sessionsCount": 1,
+      "zones": [
+        "Razorfen Kraul"
       ],
       "characters": [
         "Rog-WoW Forever"

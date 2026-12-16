@@ -1,26 +1,69 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T01:37:49.251Z",
-  "contentHash": "17fffbc2cd15a476",
+  "updatedAt": "2026-12-16T10:28:12.867Z",
+  "contentHash": "7aba680498d6b8aa",
   "totals": {
-    "sessions": 14,
+    "sessions": 15,
     "characters": 1,
-    "duration": 42588,
-    "goldDelta": 187307,
-    "goldPerHour": 15833,
-    "zones": 17,
-    "mobs": 144,
-    "items": 106,
-    "kills": 645,
-    "drops": 304,
-    "questsAccepted": 15,
-    "questsCompleted": 19,
-    "dungeons": 5
+    "duration": 52106,
+    "goldDelta": 221652,
+    "goldPerHour": 15314,
+    "zones": 18,
+    "mobs": 195,
+    "items": 136,
+    "kills": 790,
+    "drops": 380,
+    "questsAccepted": 24,
+    "questsCompleted": 26,
+    "dungeons": 6
   },
   "characters": [
     "Rog-WoW Forever"
   ],
   "sessions": [
+    {
+      "id": "Rog-WoW Forever-1797407368",
+      "file": "Rog-WoW_Forever-1797407368.json",
+      "isLive": false,
+      "character": {
+        "name": "Rog",
+        "realm": "WoW Forever",
+        "fullName": "Rog-WoW Forever",
+        "class": "ROGUE",
+        "classLocalized": "Rogue",
+        "levelStart": 34,
+        "levelEnd": 35,
+        "faction": "Alliance"
+      },
+      "startTime": 1797407368,
+      "endTime": 1797416886,
+      "duration": 9518,
+      "goldStart": 806859,
+      "goldEnd": 841204,
+      "moneyIn": 84499,
+      "moneyOut": 50154,
+      "goldDelta": 34345,
+      "goldPerHour": 12990,
+      "currentZone": "Ironforge",
+      "zonesOrder": [
+        "Stormwind City",
+        "Wetlands",
+        "Dustwallow Marsh",
+        "The Barrens",
+        "Thousand Needles",
+        "Feralas",
+        "Razorfen Kraul",
+        "Dun Morogh",
+        "Ironforge"
+      ],
+      "totals": {
+        "kills": 145,
+        "drops": 76,
+        "questsAccepted": 9,
+        "questsCompleted": 7,
+        "dungeons": 1
+      }
+    },
     {
       "id": "Rog-WoW Forever-1797366644",
       "file": "Rog-WoW_Forever-1797366644.json",
