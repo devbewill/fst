@@ -1,0 +1,84 @@
+{
+  "id": "Slock-WoW Forever-1797518388",
+  "file": "Slock-WoW_Forever-1797518388.json",
+  "isLive": false,
+  "character": {
+    "name": "Slock",
+    "realm": "WoW Forever",
+    "fullName": "Slock-WoW Forever",
+    "class": "WARLOCK",
+    "classLocalized": "Warlock",
+    "levelStart": 36,
+    "levelEnd": 36,
+    "faction": "Alliance"
+  },
+  "startTime": 1797518388,
+  "endTime": 1797518421,
+  "lastUpdateTime": 1797518421,
+  "duration": 33,
+  "goldStart": 454378,
+  "goldEnd": 454378,
+  "moneyIn": 0,
+  "moneyOut": 0,
+  "goldDelta": 0,
+  "goldPerHour": 0,
+  "currentZone": "Ironforge",
+  "zonesOrder": [
+    "Ironforge"
+  ],
+  "zones": {
+    "Ironforge": {
+      "name": "Ironforge",
+      "mapID": 1455,
+      "subZones": [
+        "Ironforge"
+      ],
+      "visits": 1,
+      "timeSpent": 31,
+      "killsTotal": 0,
+      "mobs": []
+    }
+  },
+  "quests": {
+    "accepted": [],
+    "completed": []
+  },
+  "dungeons": [],
+  "skills": [
+    {
+      "key": "skill:185",
+      "name": "Cooking",
+      "id": 185,
+      "rankStart": 171,
+      "rankEnd": 171,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:182",
+      "name": "Herbalism",
+      "id": 182,
+      "rankStart": 199,
+      "rankEnd": 199,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:197",
+      "name": "Tailoring",
+      "id": 197,
+      "rankStart": 126,
+      "rankEnd": 126,
+      "delta": 0,
+      "max": 150
+    }
+  ],
+  "gathering": [],
+  "totals": {
+    "kills": 0,
+    "drops": 0,
+    "questsAccepted": 0,
+    "questsCompleted": 0,
+    "dungeons": 0
+  }
+}

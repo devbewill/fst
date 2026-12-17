@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T14:39:39.683Z",
-  "contentHash": "843d3f98cf385959",
+  "updatedAt": "2026-12-17T14:40:24.997Z",
+  "contentHash": "494601c6e6d62108",
   "totals": {
-    "sessions": 24,
+    "sessions": 25,
     "characters": 2,
-    "duration": 79167,
+    "duration": 79200,
     "goldDelta": 409904,
-    "goldPerHour": 18640,
+    "goldPerHour": 18632,
     "zones": 28,
     "mobs": 243,
     "items": 207,
@@ -22,6 +22,41 @@
     "Slock-WoW Forever"
   ],
   "sessions": [
+    {
+      "id": "Slock-WoW Forever-1797518388",
+      "file": "Slock-WoW_Forever-1797518388.json",
+      "isLive": false,
+      "character": {
+        "name": "Slock",
+        "realm": "WoW Forever",
+        "fullName": "Slock-WoW Forever",
+        "class": "WARLOCK",
+        "classLocalized": "Warlock",
+        "levelStart": 36,
+        "levelEnd": 36,
+        "faction": "Alliance"
+      },
+      "startTime": 1797518388,
+      "endTime": 1797518421,
+      "duration": 33,
+      "goldStart": 454378,
+      "goldEnd": 454378,
+      "moneyIn": 0,
+      "moneyOut": 0,
+      "goldDelta": 0,
+      "goldPerHour": 0,
+      "currentZone": "Ironforge",
+      "zonesOrder": [
+        "Ironforge"
+      ],
+      "totals": {
+        "kills": 0,
+        "drops": 0,
+        "questsAccepted": 0,
+        "questsCompleted": 0,
+        "dungeons": 0
+      }
+    },
     {
       "id": "Rog-WoW Forever-1797512575",
       "file": "Rog-WoW_Forever-1797512575.json",
