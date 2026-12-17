@@ -1,0 +1,596 @@
+{
+  "id": "Rog-WoW Forever-1797539681",
+  "file": "Rog-WoW_Forever-1797539681.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-WoW Forever",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 37,
+    "levelEnd": 37,
+    "faction": "Alliance"
+  },
+  "startTime": 1797539681,
+  "endTime": 1797550224,
+  "lastUpdateTime": 1797550224,
+  "duration": 10543,
+  "goldStart": 1096838,
+  "goldEnd": 1095542,
+  "moneyIn": 0,
+  "moneyOut": 1296,
+  "goldDelta": -1296,
+  "goldPerHour": -443,
+  "currentZone": "Stormwind City",
+  "zonesOrder": [
+    "Stormwind City",
+    "Elwynn Forest",
+    "Burning Steppes",
+    "Searing Gorge",
+    "Dun Morogh",
+    "Ironforge",
+    "Loch Modan",
+    "Wetlands",
+    "Arathi Highlands"
+  ],
+  "zones": {
+    "Stormwind City": {
+      "name": "Stormwind City",
+      "mapID": 1453,
+      "subZones": [
+        "Trade District",
+        "Valley of Heroes"
+      ],
+      "visits": 2,
+      "timeSpent": 580,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Elwynn Forest": {
+      "name": "Elwynn Forest",
+      "mapID": 1429,
+      "subZones": [
+        "Crystal Lake",
+        "Northshire Valley"
+      ],
+      "visits": 1,
+      "timeSpent": 79,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Burning Steppes": {
+      "name": "Burning Steppes",
+      "mapID": 1428,
+      "subZones": [
+        "Blackrock Mountain",
+        "Draco'dar"
+      ],
+      "visits": 1,
+      "timeSpent": 50,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Searing Gorge": {
+      "name": "Searing Gorge",
+      "mapID": 1427,
+      "subZones": [
+        "Firewatch Ridge",
+        "The Cauldron",
+        "The Sea of Cinders"
+      ],
+      "visits": 1,
+      "timeSpent": 50,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Dun Morogh": {
+      "name": "Dun Morogh",
+      "mapID": 1426,
+      "subZones": [
+        "Amberstill Ranch",
+        "Gates of Ironforge",
+        "Kharanos",
+        "Misty Pine Refuge",
+        "North Gate Outpost",
+        "North Gate Pass"
+      ],
+      "visits": 2,
+      "timeSpent": 140,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Ironforge": {
+      "name": "Ironforge",
+      "mapID": 1455,
+      "subZones": [
+        "Ironforge",
+        "The Great Forge"
+      ],
+      "visits": 1,
+      "timeSpent": 232,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Loch Modan": {
+      "name": "Loch Modan",
+      "mapID": 1432,
+      "subZones": [
+        "The Loch"
+      ],
+      "visits": 1,
+      "timeSpent": 30,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Wetlands": {
+      "name": "Wetlands",
+      "mapID": 1437,
+      "subZones": [
+        "Dun Modr",
+        "Mosshide Fen",
+        "The Green Belt"
+      ],
+      "visits": 1,
+      "timeSpent": 90,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Arathi Highlands": {
+      "name": "Arathi Highlands",
+      "mapID": 1417,
+      "subZones": [
+        "Circle of Outer Binding",
+        "Dabyrie's Farmstead",
+        "Refuge Pointe"
+      ],
+      "visits": 1,
+      "timeSpent": 9246,
+      "killsTotal": 15,
+      "mobs": [
+        {
+          "name": "Plains Creeper",
+          "npcID": 2563,
+          "kills": 12,
+          "drops": [
+            {
+              "itemID": 2251,
+              "itemName": "Gooey Spider Leg",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 1,
+              "count": 7,
+              "directCount": 7,
+              "vendor": 12
+            },
+            {
+              "itemID": 1081,
+              "itemName": "Crisp Spider Meat",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 1,
+              "count": 6,
+              "directCount": 6,
+              "vendor": 50
+            },
+            {
+              "itemID": 3182,
+              "itemName": "Spider's Silk",
+              "icon": "spell_nature_web",
+              "quality": 1,
+              "count": 3,
+              "directCount": 3,
+              "vendor": 387
+            },
+            {
+              "itemID": 878,
+              "itemName": "Fist-sized Spinneret",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 0,
+              "count": 5,
+              "directCount": 5,
+              "vendor": 56
+            },
+            {
+              "itemID": 4585,
+              "itemName": "Dripping Spider Mandible",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 0,
+              "count": 4,
+              "directCount": 4,
+              "vendor": 583
+            },
+            {
+              "itemID": 1074,
+              "itemName": "Hard Spider Leg Tip",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 0,
+              "count": 2,
+              "directCount": 2,
+              "vendor": 491
+            }
+          ]
+        },
+        {
+          "name": "Highland Strider",
+          "npcID": 2559,
+          "kills": 2,
+          "drops": [
+            {
+              "itemID": 3685,
+              "itemName": "Raptor Egg",
+              "icon": "inv_egg_03",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 71
+            },
+            {
+              "itemID": 4461,
+              "itemName": "Raptor Hide",
+              "icon": "inv_misc_monsterscales_01",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 208
+            },
+            {
+              "itemID": 211854,
+              "itemName": "Scroll: OMIT KESA",
+              "icon": "inv_scroll_11",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 15
+            }
+          ]
+        },
+        {
+          "name": "Mesa Buzzard",
+          "npcID": 2579,
+          "kills": 1,
+          "drops": [
+            {
+              "itemID": 5116,
+              "itemName": "Long Tail Feather",
+              "icon": "inv_feather_03",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 303
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "quests": {
+    "accepted": [],
+    "completed": []
+  },
+  "dungeons": [],
+  "skills": [
+    {
+      "key": "skill:185",
+      "name": "Cooking",
+      "id": 185,
+      "rankStart": 27,
+      "rankEnd": 27,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:129",
+      "name": "First Aid",
+      "id": 129,
+      "rankStart": 202,
+      "rankEnd": 202,
+      "delta": 0,
+      "max": 225
+    },
+    {
+      "key": "skill:356",
+      "name": "Fishing",
+      "id": 356,
+      "rankStart": 1,
+      "rankEnd": 1,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:182",
+      "name": "Herbalism",
+      "id": 182,
+      "rankStart": 240,
+      "rankEnd": 240,
+      "delta": 0,
+      "max": 300
+    },
+    {
+      "key": "skill:186",
+      "name": "Mining",
+      "id": 186,
+      "rankStart": 164,
+      "rankEnd": 165,
+      "delta": 1,
+      "max": 225
+    }
+  ],
+  "gathering": [
+    {
+      "key": "item:2251",
+      "itemID": 2251,
+      "itemName": "Gooey Spider Leg",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "count": 7,
+      "fromObject": 0,
+      "fromCreature": 7,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 12,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:1081",
+      "itemID": 1081,
+      "itemName": "Crisp Spider Meat",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "count": 6,
+      "fromObject": 0,
+      "fromCreature": 6,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 50,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:878",
+      "itemID": 878,
+      "itemName": "Fist-sized Spinneret",
+      "quality": 0,
+      "classID": 7,
+      "subclassID": 11,
+      "category": "Beni commerciali",
+      "count": 5,
+      "fromObject": 0,
+      "fromCreature": 5,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 56,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:4585",
+      "itemID": 4585,
+      "itemName": "Dripping Spider Mandible",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "count": 4,
+      "fromObject": 0,
+      "fromCreature": 4,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 583,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:2772",
+      "itemID": 2772,
+      "itemName": "Iron Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 4,
+      "fromObject": 4,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:3182",
+      "itemID": 3182,
+      "itemName": "Spider's Silk",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 5,
+      "category": "Stoffe",
+      "count": 3,
+      "fromObject": 0,
+      "fromCreature": 3,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 387,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:2771",
+      "itemID": 2771,
+      "itemName": "Tin Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 25,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:2836",
+      "itemID": 2836,
+      "itemName": "Coarse Stone",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 2,
+      "fromObject": 2,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 15,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:3818",
+      "itemID": 3818,
+      "itemName": "Fadeleaf",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 2,
+      "fromObject": 2,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 125,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:1074",
+      "itemID": 1074,
+      "itemName": "Hard Spider Leg Tip",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "count": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 491,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:2838",
+      "itemID": 2838,
+      "itemName": "Heavy Stone",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 60,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:5116",
+      "itemID": 5116,
+      "itemName": "Long Tail Feather",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 6,
+      "category": "Pelli",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 303,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:3685",
+      "itemID": 3685,
+      "itemName": "Raptor Egg",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 71,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:4461",
+      "itemID": 4461,
+      "itemName": "Raptor Hide",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 6,
+      "category": "Pelli",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 208,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:211854",
+      "itemID": 211854,
+      "itemName": "Scroll: OMIT KESA",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 4,
+      "category": "Consumabili",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 15,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    }
+  ],
+  "totals": {
+    "kills": 15,
+    "drops": 31,
+    "questsAccepted": 0,
+    "questsCompleted": 0,
+    "dungeons": 0
+  }
+}

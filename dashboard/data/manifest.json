@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T16:36:47.304Z",
-  "contentHash": "c8836bbf294130e7",
+  "updatedAt": "2026-12-17T23:30:28.208Z",
+  "contentHash": "454b21cd45f7d319",
   "totals": {
-    "sessions": 26,
+    "sessions": 27,
     "characters": 2,
-    "duration": 81234,
-    "goldDelta": 476674,
-    "goldPerHour": 21124,
+    "duration": 91777,
+    "goldDelta": 475378,
+    "goldPerHour": 18647,
     "zones": 28,
     "mobs": 243,
-    "items": 207,
-    "kills": 1144,
-    "drops": 685,
+    "items": 209,
+    "kills": 1159,
+    "drops": 716,
     "questsAccepted": 53,
     "questsCompleted": 46,
     "dungeons": 6
@@ -22,6 +22,49 @@
     "Slock-WoW Forever"
   ],
   "sessions": [
+    {
+      "id": "Rog-WoW Forever-1797539681",
+      "file": "Rog-WoW_Forever-1797539681.json",
+      "isLive": false,
+      "character": {
+        "name": "Rog",
+        "realm": "WoW Forever",
+        "fullName": "Rog-WoW Forever",
+        "class": "ROGUE",
+        "classLocalized": "Rogue",
+        "levelStart": 37,
+        "levelEnd": 37,
+        "faction": "Alliance"
+      },
+      "startTime": 1797539681,
+      "endTime": 1797550224,
+      "duration": 10543,
+      "goldStart": 1096838,
+      "goldEnd": 1095542,
+      "moneyIn": 0,
+      "moneyOut": 1296,
+      "goldDelta": -1296,
+      "goldPerHour": -443,
+      "currentZone": "Stormwind City",
+      "zonesOrder": [
+        "Stormwind City",
+        "Elwynn Forest",
+        "Burning Steppes",
+        "Searing Gorge",
+        "Dun Morogh",
+        "Ironforge",
+        "Loch Modan",
+        "Wetlands",
+        "Arathi Highlands"
+      ],
+      "totals": {
+        "kills": 15,
+        "drops": 31,
+        "questsAccepted": 0,
+        "questsCompleted": 0,
+        "dungeons": 0
+      }
+    },
     {
       "id": "Rog-WoW Forever-1797523368",
       "file": "Rog-WoW_Forever-1797523368.json",
