@@ -1,0 +1,456 @@
+{
+  "id": "Rog-WoW Forever-1797523368",
+  "file": "Rog-WoW_Forever-1797523368.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-WoW Forever",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 37,
+    "levelEnd": 37,
+    "faction": "Alliance"
+  },
+  "startTime": 1797523368,
+  "endTime": 1797525402,
+  "lastUpdateTime": 1797525402,
+  "duration": 2034,
+  "goldStart": 1030068,
+  "goldEnd": 1096838,
+  "moneyIn": 75509,
+  "moneyOut": 8739,
+  "goldDelta": 66770,
+  "goldPerHour": 118177,
+  "currentZone": "Stormwind City",
+  "zonesOrder": [
+    "Stormwind City",
+    "Elwynn Forest",
+    "Burning Steppes",
+    "Searing Gorge",
+    "Dun Morogh",
+    "Wetlands",
+    "Arathi Highlands"
+  ],
+  "zones": {
+    "Stormwind City": {
+      "name": "Stormwind City",
+      "mapID": 1453,
+      "subZones": [
+        "Trade District",
+        "Valley of Heroes"
+      ],
+      "visits": 2,
+      "timeSpent": 1022,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Elwynn Forest": {
+      "name": "Elwynn Forest",
+      "mapID": 1429,
+      "subZones": [
+        "Crystal Lake",
+        "Northshire Valley",
+        "Northshire Vineyards"
+      ],
+      "visits": 1,
+      "timeSpent": 70,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Burning Steppes": {
+      "name": "Burning Steppes",
+      "mapID": 1428,
+      "subZones": [
+        "Blackrock Mountain",
+        "Blackrock Stronghold",
+        "Draco'dar"
+      ],
+      "visits": 1,
+      "timeSpent": 48,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Searing Gorge": {
+      "name": "Searing Gorge",
+      "mapID": 1427,
+      "subZones": [
+        "Firewatch Ridge",
+        "Grimesilt Dig Site",
+        "The Cauldron",
+        "The Sea of Cinders"
+      ],
+      "visits": 1,
+      "timeSpent": 56,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Dun Morogh": {
+      "name": "Dun Morogh",
+      "mapID": 1426,
+      "subZones": [
+        "Amberstill Ranch",
+        "Kharanos",
+        "Misty Pine Refuge",
+        "The Grizzled Den",
+        "The Tundrid Hills"
+      ],
+      "visits": 1,
+      "timeSpent": 132,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Wetlands": {
+      "name": "Wetlands",
+      "mapID": 1437,
+      "subZones": [
+        "Baradin Bay",
+        "Menethil Bay",
+        "Menethil Harbor",
+        "The Lost Fleet"
+      ],
+      "visits": 1,
+      "timeSpent": 74,
+      "killsTotal": 0,
+      "mobs": []
+    },
+    "Arathi Highlands": {
+      "name": "Arathi Highlands",
+      "mapID": 1417,
+      "subZones": [
+        "Boulderfist Hall",
+        "Circle of Inner Binding",
+        "Circle of Outer Binding",
+        "Refuge Pointe",
+        "Stromgarde Keep",
+        "The Drowned Reef",
+        "Witherbark Village"
+      ],
+      "visits": 1,
+      "timeSpent": 629,
+      "killsTotal": 8,
+      "mobs": [
+        {
+          "name": "Boulderfist Brute",
+          "npcID": 2566,
+          "kills": 3,
+          "drops": [
+            {
+              "itemID": 4306,
+              "itemName": "Silk Cloth",
+              "icon": "inv_fabric_silk_01",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 150
+            }
+          ]
+        },
+        {
+          "name": "Giant Plains Creeper",
+          "npcID": 2565,
+          "kills": 3,
+          "drops": [
+            {
+              "itemID": 1081,
+              "itemName": "Crisp Spider Meat",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 50
+            },
+            {
+              "itemID": 2251,
+              "itemName": "Gooey Spider Leg",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 12
+            },
+            {
+              "itemID": 4585,
+              "itemName": "Dripping Spider Mandible",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 0,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 583
+            },
+            {
+              "itemID": 1074,
+              "itemName": "Hard Spider Leg Tip",
+              "icon": "inv_misc_monsterspidercarapace_01",
+              "quality": 0,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 491
+            }
+          ]
+        },
+        {
+          "name": "Boulderfist Magus",
+          "npcID": 2567,
+          "kills": 1,
+          "drops": [
+            {
+              "itemID": 4338,
+              "itemName": "Mageweave Cloth",
+              "icon": "inv_fabric_mageweave_01",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 250
+            }
+          ]
+        },
+        {
+          "name": "Mesa Buzzard",
+          "npcID": 2579,
+          "kills": 1,
+          "drops": []
+        }
+      ]
+    }
+  },
+  "quests": {
+    "accepted": [
+      {
+        "questID": 79677,
+        "title": "A Quick Grocery Run",
+        "zone": "Arathi Highlands",
+        "timestamp": 1797525036
+      }
+    ],
+    "completed": [
+      {
+        "questID": 79624,
+        "title": "Anyone Can Cook",
+        "zone": "Arathi Highlands",
+        "timestamp": 1797525030,
+        "xpReward": 1550,
+        "moneyReward": 0
+      }
+    ]
+  },
+  "dungeons": [],
+  "skills": [
+    {
+      "key": "skill:185",
+      "name": "Cooking",
+      "id": 185,
+      "rankStart": 27,
+      "rankEnd": 27,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:129",
+      "name": "First Aid",
+      "id": 129,
+      "rankStart": 158,
+      "rankEnd": 202,
+      "delta": 44,
+      "max": 225
+    },
+    {
+      "key": "skill:356",
+      "name": "Fishing",
+      "id": 356,
+      "rankStart": 1,
+      "rankEnd": 1,
+      "delta": 0,
+      "max": 75
+    },
+    {
+      "key": "skill:182",
+      "name": "Herbalism",
+      "id": 182,
+      "rankStart": 240,
+      "rankEnd": 240,
+      "delta": 0,
+      "max": 300
+    },
+    {
+      "key": "skill:186",
+      "name": "Mining",
+      "id": 186,
+      "rankStart": 159,
+      "rankEnd": 164,
+      "delta": 5,
+      "max": 225
+    }
+  ],
+  "gathering": [
+    {
+      "key": "item:2838",
+      "itemID": 2838,
+      "itemName": "Heavy Stone",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 11,
+      "fromObject": 11,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 60,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:2772",
+      "itemID": 2772,
+      "itemName": "Iron Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 11,
+      "fromObject": 11,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:1708",
+      "itemID": 1708,
+      "itemName": "Sweet Nectar",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 5,
+      "category": "Consumabili",
+      "count": 2,
+      "fromObject": 2,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 50,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:1081",
+      "itemID": 1081,
+      "itemName": "Crisp Spider Meat",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 50,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:4585",
+      "itemID": 4585,
+      "itemName": "Dripping Spider Mandible",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 583,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:2251",
+      "itemID": 2251,
+      "itemName": "Gooey Spider Leg",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 12,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:1074",
+      "itemID": 1074,
+      "itemName": "Hard Spider Leg Tip",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 491,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:4338",
+      "itemID": 4338,
+      "itemName": "Mageweave Cloth",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 5,
+      "category": "Stoffe",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 250,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    },
+    {
+      "key": "item:4306",
+      "itemID": 4306,
+      "itemName": "Silk Cloth",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 5,
+      "category": "Stoffe",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "zones": [
+        "Arathi Highlands"
+      ]
+    }
+  ],
+  "totals": {
+    "kills": 8,
+    "drops": 6,
+    "questsAccepted": 1,
+    "questsCompleted": 1,
+    "dungeons": 0
+  }
+}

@@ -2,6 +2,168 @@
   "schemaVersion": 2,
   "farming": [
     {
+      "id": "Rog-WoW Forever-1797523368",
+      "zones": [
+        {
+          "name": "Stormwind City",
+          "seconds": 1022,
+          "mobs": []
+        },
+        {
+          "name": "Elwynn Forest",
+          "seconds": 70,
+          "mobs": []
+        },
+        {
+          "name": "Burning Steppes",
+          "seconds": 48,
+          "mobs": []
+        },
+        {
+          "name": "Searing Gorge",
+          "seconds": 56,
+          "mobs": []
+        },
+        {
+          "name": "Dun Morogh",
+          "seconds": 132,
+          "mobs": []
+        },
+        {
+          "name": "Wetlands",
+          "seconds": 74,
+          "mobs": []
+        },
+        {
+          "name": "Arathi Highlands",
+          "seconds": 629,
+          "mobs": [
+            {
+              "name": "Boulderfist Brute",
+              "kills": 3,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 1,
+                  "vendor": 150,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Giant Plains Creeper",
+              "kills": 3,
+              "drops": [
+                {
+                  "itemID": 1081,
+                  "itemName": "Crisp Spider Meat",
+                  "count": 1,
+                  "vendor": 50,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 2251,
+                  "itemName": "Gooey Spider Leg",
+                  "count": 1,
+                  "vendor": 12,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 4585,
+                  "itemName": "Dripping Spider Mandible",
+                  "count": 1,
+                  "vendor": 583,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 1074,
+                  "itemName": "Hard Spider Leg Tip",
+                  "count": 1,
+                  "vendor": 491,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Boulderfist Magus",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 4338,
+                  "itemName": "Mageweave Cloth",
+                  "count": 1,
+                  "vendor": 250,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Mesa Buzzard",
+              "kills": 1,
+              "drops": []
+            }
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "key": "item:2838",
+          "itemID": 2838,
+          "itemName": "Heavy Stone",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 11,
+          "fromObject": 11,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 60,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:2772",
+          "itemID": 2772,
+          "itemName": "Iron Ore",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 11,
+          "fromObject": 11,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 150,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        },
+        {
+          "key": "item:1708",
+          "itemID": 1708,
+          "itemName": "Sweet Nectar",
+          "quality": 1,
+          "classID": 0,
+          "subclassID": 5,
+          "category": "Consumabili",
+          "count": 2,
+          "fromObject": 2,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 50,
+          "zones": [
+            "Arathi Highlands"
+          ]
+        }
+      ]
+    },
+    {
       "id": "Slock-WoW Forever-1797518388",
       "zones": [
         {
@@ -7692,19 +7854,19 @@
       "class": "ROGUE",
       "classLocalized": "Rogue",
       "faction": "Alliance",
-      "sessionsCount": 23,
-      "totalDuration": 78157,
-      "totalGoldDelta": 410516,
-      "totalKills": 1136,
-      "totalDrops": 679,
-      "questsAccepted": 52,
-      "questsCompleted": 45,
+      "sessionsCount": 24,
+      "totalDuration": 80191,
+      "totalGoldDelta": 477286,
+      "totalKills": 1144,
+      "totalDrops": 685,
+      "questsAccepted": 53,
+      "questsCompleted": 46,
       "dungeonsCount": 6,
       "levelMin": 33,
       "levelMax": 37,
       "firstSeen": 1797012234,
-      "lastSeen": 1797518373,
-      "goldPerHour": 18909
+      "lastSeen": 1797525402,
+      "goldPerHour": 21427
     },
     {
       "fullName": "Slock-WoW Forever",
@@ -7799,12 +7961,12 @@
     {
       "name": "Arathi Highlands",
       "mapID": 1417,
-      "timeSpent": 13778,
-      "visits": 6,
-      "kills": 258,
-      "killsPerHour": 67.4,
-      "dropsCount": 195,
-      "sessionsCount": 5,
+      "timeSpent": 14407,
+      "visits": 7,
+      "kills": 266,
+      "killsPerHour": 66.5,
+      "dropsCount": 201,
+      "sessionsCount": 6,
       "subZones": [
         "Boulder'gor",
         "Boulderfist Hall",
@@ -7858,12 +8020,12 @@
     {
       "name": "Wetlands",
       "mapID": 1437,
-      "timeSpent": 5564,
-      "visits": 19,
+      "timeSpent": 5638,
+      "visits": 20,
       "kills": 50,
-      "killsPerHour": 32.4,
+      "killsPerHour": 31.9,
       "dropsCount": 39,
-      "sessionsCount": 13,
+      "sessionsCount": 14,
       "subZones": [
         "Angerfang Encampment",
         "Baradin Bay",
@@ -8107,6 +8269,32 @@
       ]
     },
     {
+      "name": "Stormwind City",
+      "mapID": 1453,
+      "timeSpent": 4270,
+      "visits": 7,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 6,
+      "subZones": [
+        "Cathedral Square",
+        "Dwarven District",
+        "Mage Quarter",
+        "Old Town",
+        "The Canals",
+        "The Park",
+        "Trade District",
+        "Valley of Heroes",
+        "Wizard's Sanctum"
+      ],
+      "characters": [
+        "Rog-WoW Forever",
+        "Slock-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
       "name": "Thousand Needles",
       "mapID": 1441,
       "timeSpent": 3956,
@@ -8152,32 +8340,6 @@
           "kills": 2
         }
       ]
-    },
-    {
-      "name": "Stormwind City",
-      "mapID": 1453,
-      "timeSpent": 3248,
-      "visits": 5,
-      "kills": 0,
-      "killsPerHour": 0,
-      "dropsCount": 0,
-      "sessionsCount": 5,
-      "subZones": [
-        "Cathedral Square",
-        "Dwarven District",
-        "Mage Quarter",
-        "Old Town",
-        "The Canals",
-        "The Park",
-        "Trade District",
-        "Valley of Heroes",
-        "Wizard's Sanctum"
-      ],
-      "characters": [
-        "Rog-WoW Forever",
-        "Slock-WoW Forever"
-      ],
-      "topMobs": []
     },
     {
       "name": "Tirisfal Glades",
@@ -8361,12 +8523,12 @@
     {
       "name": "Dun Morogh",
       "mapID": 1426,
-      "timeSpent": 611,
-      "visits": 9,
+      "timeSpent": 743,
+      "visits": 10,
       "kills": 0,
       "killsPerHour": 0,
       "dropsCount": 0,
-      "sessionsCount": 7,
+      "sessionsCount": 8,
       "subZones": [
         "Amberstill Ranch",
         "Gates of Ironforge",
@@ -8374,7 +8536,9 @@
         "Kharanos",
         "Misty Pine Refuge",
         "North Gate Outpost",
-        "North Gate Pass"
+        "North Gate Pass",
+        "The Grizzled Den",
+        "The Tundrid Hills"
       ],
       "characters": [
         "Rog-WoW Forever",
@@ -8484,6 +8648,29 @@
       "topMobs": []
     },
     {
+      "name": "Elwynn Forest",
+      "mapID": 1429,
+      "timeSpent": 218,
+      "visits": 4,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 3,
+      "subZones": [
+        "Crystal Lake",
+        "Fargodeep Mine",
+        "Mirror Lake Orchard",
+        "Northshire Valley",
+        "Northshire Vineyards",
+        "Westbrook Garrison"
+      ],
+      "characters": [
+        "Rog-WoW Forever",
+        "Slock-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
       "name": "Dalaran",
       "mapID": 1416,
       "timeSpent": 194,
@@ -8499,20 +8686,39 @@
       "topMobs": []
     },
     {
-      "name": "Elwynn Forest",
-      "mapID": 1429,
-      "timeSpent": 148,
-      "visits": 3,
+      "name": "Searing Gorge",
+      "mapID": 1427,
+      "timeSpent": 116,
+      "visits": 2,
       "kills": 0,
       "killsPerHour": 0,
       "dropsCount": 0,
       "sessionsCount": 2,
       "subZones": [
-        "Fargodeep Mine",
-        "Mirror Lake Orchard",
-        "Northshire Valley",
-        "Northshire Vineyards",
-        "Westbrook Garrison"
+        "Firewatch Ridge",
+        "Grimesilt Dig Site",
+        "The Cauldron",
+        "The Sea of Cinders"
+      ],
+      "characters": [
+        "Rog-WoW Forever",
+        "Slock-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
+      "name": "Burning Steppes",
+      "mapID": 1428,
+      "timeSpent": 89,
+      "visits": 2,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 2,
+      "subZones": [
+        "Blackrock Mountain",
+        "Blackrock Stronghold",
+        "Draco'dar"
       ],
       "characters": [
         "Rog-WoW Forever",
@@ -8537,44 +8743,6 @@
       ],
       "characters": [
         "Rog-WoW Forever"
-      ],
-      "topMobs": []
-    },
-    {
-      "name": "Searing Gorge",
-      "mapID": 1427,
-      "timeSpent": 60,
-      "visits": 1,
-      "kills": 0,
-      "killsPerHour": 0,
-      "dropsCount": 0,
-      "sessionsCount": 1,
-      "subZones": [
-        "Firewatch Ridge",
-        "The Cauldron",
-        "The Sea of Cinders"
-      ],
-      "characters": [
-        "Slock-WoW Forever"
-      ],
-      "topMobs": []
-    },
-    {
-      "name": "Burning Steppes",
-      "mapID": 1428,
-      "timeSpent": 41,
-      "visits": 1,
-      "kills": 0,
-      "killsPerHour": 0,
-      "dropsCount": 0,
-      "sessionsCount": 1,
-      "subZones": [
-        "Blackrock Mountain",
-        "Blackrock Stronghold",
-        "Draco'dar"
-      ],
-      "characters": [
-        "Slock-WoW Forever"
       ],
       "topMobs": []
     },
@@ -10115,6 +10283,81 @@
       "drops": []
     },
     {
+      "name": "Giant Plains Creeper",
+      "npcID": 2565,
+      "totalKills": 10,
+      "totalDrops": 17,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:1207",
+          "itemID": 1207,
+          "itemName": "Murphstar of Spirit",
+          "icon": "inv_mace_15",
+          "quality": 2,
+          "count": 1,
+          "vendor": 9892,
+          "dropRate": 10
+        },
+        {
+          "key": "item:2251",
+          "itemID": 2251,
+          "itemName": "Gooey Spider Leg",
+          "icon": "inv_misc_monsterspidercarapace_01",
+          "quality": 1,
+          "count": 4,
+          "vendor": 12,
+          "dropRate": 40
+        },
+        {
+          "key": "item:1081",
+          "itemID": 1081,
+          "itemName": "Crisp Spider Meat",
+          "icon": "inv_misc_monsterspidercarapace_01",
+          "quality": 1,
+          "count": 3,
+          "vendor": 50,
+          "dropRate": 30
+        },
+        {
+          "key": "item:1074",
+          "itemID": 1074,
+          "itemName": "Hard Spider Leg Tip",
+          "icon": "inv_misc_monsterspidercarapace_01",
+          "quality": 0,
+          "count": 4,
+          "vendor": 491,
+          "dropRate": 40
+        },
+        {
+          "key": "item:878",
+          "itemID": 878,
+          "itemName": "Fist-sized Spinneret",
+          "icon": "inv_misc_monsterspidercarapace_01",
+          "quality": 0,
+          "count": 3,
+          "vendor": 56,
+          "dropRate": 30
+        },
+        {
+          "key": "item:4585",
+          "itemID": 4585,
+          "itemName": "Dripping Spider Mandible",
+          "icon": "inv_misc_monsterspidercarapace_01",
+          "quality": 0,
+          "count": 2,
+          "vendor": 583,
+          "dropRate": 20
+        }
+      ]
+    },
+    {
       "name": "Pesterhide Snarler",
       "npcID": 4249,
       "totalKills": 10,
@@ -10733,81 +10976,6 @@
       ]
     },
     {
-      "name": "Giant Plains Creeper",
-      "npcID": 2565,
-      "totalKills": 7,
-      "totalDrops": 13,
-      "sessionsCount": 1,
-      "zones": [
-        "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "drops": [
-        {
-          "key": "item:1207",
-          "itemID": 1207,
-          "itemName": "Murphstar of Spirit",
-          "icon": "inv_mace_15",
-          "quality": 2,
-          "count": 1,
-          "vendor": 9892,
-          "dropRate": 14.3
-        },
-        {
-          "key": "item:2251",
-          "itemID": 2251,
-          "itemName": "Gooey Spider Leg",
-          "icon": "inv_misc_monsterspidercarapace_01",
-          "quality": 1,
-          "count": 3,
-          "vendor": 12,
-          "dropRate": 42.9
-        },
-        {
-          "key": "item:1081",
-          "itemID": 1081,
-          "itemName": "Crisp Spider Meat",
-          "icon": "inv_misc_monsterspidercarapace_01",
-          "quality": 1,
-          "count": 2,
-          "vendor": 50,
-          "dropRate": 28.6
-        },
-        {
-          "key": "item:878",
-          "itemID": 878,
-          "itemName": "Fist-sized Spinneret",
-          "icon": "inv_misc_monsterspidercarapace_01",
-          "quality": 0,
-          "count": 3,
-          "vendor": 56,
-          "dropRate": 42.9
-        },
-        {
-          "key": "item:1074",
-          "itemID": 1074,
-          "itemName": "Hard Spider Leg Tip",
-          "icon": "inv_misc_monsterspidercarapace_01",
-          "quality": 0,
-          "count": 3,
-          "vendor": 491,
-          "dropRate": 42.9
-        },
-        {
-          "key": "item:4585",
-          "itemID": 4585,
-          "itemName": "Dripping Spider Mandible",
-          "icon": "inv_misc_monsterspidercarapace_01",
-          "quality": 0,
-          "count": 1,
-          "vendor": 583,
-          "dropRate": 14.3
-        }
-      ]
-    },
-    {
       "name": "Greater Kraul Bat",
       "npcID": null,
       "totalKills": 7,
@@ -11047,6 +11215,31 @@
         "Rog-WoW Forever"
       ],
       "drops": []
+    },
+    {
+      "name": "Boulderfist Brute",
+      "npcID": 2566,
+      "totalKills": 5,
+      "totalDrops": 1,
+      "sessionsCount": 3,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 1,
+          "vendor": 150,
+          "dropRate": 20
+        }
+      ]
     },
     {
       "name": "Boulderfist Mauler",
@@ -12446,10 +12639,10 @@
       "drops": []
     },
     {
-      "name": "Boulderfist Brute",
-      "npcID": 2566,
+      "name": "Boulderfist Magus",
+      "npcID": 2567,
       "totalKills": 2,
-      "totalDrops": 0,
+      "totalDrops": 1,
       "sessionsCount": 2,
       "zones": [
         "Arathi Highlands"
@@ -12457,7 +12650,18 @@
       "characters": [
         "Rog-WoW Forever"
       ],
-      "drops": []
+      "drops": [
+        {
+          "key": "item:4338",
+          "itemID": 4338,
+          "itemName": "Mageweave Cloth",
+          "icon": "inv_fabric_mageweave_01",
+          "quality": 1,
+          "count": 1,
+          "vendor": 250,
+          "dropRate": 50
+        }
+      ]
     },
     {
       "name": "Boulderfist Shaman",
@@ -13169,6 +13373,51 @@
       ]
     },
     {
+      "name": "Mesa Buzzard",
+      "npcID": 2579,
+      "totalKills": 2,
+      "totalDrops": 3,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:1529",
+          "itemID": 1529,
+          "itemName": "Jade",
+          "icon": "inv_misc_gem_stone_01",
+          "quality": 2,
+          "count": 1,
+          "vendor": 700,
+          "dropRate": 50
+        },
+        {
+          "key": "item:5636",
+          "itemID": 5636,
+          "itemName": "Delicate Feather",
+          "icon": "inv_feather_10",
+          "quality": 0,
+          "count": 1,
+          "vendor": 75,
+          "dropRate": 50
+        },
+        {
+          "key": "item:5829",
+          "itemID": 5829,
+          "itemName": "Razor-sharp Beak",
+          "icon": "inv_misc_birdbeck_01",
+          "quality": 0,
+          "count": 1,
+          "vendor": 804,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
       "name": "Mountain Lion",
       "npcID": 2406,
       "totalKills": 2,
@@ -13765,20 +14014,6 @@
       "sessionsCount": 1,
       "zones": [
         "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "drops": []
-    },
-    {
-      "name": "Boulderfist Magus",
-      "npcID": 2567,
-      "totalKills": 1,
-      "totalDrops": 0,
-      "sessionsCount": 1,
-      "zones": [
-        "Arathi Highlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -15357,51 +15592,6 @@
       ]
     },
     {
-      "name": "Mesa Buzzard",
-      "npcID": 2579,
-      "totalKills": 1,
-      "totalDrops": 3,
-      "sessionsCount": 1,
-      "zones": [
-        "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "drops": [
-        {
-          "key": "item:1529",
-          "itemID": 1529,
-          "itemName": "Jade",
-          "icon": "inv_misc_gem_stone_01",
-          "quality": 2,
-          "count": 1,
-          "vendor": 700,
-          "dropRate": 100
-        },
-        {
-          "key": "item:5636",
-          "itemID": 5636,
-          "itemName": "Delicate Feather",
-          "icon": "inv_feather_10",
-          "quality": 0,
-          "count": 1,
-          "vendor": 75,
-          "dropRate": 100
-        },
-        {
-          "key": "item:5829",
-          "itemID": 5829,
-          "itemName": "Razor-sharp Beak",
-          "icon": "inv_misc_birdbeck_01",
-          "quality": 0,
-          "count": 1,
-          "vendor": 804,
-          "dropRate": 100
-        }
-      ]
-    },
-    {
       "name": "Mosh'Ogg Witch Doctor",
       "npcID": 1144,
       "totalKills": 1,
@@ -16418,7 +16608,7 @@
       "quality": 2,
       "totalCount": 4,
       "vendor": 700,
-      "bestDropRate": 100,
+      "bestDropRate": 66.7,
       "sessionsCount": 3,
       "zones": [
         "Arathi Highlands",
@@ -16439,8 +16629,8 @@
           "mobName": "Mesa Buzzard",
           "npcID": 2579,
           "count": 1,
-          "mobKills": 1,
-          "dropRate": 100
+          "mobKills": 2,
+          "dropRate": 50
         },
         {
           "mobName": "Syndicate Pathstalker",
@@ -17083,7 +17273,7 @@
       "quality": 2,
       "totalCount": 1,
       "vendor": 9892,
-      "bestDropRate": 14.3,
+      "bestDropRate": 10,
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
@@ -17096,8 +17286,8 @@
           "mobName": "Giant Plains Creeper",
           "npcID": 2565,
           "count": 1,
-          "mobKills": 7,
-          "dropRate": 14.3
+          "mobKills": 10,
+          "dropRate": 10
         }
       ]
     },
@@ -17575,10 +17765,10 @@
       "itemName": "Silk Cloth",
       "icon": "inv_fabric_silk_01",
       "quality": 1,
-      "totalCount": 178,
+      "totalCount": 179,
       "vendor": 150,
       "bestDropRate": 300,
-      "sessionsCount": 12,
+      "sessionsCount": 13,
       "zones": [
         "Arathi Highlands",
         "City of Dalaran",
@@ -17857,6 +18047,13 @@
           "count": 2,
           "mobKills": 7,
           "dropRate": 28.6
+        },
+        {
+          "mobName": "Boulderfist Brute",
+          "npcID": 2566,
+          "count": 1,
+          "mobKills": 5,
+          "dropRate": 20
         },
         {
           "mobName": "Creatura #255069",
@@ -18139,10 +18336,10 @@
       "itemName": "Gooey Spider Leg",
       "icon": "inv_misc_monsterspidercarapace_01",
       "quality": 1,
-      "totalCount": 13,
+      "totalCount": 14,
       "vendor": 12,
       "bestDropRate": 50,
-      "sessionsCount": 3,
+      "sessionsCount": 4,
       "zones": [
         "Arathi Highlands",
         "Wetlands"
@@ -18168,9 +18365,9 @@
         {
           "mobName": "Giant Plains Creeper",
           "npcID": 2565,
-          "count": 3,
-          "mobKills": 7,
-          "dropRate": 42.9
+          "count": 4,
+          "mobKills": 10,
+          "dropRate": 40
         },
         {
           "mobName": "Leech Stalker",
@@ -18187,10 +18384,10 @@
       "itemName": "Crisp Spider Meat",
       "icon": "inv_misc_monsterspidercarapace_01",
       "quality": 1,
-      "totalCount": 12,
+      "totalCount": 13,
       "vendor": 50,
       "bestDropRate": 50,
-      "sessionsCount": 3,
+      "sessionsCount": 4,
       "zones": [
         "Arathi Highlands",
         "Wetlands"
@@ -18216,9 +18413,9 @@
         {
           "mobName": "Giant Plains Creeper",
           "npcID": 2565,
-          "count": 2,
-          "mobKills": 7,
-          "dropRate": 28.6
+          "count": 3,
+          "mobKills": 10,
+          "dropRate": 30
         },
         {
           "mobName": "Leech Stalker",
@@ -18410,6 +18607,69 @@
       ]
     },
     {
+      "key": "item:4338",
+      "itemID": 4338,
+      "itemName": "Mageweave Cloth",
+      "icon": "inv_fabric_mageweave_01",
+      "quality": 1,
+      "totalCount": 7,
+      "vendor": 250,
+      "bestDropRate": 200,
+      "sessionsCount": 6,
+      "zones": [
+        "Arathi Highlands",
+        "Scarlet Monastery",
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Creatura #4298",
+          "npcID": 4298,
+          "count": 2,
+          "mobKills": 1,
+          "dropRate": 200
+        },
+        {
+          "mobName": "Bloodscalp Headhunter",
+          "npcID": 671,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        },
+        {
+          "mobName": "Boulderfist Magus",
+          "npcID": 2567,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        },
+        {
+          "mobName": "Syndicate Conjuror",
+          "npcID": 2590,
+          "count": 1,
+          "mobKills": 29,
+          "dropRate": 3.4
+        },
+        {
+          "mobName": "Syndicate Mercenary",
+          "npcID": 2589,
+          "count": 1,
+          "mobKills": 13,
+          "dropRate": 7.7
+        },
+        {
+          "mobName": "Witherbark Headhunter",
+          "npcID": 2556,
+          "count": 1,
+          "mobKills": 16,
+          "dropRate": 6.3
+        }
+      ]
+    },
+    {
       "key": "item:1708",
       "itemID": 1708,
       "itemName": "Sweet Nectar",
@@ -18469,62 +18729,6 @@
           "count": 1,
           "mobKills": 63,
           "dropRate": 1.6
-        }
-      ]
-    },
-    {
-      "key": "item:4338",
-      "itemID": 4338,
-      "itemName": "Mageweave Cloth",
-      "icon": "inv_fabric_mageweave_01",
-      "quality": 1,
-      "totalCount": 6,
-      "vendor": 250,
-      "bestDropRate": 200,
-      "sessionsCount": 5,
-      "zones": [
-        "Arathi Highlands",
-        "Scarlet Monastery",
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Creatura #4298",
-          "npcID": 4298,
-          "count": 2,
-          "mobKills": 1,
-          "dropRate": 200
-        },
-        {
-          "mobName": "Bloodscalp Headhunter",
-          "npcID": 671,
-          "count": 1,
-          "mobKills": 1,
-          "dropRate": 100
-        },
-        {
-          "mobName": "Syndicate Conjuror",
-          "npcID": 2590,
-          "count": 1,
-          "mobKills": 29,
-          "dropRate": 3.4
-        },
-        {
-          "mobName": "Syndicate Mercenary",
-          "npcID": 2589,
-          "count": 1,
-          "mobKills": 13,
-          "dropRate": 7.7
-        },
-        {
-          "mobName": "Witherbark Headhunter",
-          "npcID": 2556,
-          "count": 1,
-          "mobKills": 16,
-          "dropRate": 6.3
         }
       ]
     },
@@ -20637,6 +20841,39 @@
       ]
     },
     {
+      "key": "item:1074",
+      "itemID": 1074,
+      "itemName": "Hard Spider Leg Tip",
+      "icon": "inv_misc_monsterspidercarapace_01",
+      "quality": 0,
+      "totalCount": 12,
+      "vendor": 491,
+      "bestDropRate": 44.4,
+      "sessionsCount": 3,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Plains Creeper",
+          "npcID": 2563,
+          "count": 8,
+          "mobKills": 18,
+          "dropRate": 44.4
+        },
+        {
+          "mobName": "Giant Plains Creeper",
+          "npcID": 2565,
+          "count": 4,
+          "mobKills": 10,
+          "dropRate": 40
+        }
+      ]
+    },
+    {
       "key": "item:878",
       "itemID": 878,
       "itemName": "Fist-sized Spinneret",
@@ -20644,7 +20881,7 @@
       "quality": 0,
       "totalCount": 11,
       "vendor": 56,
-      "bestDropRate": 42.9,
+      "bestDropRate": 33.3,
       "sessionsCount": 4,
       "zones": [
         "Arathi Highlands",
@@ -20665,8 +20902,8 @@
           "mobName": "Giant Plains Creeper",
           "npcID": 2565,
           "count": 3,
-          "mobKills": 7,
-          "dropRate": 42.9
+          "mobKills": 10,
+          "dropRate": 30
         },
         {
           "mobName": "Cave Stalker",
@@ -20674,39 +20911,6 @@
           "count": 2,
           "mobKills": 8,
           "dropRate": 25
-        }
-      ]
-    },
-    {
-      "key": "item:1074",
-      "itemID": 1074,
-      "itemName": "Hard Spider Leg Tip",
-      "icon": "inv_misc_monsterspidercarapace_01",
-      "quality": 0,
-      "totalCount": 11,
-      "vendor": 491,
-      "bestDropRate": 44.4,
-      "sessionsCount": 2,
-      "zones": [
-        "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Plains Creeper",
-          "npcID": 2563,
-          "count": 8,
-          "mobKills": 18,
-          "dropRate": 44.4
-        },
-        {
-          "mobName": "Giant Plains Creeper",
-          "npcID": 2565,
-          "count": 3,
-          "mobKills": 7,
-          "dropRate": 42.9
         }
       ]
     },
@@ -20935,6 +21139,39 @@
           "count": 1,
           "mobKills": 16,
           "dropRate": 6.3
+        }
+      ]
+    },
+    {
+      "key": "item:4585",
+      "itemID": 4585,
+      "itemName": "Dripping Spider Mandible",
+      "icon": "inv_misc_monsterspidercarapace_01",
+      "quality": 0,
+      "totalCount": 3,
+      "vendor": 583,
+      "bestDropRate": 20,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Giant Plains Creeper",
+          "npcID": 2565,
+          "count": 2,
+          "mobKills": 10,
+          "dropRate": 20
+        },
+        {
+          "mobName": "Plains Creeper",
+          "npcID": 2563,
+          "count": 1,
+          "mobKills": 18,
+          "dropRate": 5.6
         }
       ]
     },
@@ -21168,39 +21405,6 @@
           "count": 1,
           "mobKills": 2,
           "dropRate": 50
-        }
-      ]
-    },
-    {
-      "key": "item:4585",
-      "itemID": 4585,
-      "itemName": "Dripping Spider Mandible",
-      "icon": "inv_misc_monsterspidercarapace_01",
-      "quality": 0,
-      "totalCount": 2,
-      "vendor": 583,
-      "bestDropRate": 14.3,
-      "sessionsCount": 1,
-      "zones": [
-        "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Giant Plains Creeper",
-          "npcID": 2565,
-          "count": 1,
-          "mobKills": 7,
-          "dropRate": 14.3
-        },
-        {
-          "mobName": "Plains Creeper",
-          "npcID": 2563,
-          "count": 1,
-          "mobKills": 18,
-          "dropRate": 5.6
         }
       ]
     },
@@ -21486,7 +21690,7 @@
       "quality": 0,
       "totalCount": 1,
       "vendor": 75,
-      "bestDropRate": 100,
+      "bestDropRate": 50,
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
@@ -21499,8 +21703,8 @@
           "mobName": "Mesa Buzzard",
           "npcID": 2579,
           "count": 1,
-          "mobKills": 1,
-          "dropRate": 100
+          "mobKills": 2,
+          "dropRate": 50
         }
       ]
     },
@@ -21902,7 +22106,7 @@
       "quality": 0,
       "totalCount": 1,
       "vendor": 804,
-      "bestDropRate": 100,
+      "bestDropRate": 50,
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
@@ -21915,8 +22119,8 @@
           "mobName": "Mesa Buzzard",
           "npcID": 2579,
           "count": 1,
-          "mobKills": 1,
-          "dropRate": 100
+          "mobKills": 2,
+          "dropRate": 50
         }
       ]
     },
@@ -22182,6 +22386,32 @@
     }
   ],
   "quests": [
+    {
+      "questID": 79677,
+      "title": "A Quick Grocery Run",
+      "zone": "Arathi Highlands",
+      "status": "accepted",
+      "timestamp": 1797525036,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797523368"
+    },
+    {
+      "questID": 79624,
+      "title": "Anyone Can Cook",
+      "zone": "Arathi Highlands",
+      "status": "completed",
+      "timestamp": 1797525030,
+      "xpReward": 1550,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797523368"
+    },
     {
       "questID": 201,
       "title": "Investigate the Camp",
@@ -23681,9 +23911,9 @@
       "rankEnd": 240,
       "max": 300,
       "delta": 62,
-      "sessionsCount": 20,
+      "sessionsCount": 21,
       "firstSeen": 1797154898,
-      "lastSeen": 1797518373
+      "lastSeen": 1797525402
     },
     {
       "key": "Rog-WoW Forever|skill:186",
@@ -23695,12 +23925,12 @@
         "Rog-WoW Forever"
       ],
       "rankStart": 102,
-      "rankEnd": 159,
+      "rankEnd": 164,
       "max": 225,
-      "delta": 57,
-      "sessionsCount": 20,
+      "delta": 62,
+      "sessionsCount": 21,
       "firstSeen": 1797154898,
-      "lastSeen": 1797518373
+      "lastSeen": 1797525402
     },
     {
       "key": "Rog-WoW Forever|skill:129",
@@ -23712,12 +23942,12 @@
         "Rog-WoW Forever"
       ],
       "rankStart": 150,
-      "rankEnd": 158,
+      "rankEnd": 202,
       "max": 225,
-      "delta": 8,
-      "sessionsCount": 20,
+      "delta": 52,
+      "sessionsCount": 21,
       "firstSeen": 1797154898,
-      "lastSeen": 1797518373
+      "lastSeen": 1797525402
     },
     {
       "key": "Rog-WoW Forever|skill:185",
@@ -23732,9 +23962,9 @@
       "rankEnd": 27,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 20,
+      "sessionsCount": 21,
       "firstSeen": 1797154898,
-      "lastSeen": 1797518373
+      "lastSeen": 1797525402
     },
     {
       "key": "Rog-WoW Forever|skill:356",
@@ -23749,9 +23979,9 @@
       "rankEnd": 1,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 20,
+      "sessionsCount": 21,
       "firstSeen": 1797154898,
-      "lastSeen": 1797518373
+      "lastSeen": 1797525402
     },
     {
       "key": "Slock-WoW Forever|skill:185",
@@ -23814,13 +24044,13 @@
       "classID": 7,
       "subclassID": 5,
       "category": "Stoffe",
-      "totalCount": 178,
+      "totalCount": 179,
       "fromObject": 0,
-      "fromCreature": 178,
+      "fromCreature": 179,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 150,
-      "sessionsCount": 12,
+      "sessionsCount": 13,
       "zones": [
         "Arathi Highlands",
         "City of Dalaran",
@@ -23868,13 +24098,13 @@
       "classID": 7,
       "subclassID": 7,
       "category": "Minerali",
-      "totalCount": 87,
-      "fromObject": 87,
+      "totalCount": 98,
+      "fromObject": 98,
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 150,
-      "sessionsCount": 9,
+      "sessionsCount": 10,
       "zones": [
         "Alterac Mountains",
         "Arathi Highlands",
@@ -23895,13 +24125,13 @@
       "classID": 7,
       "subclassID": 7,
       "category": "Minerali",
-      "totalCount": 79,
-      "fromObject": 79,
+      "totalCount": 90,
+      "fromObject": 90,
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 60,
-      "sessionsCount": 8,
+      "sessionsCount": 9,
       "zones": [
         "Alterac Mountains",
         "Arathi Highlands",
@@ -24184,6 +24414,29 @@
       ]
     },
     {
+      "key": "item:2251",
+      "itemID": 2251,
+      "itemName": "Gooey Spider Leg",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "totalCount": 14,
+      "fromObject": 0,
+      "fromCreature": 14,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 12,
+      "sessionsCount": 4,
+      "zones": [
+        "Arathi Highlands",
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:5137",
       "itemID": 5137,
       "itemName": "Bright Eyeball",
@@ -24206,9 +24459,9 @@
       ]
     },
     {
-      "key": "item:2251",
-      "itemID": 2251,
-      "itemName": "Gooey Spider Leg",
+      "key": "item:1081",
+      "itemID": 1081,
+      "itemName": "Crisp Spider Meat",
       "quality": 1,
       "classID": 7,
       "subclassID": 8,
@@ -24218,8 +24471,8 @@
       "fromCreature": 13,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 12,
-      "sessionsCount": 3,
+      "vendor": 50,
+      "sessionsCount": 4,
       "zones": [
         "Arathi Highlands",
         "Wetlands"
@@ -24229,23 +24482,46 @@
       ]
     },
     {
-      "key": "item:1081",
-      "itemID": 1081,
-      "itemName": "Crisp Spider Meat",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 8,
-      "category": "Cibo e pesce",
+      "key": "item:1074",
+      "itemID": 1074,
+      "itemName": "Hard Spider Leg Tip",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
       "totalCount": 12,
       "fromObject": 0,
       "fromCreature": 12,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 50,
+      "vendor": 491,
       "sessionsCount": 3,
       "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:1708",
+      "itemID": 1708,
+      "itemName": "Sweet Nectar",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 5,
+      "category": "Consumabili",
+      "totalCount": 12,
+      "fromObject": 5,
+      "fromCreature": 7,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 50,
+      "sessionsCount": 5,
+      "zones": [
         "Arathi Highlands",
-        "Wetlands"
+        "Scarlet Monastery",
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -24269,28 +24545,6 @@
       "zones": [
         "Arathi Highlands",
         "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:1074",
-      "itemID": 1074,
-      "itemName": "Hard Spider Leg Tip",
-      "quality": 0,
-      "classID": 15,
-      "subclassID": 0,
-      "category": "Miscellanea",
-      "totalCount": 11,
-      "fromObject": 0,
-      "fromCreature": 11,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 491,
-      "sessionsCount": 2,
-      "zones": [
-        "Arathi Highlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -24360,30 +24614,6 @@
       "sessionsCount": 3,
       "zones": [
         "Arathi Highlands",
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:1708",
-      "itemID": 1708,
-      "itemName": "Sweet Nectar",
-      "quality": 1,
-      "classID": 0,
-      "subclassID": 5,
-      "category": "Consumabili",
-      "totalCount": 10,
-      "fromObject": 3,
-      "fromCreature": 7,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 50,
-      "sessionsCount": 4,
-      "zones": [
-        "Arathi Highlands",
-        "Scarlet Monastery",
         "Stranglethorn Vale"
       ],
       "characters": [
@@ -24573,6 +24803,30 @@
       ]
     },
     {
+      "key": "item:4338",
+      "itemID": 4338,
+      "itemName": "Mageweave Cloth",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 5,
+      "category": "Stoffe",
+      "totalCount": 7,
+      "fromObject": 0,
+      "fromCreature": 7,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 250,
+      "sessionsCount": 6,
+      "zones": [
+        "Arathi Highlands",
+        "Scarlet Monastery",
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:1529",
       "itemID": 1529,
       "itemName": "Jade",
@@ -24591,30 +24845,6 @@
         "Arathi Highlands",
         "City of Dalaran",
         "Razorfen Kraul"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:4338",
-      "itemID": 4338,
-      "itemName": "Mageweave Cloth",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 5,
-      "category": "Stoffe",
-      "totalCount": 6,
-      "fromObject": 0,
-      "fromCreature": 6,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 250,
-      "sessionsCount": 5,
-      "zones": [
-        "Arathi Highlands",
-        "Scarlet Monastery",
-        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -25273,6 +25503,28 @@
       ]
     },
     {
+      "key": "item:4585",
+      "itemID": 4585,
+      "itemName": "Dripping Spider Mandible",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 3,
+      "fromObject": 0,
+      "fromCreature": 3,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 583,
+      "sessionsCount": 2,
+      "zones": [
+        "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:6438",
       "itemID": 6438,
       "itemName": "Dull Elemental Bracer",
@@ -25582,28 +25834,6 @@
       "zones": [
         "City of Dalaran",
         "Razorfen Kraul"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:4585",
-      "itemID": 4585,
-      "itemName": "Dripping Spider Mandible",
-      "quality": 0,
-      "classID": 15,
-      "subclassID": 0,
-      "category": "Miscellanea",
-      "totalCount": 2,
-      "fromObject": 0,
-      "fromCreature": 2,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 583,
-      "sessionsCount": 1,
-      "zones": [
-        "Arathi Highlands"
       ],
       "characters": [
         "Rog-WoW Forever"
