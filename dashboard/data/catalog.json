@@ -2,6 +2,506 @@
   "schemaVersion": 2,
   "farming": [
     {
+      "id": "Rog-WoW Forever-1797512575",
+      "zones": [
+        {
+          "name": "Stranglethorn Vale",
+          "seconds": 4463,
+          "mobs": [
+            {
+              "name": "Bloodscalp Shaman",
+              "kills": 14,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 7,
+                  "vendor": 150,
+                  "directCount": 7
+                },
+                {
+                  "itemID": 1519,
+                  "itemName": "Bloodscalp Ear",
+                  "count": 6,
+                  "vendor": 0,
+                  "directCount": 6
+                },
+                {
+                  "itemID": 2725,
+                  "itemName": "Green Hills of Stranglethorn - Page 1",
+                  "count": 1,
+                  "vendor": 375,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 2744,
+                  "itemName": "Green Hills of Stranglethorn - Page 20",
+                  "count": 1,
+                  "vendor": 375,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 2730,
+                  "itemName": "Green Hills of Stranglethorn - Page 6",
+                  "count": 1,
+                  "vendor": 375,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 3771,
+                  "itemName": "Wild Hog Shank",
+                  "count": 1,
+                  "vendor": 50,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 2592,
+                  "itemName": "Wool Cloth",
+                  "count": 1,
+                  "vendor": 33,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 1520,
+                  "itemName": "Troll Sweat",
+                  "count": 1,
+                  "vendor": 71,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Bloodscalp Axe Thrower",
+              "kills": 13,
+              "drops": [
+                {
+                  "itemID": 4052,
+                  "itemName": "Insignia Cap",
+                  "count": 1,
+                  "vendor": 2699,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 4040,
+                  "itemName": "Nightsky Gloves",
+                  "count": 1,
+                  "vendor": 1347,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 7,
+                  "vendor": 150,
+                  "directCount": 7
+                },
+                {
+                  "itemID": 1519,
+                  "itemName": "Bloodscalp Ear",
+                  "count": 4,
+                  "vendor": 0,
+                  "directCount": 4
+                },
+                {
+                  "itemID": 2290,
+                  "itemName": "Scroll of Intellect II",
+                  "count": 1,
+                  "vendor": 75,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 16883,
+                  "itemName": "Worn Junkbox",
+                  "count": 1,
+                  "vendor": 0,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 3798,
+                  "itemName": "Interlaced Shoulderpads",
+                  "count": 1,
+                  "vendor": 902,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Bloodscalp Warrior",
+              "kills": 10,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 7,
+                  "vendor": 150,
+                  "directCount": 7
+                },
+                {
+                  "itemID": 1519,
+                  "itemName": "Bloodscalp Ear",
+                  "count": 5,
+                  "vendor": 0,
+                  "directCount": 5
+                },
+                {
+                  "itemID": 2725,
+                  "itemName": "Green Hills of Stranglethorn - Page 1",
+                  "count": 1,
+                  "vendor": 375,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 2738,
+                  "itemName": "Green Hills of Stranglethorn - Page 14",
+                  "count": 1,
+                  "vendor": 375,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 1520,
+                  "itemName": "Troll Sweat",
+                  "count": 2,
+                  "vendor": 71,
+                  "directCount": 2
+                }
+              ]
+            },
+            {
+              "name": "Bloodscalp Scavenger",
+              "kills": 6,
+              "drops": [
+                {
+                  "itemID": 262889,
+                  "itemName": "Sealed Expert's Writ",
+                  "count": 1,
+                  "vendor": 0,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 3,
+                  "vendor": 150,
+                  "directCount": 3
+                },
+                {
+                  "itemID": 3771,
+                  "itemName": "Wild Hog Shank",
+                  "count": 1,
+                  "vendor": 50,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 2592,
+                  "itemName": "Wool Cloth",
+                  "count": 1,
+                  "vendor": 33,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 3804,
+                  "itemName": "Hardened Leather Gloves",
+                  "count": 1,
+                  "vendor": 765,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "River Crocolisk",
+              "kills": 3,
+              "drops": [
+                {
+                  "itemID": 4053,
+                  "itemName": "Large River Crocolisk Skin",
+                  "count": 2,
+                  "vendor": 0,
+                  "directCount": 2
+                },
+                {
+                  "itemID": 12037,
+                  "itemName": "Mystery Meat",
+                  "count": 2,
+                  "vendor": 87,
+                  "directCount": 2
+                },
+                {
+                  "itemID": 3667,
+                  "itemName": "Tender Crocolisk Meat",
+                  "count": 2,
+                  "vendor": 25,
+                  "directCount": 2
+                },
+                {
+                  "itemID": 213545,
+                  "itemName": "Scroll: PEATCHY ATTAX",
+                  "count": 1,
+                  "vendor": 15,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 770,
+                  "itemName": "Pointy Crocolisk Tooth",
+                  "count": 1,
+                  "vendor": 316,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Venture Co. Geologist",
+              "kills": 3,
+              "drops": [
+                {
+                  "itemID": 4106,
+                  "itemName": "Tumbled Crystal",
+                  "count": 2,
+                  "vendor": 0,
+                  "directCount": 2
+                },
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 1,
+                  "vendor": 150,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 5427,
+                  "itemName": "Crude Pocket Watch",
+                  "count": 1,
+                  "vendor": 147,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Snapjaw Crocolisk",
+              "kills": 2,
+              "drops": [
+                {
+                  "itemID": 12037,
+                  "itemName": "Mystery Meat",
+                  "count": 1,
+                  "vendor": 87,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Jungle Stalker",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 4586,
+                  "itemName": "Smooth Raptor Skin",
+                  "count": 1,
+                  "vendor": 713,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Lashtail Raptor",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 5637,
+                  "itemName": "Large Fang",
+                  "count": 1,
+                  "vendor": 75,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 3685,
+                  "itemName": "Raptor Egg",
+                  "count": 1,
+                  "vendor": 71,
+                  "directCount": 1
+                },
+                {
+                  "itemID": 4461,
+                  "itemName": "Raptor Hide",
+                  "count": 1,
+                  "vendor": 208,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Mosh'Ogg Witch Doctor",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 4306,
+                  "itemName": "Silk Cloth",
+                  "count": 3,
+                  "vendor": 150,
+                  "directCount": 3
+                }
+              ]
+            },
+            {
+              "name": "Shadowmaw Panther",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Sin'Dall",
+              "kills": 1,
+              "drops": [
+                {
+                  "itemID": 12202,
+                  "itemName": "Tiger Meat",
+                  "count": 1,
+                  "vendor": 87,
+                  "directCount": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "The Barrens",
+          "seconds": 111,
+          "mobs": []
+        },
+        {
+          "name": "Stormwind City",
+          "seconds": 1222,
+          "mobs": []
+        }
+      ],
+      "nodes": [
+        {
+          "key": "item:3358",
+          "itemID": 3358,
+          "itemName": "Khadgar's Whisker",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 11,
+          "fromObject": 11,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 175,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:3357",
+          "itemID": 3357,
+          "itemName": "Liferoot",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 11,
+          "fromObject": 11,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 75,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:3356",
+          "itemID": 3356,
+          "itemName": "Kingsblood",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 6,
+          "fromObject": 6,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 30,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:3821",
+          "itemID": 3821,
+          "itemName": "Goldthorn",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 5,
+          "fromObject": 5,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 150,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:3818",
+          "itemID": 3818,
+          "itemName": "Fadeleaf",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 4,
+          "fromObject": 4,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 125,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:3820",
+          "itemID": 3820,
+          "itemName": "Stranglekelp",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 100,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:249424",
+          "itemID": 249424,
+          "itemName": "Rosecap",
+          "quality": 2,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 95,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        }
+      ]
+    },
+    {
       "id": "Rog-WoW Forever-1797497019",
       "zones": [
         {
@@ -7181,19 +7681,19 @@
       "class": "ROGUE",
       "classLocalized": "Rogue",
       "faction": "Alliance",
-      "sessionsCount": 22,
-      "totalDuration": 72359,
-      "totalGoldDelta": 389563,
-      "totalKills": 1080,
-      "totalDrops": 600,
+      "sessionsCount": 23,
+      "totalDuration": 78157,
+      "totalGoldDelta": 410516,
+      "totalKills": 1136,
+      "totalDrops": 679,
       "questsAccepted": 52,
-      "questsCompleted": 40,
+      "questsCompleted": 45,
       "dungeonsCount": 6,
       "levelMin": 33,
-      "levelMax": 36,
+      "levelMax": 37,
       "firstSeen": 1797012234,
-      "lastSeen": 1797498171,
-      "goldPerHour": 19382
+      "lastSeen": 1797518373,
+      "goldPerHour": 18909
     },
     {
       "fullName": "Slock-WoW Forever",
@@ -7218,6 +7718,73 @@
     }
   ],
   "zones": [
+    {
+      "name": "Stranglethorn Vale",
+      "mapID": 1434,
+      "timeSpent": 14925,
+      "visits": 7,
+      "kills": 162,
+      "killsPerHour": 39.1,
+      "dropsCount": 185,
+      "sessionsCount": 7,
+      "subZones": [
+        "Bal'lal Ruins",
+        "Bloodsail Compound",
+        "Booty Bay",
+        "Gurubashi Arena",
+        "Janeiro's Point",
+        "Kal'ai Ruins",
+        "Kurzen's Compound",
+        "Lake Nazferiti",
+        "Mistvale Valley",
+        "Mizjah Ruins",
+        "Nesingwary's Expedition",
+        "Rebel Camp",
+        "Ruins of Jubuwal",
+        "Ruins of Zul'Kunda",
+        "Southern Savage Coast",
+        "The Cape of Stranglethorn",
+        "The Old Port Authority",
+        "The Salty Sailor",
+        "The Salty Sailor Tavern",
+        "The Savage Coast",
+        "The Stockpile",
+        "The Vile Reef",
+        "Tkashi Ruins",
+        "Venture Co. Base Camp",
+        "Venture Co. Operations Center"
+      ],
+      "characters": [
+        "Rog-WoW Forever",
+        "Slock-WoW Forever"
+      ],
+      "topMobs": [
+        {
+          "name": "Venture Co. Geologist",
+          "kills": 22
+        },
+        {
+          "name": "Kurzen Jungle Fighter",
+          "kills": 16
+        },
+        {
+          "name": "Bloodscalp Shaman",
+          "kills": 14
+        },
+        {
+          "name": "Bloodscalp Axe Thrower",
+          "kills": 13
+        },
+        {
+          "name": "Bloodscalp Mystic",
+          "kills": 12
+        },
+        {
+          "name": "Bloodscalp Scout",
+          "kills": 12
+        }
+      ]
+    },
     {
       "name": "Arathi Highlands",
       "mapID": 1417,
@@ -7274,72 +7841,6 @@
         {
           "name": "Highland Thrasher",
           "kills": 13
-        }
-      ]
-    },
-    {
-      "name": "Stranglethorn Vale",
-      "mapID": 1434,
-      "timeSpent": 10462,
-      "visits": 6,
-      "kills": 106,
-      "killsPerHour": 36.5,
-      "dropsCount": 106,
-      "sessionsCount": 6,
-      "subZones": [
-        "Bal'lal Ruins",
-        "Bloodsail Compound",
-        "Booty Bay",
-        "Gurubashi Arena",
-        "Janeiro's Point",
-        "Kal'ai Ruins",
-        "Kurzen's Compound",
-        "Lake Nazferiti",
-        "Mistvale Valley",
-        "Nesingwary's Expedition",
-        "Rebel Camp",
-        "Ruins of Jubuwal",
-        "Ruins of Zul'Kunda",
-        "Southern Savage Coast",
-        "The Cape of Stranglethorn",
-        "The Old Port Authority",
-        "The Salty Sailor",
-        "The Salty Sailor Tavern",
-        "The Savage Coast",
-        "The Stockpile",
-        "The Vile Reef",
-        "Tkashi Ruins",
-        "Venture Co. Base Camp",
-        "Venture Co. Operations Center"
-      ],
-      "characters": [
-        "Rog-WoW Forever",
-        "Slock-WoW Forever"
-      ],
-      "topMobs": [
-        {
-          "name": "Venture Co. Geologist",
-          "kills": 19
-        },
-        {
-          "name": "Kurzen Jungle Fighter",
-          "kills": 16
-        },
-        {
-          "name": "Bloodscalp Mystic",
-          "kills": 12
-        },
-        {
-          "name": "Bloodscalp Scout",
-          "kills": 12
-        },
-        {
-          "name": "Kurzen Commando",
-          "kills": 8
-        },
-        {
-          "name": "Bloodscalp Hunter",
-          "kills": 6
         }
       ]
     },
@@ -7642,6 +8143,32 @@
       ]
     },
     {
+      "name": "Stormwind City",
+      "mapID": 1453,
+      "timeSpent": 3248,
+      "visits": 5,
+      "kills": 0,
+      "killsPerHour": 0,
+      "dropsCount": 0,
+      "sessionsCount": 5,
+      "subZones": [
+        "Cathedral Square",
+        "Dwarven District",
+        "Mage Quarter",
+        "Old Town",
+        "The Canals",
+        "The Park",
+        "Trade District",
+        "Valley of Heroes",
+        "Wizard's Sanctum"
+      ],
+      "characters": [
+        "Rog-WoW Forever",
+        "Slock-WoW Forever"
+      ],
+      "topMobs": []
+    },
+    {
       "name": "Tirisfal Glades",
       "mapID": 1420,
       "timeSpent": 3193,
@@ -7717,48 +8244,25 @@
       ]
     },
     {
-      "name": "Stormwind City",
-      "mapID": 1453,
-      "timeSpent": 2026,
-      "visits": 4,
-      "kills": 0,
-      "killsPerHour": 0,
+      "name": "The Barrens",
+      "mapID": 1413,
+      "timeSpent": 2003,
+      "visits": 8,
+      "kills": 3,
+      "killsPerHour": 5.4,
       "dropsCount": 0,
       "sessionsCount": 4,
       "subZones": [
-        "Cathedral Square",
-        "Dwarven District",
-        "Mage Quarter",
-        "Old Town",
-        "The Canals",
-        "The Park",
-        "Trade District",
-        "Valley of Heroes",
-        "Wizard's Sanctum"
-      ],
-      "characters": [
-        "Rog-WoW Forever",
-        "Slock-WoW Forever"
-      ],
-      "topMobs": []
-    },
-    {
-      "name": "The Barrens",
-      "mapID": 1413,
-      "timeSpent": 1892,
-      "visits": 7,
-      "kills": 3,
-      "killsPerHour": 5.7,
-      "dropsCount": 0,
-      "sessionsCount": 3,
-      "subZones": [
         "Bael Modan",
         "Blackthorn Ridge",
+        "Ratchet",
         "Razorfen Downs",
         "Razorfen Kraul",
         "Southern Barrens",
         "Southern Gold Road",
-        "The Great Lift"
+        "The Great Lift",
+        "The Great Sea",
+        "The Merchant Coast"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -8426,25 +8930,11 @@
       "drops": []
     },
     {
-      "name": "Unfettered Spirit",
-      "npcID": null,
-      "totalKills": 20,
-      "totalDrops": 0,
-      "sessionsCount": 1,
-      "zones": [
-        "Scarlet Monastery"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "drops": []
-    },
-    {
       "name": "Venture Co. Geologist",
       "npcID": 1096,
-      "totalKills": 19,
-      "totalDrops": 27,
-      "sessionsCount": 3,
+      "totalKills": 22,
+      "totalDrops": 31,
+      "sessionsCount": 4,
       "zones": [
         "Stranglethorn Vale"
       ],
@@ -8460,7 +8950,7 @@
           "quality": 3,
           "count": 1,
           "vendor": 0,
-          "dropRate": 5.3
+          "dropRate": 4.5
         },
         {
           "key": "item:4306",
@@ -8468,9 +8958,9 @@
           "itemName": "Silk Cloth",
           "icon": "inv_fabric_silk_01",
           "quality": 1,
-          "count": 8,
+          "count": 9,
           "vendor": 150,
-          "dropRate": 42.1
+          "dropRate": 40.9
         },
         {
           "key": "item:4106",
@@ -8478,9 +8968,9 @@
           "itemName": "Tumbled Crystal",
           "icon": "inv_misc_gem_sapphire_02",
           "quality": 1,
-          "count": 6,
+          "count": 8,
           "vendor": 0,
-          "dropRate": 31.6
+          "dropRate": 36.4
         },
         {
           "key": "item:2592",
@@ -8490,7 +8980,7 @@
           "quality": 1,
           "count": 3,
           "vendor": 33,
-          "dropRate": 15.8
+          "dropRate": 13.6
         },
         {
           "key": "item:3771",
@@ -8500,7 +8990,7 @@
           "quality": 1,
           "count": 2,
           "vendor": 50,
-          "dropRate": 10.5
+          "dropRate": 9.1
         },
         {
           "key": "item:2734",
@@ -8510,7 +9000,7 @@
           "quality": 1,
           "count": 1,
           "vendor": 375,
-          "dropRate": 5.3
+          "dropRate": 4.5
         },
         {
           "key": "item:2745",
@@ -8520,7 +9010,7 @@
           "quality": 1,
           "count": 1,
           "vendor": 375,
-          "dropRate": 5.3
+          "dropRate": 4.5
         },
         {
           "key": "item:2730",
@@ -8530,7 +9020,7 @@
           "quality": 1,
           "count": 1,
           "vendor": 375,
-          "dropRate": 5.3
+          "dropRate": 4.5
         },
         {
           "key": "item:1630",
@@ -8540,7 +9030,17 @@
           "quality": 0,
           "count": 3,
           "vendor": 66,
-          "dropRate": 15.8
+          "dropRate": 13.6
+        },
+        {
+          "key": "item:5427",
+          "itemID": 5427,
+          "itemName": "Crude Pocket Watch",
+          "icon": "inv_misc_pocketwatch_03",
+          "quality": 0,
+          "count": 1,
+          "vendor": 147,
+          "dropRate": 4.5
         },
         {
           "key": "item:3783",
@@ -8550,9 +9050,23 @@
           "quality": 0,
           "count": 1,
           "vendor": 3048,
-          "dropRate": 5.3
+          "dropRate": 4.5
         }
       ]
+    },
+    {
+      "name": "Unfettered Spirit",
+      "npcID": null,
+      "totalKills": 20,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
     },
     {
       "name": "Plains Creeper",
@@ -8896,6 +9410,186 @@
         "Rog-WoW Forever"
       ],
       "drops": []
+    },
+    {
+      "name": "Bloodscalp Shaman",
+      "npcID": 697,
+      "totalKills": 14,
+      "totalDrops": 19,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 7,
+          "vendor": 150,
+          "dropRate": 50
+        },
+        {
+          "key": "item:1519",
+          "itemID": 1519,
+          "itemName": "Bloodscalp Ear",
+          "icon": "inv_misc_organ_06",
+          "quality": 1,
+          "count": 6,
+          "vendor": 0,
+          "dropRate": 42.9
+        },
+        {
+          "key": "item:2725",
+          "itemID": 2725,
+          "itemName": "Green Hills of Stranglethorn - Page 1",
+          "icon": "inv_misc_note_06",
+          "quality": 1,
+          "count": 1,
+          "vendor": 375,
+          "dropRate": 7.1
+        },
+        {
+          "key": "item:2744",
+          "itemID": 2744,
+          "itemName": "Green Hills of Stranglethorn - Page 20",
+          "icon": "inv_misc_note_06",
+          "quality": 1,
+          "count": 1,
+          "vendor": 375,
+          "dropRate": 7.1
+        },
+        {
+          "key": "item:2730",
+          "itemID": 2730,
+          "itemName": "Green Hills of Stranglethorn - Page 6",
+          "icon": "inv_misc_note_06",
+          "quality": 1,
+          "count": 1,
+          "vendor": 375,
+          "dropRate": 7.1
+        },
+        {
+          "key": "item:3771",
+          "itemID": 3771,
+          "itemName": "Wild Hog Shank",
+          "icon": "inv_misc_food_13",
+          "quality": 1,
+          "count": 1,
+          "vendor": 50,
+          "dropRate": 7.1
+        },
+        {
+          "key": "item:2592",
+          "itemID": 2592,
+          "itemName": "Wool Cloth",
+          "icon": "inv_fabric_wool_01",
+          "quality": 1,
+          "count": 1,
+          "vendor": 33,
+          "dropRate": 7.1
+        },
+        {
+          "key": "item:1520",
+          "itemID": 1520,
+          "itemName": "Troll Sweat",
+          "icon": "inv_potion_15",
+          "quality": 0,
+          "count": 1,
+          "vendor": 71,
+          "dropRate": 7.1
+        }
+      ]
+    },
+    {
+      "name": "Bloodscalp Axe Thrower",
+      "npcID": 694,
+      "totalKills": 13,
+      "totalDrops": 16,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4052",
+          "itemID": 4052,
+          "itemName": "Insignia Cap",
+          "icon": "inv_helmet_15",
+          "quality": 2,
+          "count": 1,
+          "vendor": 2699,
+          "dropRate": 7.7
+        },
+        {
+          "key": "item:4040",
+          "itemID": 4040,
+          "itemName": "Nightsky Gloves",
+          "icon": "inv_gauntlets_21",
+          "quality": 2,
+          "count": 1,
+          "vendor": 1347,
+          "dropRate": 7.7
+        },
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 7,
+          "vendor": 150,
+          "dropRate": 53.8
+        },
+        {
+          "key": "item:1519",
+          "itemID": 1519,
+          "itemName": "Bloodscalp Ear",
+          "icon": "inv_misc_organ_06",
+          "quality": 1,
+          "count": 4,
+          "vendor": 0,
+          "dropRate": 30.8
+        },
+        {
+          "key": "item:2290",
+          "itemID": 2290,
+          "itemName": "Scroll of Intellect II",
+          "icon": "inv_scroll_01",
+          "quality": 1,
+          "count": 1,
+          "vendor": 75,
+          "dropRate": 7.7
+        },
+        {
+          "key": "item:16883",
+          "itemID": 16883,
+          "itemName": "Worn Junkbox",
+          "icon": "inv_box_01",
+          "quality": 1,
+          "count": 1,
+          "vendor": 0,
+          "dropRate": 7.7
+        },
+        {
+          "key": "item:3798",
+          "itemID": 3798,
+          "itemName": "Interlaced Shoulderpads",
+          "icon": "inv_shoulder_09",
+          "quality": 0,
+          "count": 1,
+          "vendor": 902,
+          "dropRate": 7.7
+        }
+      ]
     },
     {
       "name": "Highland Thrasher",
@@ -9329,6 +10023,71 @@
         "Rog-WoW Forever"
       ],
       "drops": []
+    },
+    {
+      "name": "Bloodscalp Warrior",
+      "npcID": 587,
+      "totalKills": 10,
+      "totalDrops": 16,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 7,
+          "vendor": 150,
+          "dropRate": 70
+        },
+        {
+          "key": "item:1519",
+          "itemID": 1519,
+          "itemName": "Bloodscalp Ear",
+          "icon": "inv_misc_organ_06",
+          "quality": 1,
+          "count": 5,
+          "vendor": 0,
+          "dropRate": 50
+        },
+        {
+          "key": "item:2725",
+          "itemID": 2725,
+          "itemName": "Green Hills of Stranglethorn - Page 1",
+          "icon": "inv_misc_note_06",
+          "quality": 1,
+          "count": 1,
+          "vendor": 375,
+          "dropRate": 10
+        },
+        {
+          "key": "item:2738",
+          "itemID": 2738,
+          "itemName": "Green Hills of Stranglethorn - Page 14",
+          "icon": "inv_misc_note_06",
+          "quality": 1,
+          "count": 1,
+          "vendor": 375,
+          "dropRate": 10
+        },
+        {
+          "key": "item:1520",
+          "itemID": 1520,
+          "itemName": "Troll Sweat",
+          "icon": "inv_potion_15",
+          "quality": 0,
+          "count": 2,
+          "vendor": 71,
+          "dropRate": 20
+        }
+      ]
     },
     {
       "name": "Fallen Warrior",
@@ -10186,6 +10945,71 @@
       ]
     },
     {
+      "name": "Bloodscalp Scavenger",
+      "npcID": 702,
+      "totalKills": 6,
+      "totalDrops": 7,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:262889",
+          "itemID": 262889,
+          "itemName": "Sealed Expert's Writ",
+          "icon": null,
+          "quality": 3,
+          "count": 1,
+          "vendor": 0,
+          "dropRate": 16.7
+        },
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 3,
+          "vendor": 150,
+          "dropRate": 50
+        },
+        {
+          "key": "item:3771",
+          "itemID": 3771,
+          "itemName": "Wild Hog Shank",
+          "icon": "inv_misc_food_13",
+          "quality": 1,
+          "count": 1,
+          "vendor": 50,
+          "dropRate": 16.7
+        },
+        {
+          "key": "item:2592",
+          "itemID": 2592,
+          "itemName": "Wool Cloth",
+          "icon": "inv_fabric_wool_01",
+          "quality": 1,
+          "count": 1,
+          "vendor": 33,
+          "dropRate": 16.7
+        },
+        {
+          "key": "item:3804",
+          "itemID": 3804,
+          "itemName": "Hardened Leather Gloves",
+          "icon": "inv_gauntlets_18",
+          "quality": 0,
+          "count": 1,
+          "vendor": 765,
+          "dropRate": 16.7
+        }
+      ]
+    },
+    {
       "name": "Mana Phantom",
       "npcID": null,
       "totalKills": 6,
@@ -10414,6 +11238,31 @@
         "Rog-WoW Forever"
       ],
       "drops": []
+    },
+    {
+      "name": "Snapjaw Crocolisk",
+      "npcID": 1152,
+      "totalKills": 5,
+      "totalDrops": 2,
+      "sessionsCount": 2,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:12037",
+          "itemID": 12037,
+          "itemName": "Mystery Meat",
+          "icon": "inv_misc_food_67",
+          "quality": 1,
+          "count": 2,
+          "vendor": 87,
+          "dropRate": 40
+        }
+      ]
     },
     {
       "name": "Arcane Echo",
@@ -11450,6 +12299,71 @@
       "drops": []
     },
     {
+      "name": "River Crocolisk",
+      "npcID": 1150,
+      "totalKills": 3,
+      "totalDrops": 8,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4053",
+          "itemID": 4053,
+          "itemName": "Large River Crocolisk Skin",
+          "icon": "inv_misc_monsterscales_02",
+          "quality": 1,
+          "count": 2,
+          "vendor": 0,
+          "dropRate": 66.7
+        },
+        {
+          "key": "item:12037",
+          "itemID": 12037,
+          "itemName": "Mystery Meat",
+          "icon": "inv_misc_food_67",
+          "quality": 1,
+          "count": 2,
+          "vendor": 87,
+          "dropRate": 66.7
+        },
+        {
+          "key": "item:3667",
+          "itemID": 3667,
+          "itemName": "Tender Crocolisk Meat",
+          "icon": "inv_misc_food_14",
+          "quality": 1,
+          "count": 2,
+          "vendor": 25,
+          "dropRate": 66.7
+        },
+        {
+          "key": "item:213545",
+          "itemID": 213545,
+          "itemName": "Scroll: PEATCHY ATTAX",
+          "icon": "inv_scroll_11",
+          "quality": 1,
+          "count": 1,
+          "vendor": 15,
+          "dropRate": 33.3
+        },
+        {
+          "key": "item:770",
+          "itemID": 770,
+          "itemName": "Pointy Crocolisk Tooth",
+          "icon": "inv_misc_bone_08",
+          "quality": 0,
+          "count": 1,
+          "vendor": 316,
+          "dropRate": 33.3
+        }
+      ]
+    },
+    {
       "name": "Scarlet Conjuror",
       "npcID": null,
       "totalKills": 3,
@@ -11476,31 +12390,6 @@
         "Rog-WoW Forever"
       ],
       "drops": []
-    },
-    {
-      "name": "Snapjaw Crocolisk",
-      "npcID": 1152,
-      "totalKills": 3,
-      "totalDrops": 1,
-      "sessionsCount": 1,
-      "zones": [
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "drops": [
-        {
-          "key": "item:12037",
-          "itemID": 12037,
-          "itemName": "Mystery Meat",
-          "icon": "inv_misc_food_67",
-          "quality": 1,
-          "count": 1,
-          "vendor": 87,
-          "dropRate": 33.3
-        }
-      ]
     },
     {
       "name": "Succubus Minion",
@@ -12442,6 +13331,20 @@
       "sessionsCount": 1,
       "zones": [
         "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
+      "name": "Shadowmaw Panther",
+      "npcID": 684,
+      "totalKills": 2,
+      "totalDrops": 0,
+      "sessionsCount": 2,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -14285,6 +15188,31 @@
       ]
     },
     {
+      "name": "Jungle Stalker",
+      "npcID": 687,
+      "totalKills": 1,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4586",
+          "itemID": 4586,
+          "itemName": "Smooth Raptor Skin",
+          "icon": "inv_misc_monsterscales_02",
+          "quality": 0,
+          "count": 1,
+          "vendor": 713,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
       "name": "Lake Frenzy",
       "npcID": 6033,
       "totalKills": 1,
@@ -14305,6 +15233,51 @@
           "quality": 1,
           "count": 1,
           "vendor": 12,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
+      "name": "Lashtail Raptor",
+      "npcID": 686,
+      "totalKills": 1,
+      "totalDrops": 3,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:5637",
+          "itemID": 5637,
+          "itemName": "Large Fang",
+          "icon": "inv_misc_bone_08",
+          "quality": 1,
+          "count": 1,
+          "vendor": 75,
+          "dropRate": 100
+        },
+        {
+          "key": "item:3685",
+          "itemID": 3685,
+          "itemName": "Raptor Egg",
+          "icon": "inv_egg_03",
+          "quality": 1,
+          "count": 1,
+          "vendor": 71,
+          "dropRate": 100
+        },
+        {
+          "key": "item:4461",
+          "itemID": 4461,
+          "itemName": "Raptor Hide",
+          "icon": "inv_misc_monsterscales_01",
+          "quality": 1,
+          "count": 1,
+          "vendor": 208,
           "dropRate": 100
         }
       ]
@@ -14414,6 +15387,31 @@
           "count": 1,
           "vendor": 804,
           "dropRate": 100
+        }
+      ]
+    },
+    {
+      "name": "Mosh'Ogg Witch Doctor",
+      "npcID": 1144,
+      "totalKills": 1,
+      "totalDrops": 3,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:4306",
+          "itemID": 4306,
+          "itemName": "Silk Cloth",
+          "icon": "inv_fabric_silk_01",
+          "quality": 1,
+          "count": 3,
+          "vendor": 150,
+          "dropRate": 300
         }
       ]
     },
@@ -14565,10 +15563,10 @@
       "drops": []
     },
     {
-      "name": "Shadowmaw Panther",
-      "npcID": 684,
+      "name": "Sin'Dall",
+      "npcID": 729,
       "totalKills": 1,
-      "totalDrops": 0,
+      "totalDrops": 1,
       "sessionsCount": 1,
       "zones": [
         "Stranglethorn Vale"
@@ -14576,7 +15574,18 @@
       "characters": [
         "Rog-WoW Forever"
       ],
-      "drops": []
+      "drops": [
+        {
+          "key": "item:12202",
+          "itemID": 12202,
+          "itemName": "Tiger Meat",
+          "icon": "inv_misc_food_14",
+          "quality": 1,
+          "count": 1,
+          "vendor": 87,
+          "dropRate": 100
+        }
+      ]
     },
     {
       "name": "Snapjaw",
@@ -14886,6 +15895,39 @@
           "count": 2,
           "mobKills": 1,
           "dropRate": 200
+        }
+      ]
+    },
+    {
+      "key": "item:262889",
+      "itemID": 262889,
+      "itemName": "Sealed Expert's Writ",
+      "icon": null,
+      "quality": 3,
+      "totalCount": 2,
+      "vendor": 0,
+      "bestDropRate": 16.7,
+      "sessionsCount": 2,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodscalp Scavenger",
+          "npcID": 702,
+          "count": 1,
+          "mobKills": 6,
+          "dropRate": 16.7
+        },
+        {
+          "mobName": "Venture Co. Geologist",
+          "npcID": 1096,
+          "count": 1,
+          "mobKills": 22,
+          "dropRate": 4.5
         }
       ]
     },
@@ -15354,32 +16396,6 @@
           "count": 1,
           "mobKills": 1,
           "dropRate": 100
-        }
-      ]
-    },
-    {
-      "key": "item:262889",
-      "itemID": 262889,
-      "itemName": "Sealed Expert's Writ",
-      "icon": null,
-      "quality": 3,
-      "totalCount": 1,
-      "vendor": 0,
-      "bestDropRate": 5.3,
-      "sessionsCount": 1,
-      "zones": [
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Venture Co. Geologist",
-          "npcID": 1096,
-          "count": 1,
-          "mobKills": 19,
-          "dropRate": 5.3
         }
       ]
     },
@@ -15919,6 +16935,32 @@
       ]
     },
     {
+      "key": "item:4052",
+      "itemID": 4052,
+      "itemName": "Insignia Cap",
+      "icon": "inv_helmet_15",
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 2699,
+      "bestDropRate": 7.7,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodscalp Axe Thrower",
+          "npcID": 694,
+          "count": 1,
+          "mobKills": 13,
+          "dropRate": 7.7
+        }
+      ]
+    },
+    {
       "key": "item:274294",
       "itemID": 274294,
       "itemName": "Library Walkers",
@@ -16045,6 +17087,32 @@
           "count": 1,
           "mobKills": 7,
           "dropRate": 14.3
+        }
+      ]
+    },
+    {
+      "key": "item:4040",
+      "itemID": 4040,
+      "itemName": "Nightsky Gloves",
+      "icon": "inv_gauntlets_21",
+      "quality": 2,
+      "totalCount": 1,
+      "vendor": 1347,
+      "bestDropRate": 7.7,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodscalp Axe Thrower",
+          "npcID": 694,
+          "count": 1,
+          "mobKills": 13,
+          "dropRate": 7.7
         }
       ]
     },
@@ -16496,10 +17564,10 @@
       "itemName": "Silk Cloth",
       "icon": "inv_fabric_silk_01",
       "quality": 1,
-      "totalCount": 150,
+      "totalCount": 178,
       "vendor": 150,
       "bestDropRate": 300,
-      "sessionsCount": 11,
+      "sessionsCount": 12,
       "zones": [
         "Arathi Highlands",
         "City of Dalaran",
@@ -16528,6 +17596,13 @@
           "dropRate": 100
         },
         {
+          "mobName": "Venture Co. Geologist",
+          "npcID": 1096,
+          "count": 9,
+          "mobKills": 22,
+          "dropRate": 40.9
+        },
+        {
           "mobName": "Creatura #4299",
           "npcID": 4299,
           "count": 8,
@@ -16535,11 +17610,25 @@
           "dropRate": 200
         },
         {
-          "mobName": "Venture Co. Geologist",
-          "npcID": 1096,
-          "count": 8,
-          "mobKills": 19,
-          "dropRate": 42.1
+          "mobName": "Bloodscalp Axe Thrower",
+          "npcID": 694,
+          "count": 7,
+          "mobKills": 13,
+          "dropRate": 53.8
+        },
+        {
+          "mobName": "Bloodscalp Shaman",
+          "npcID": 697,
+          "count": 7,
+          "mobKills": 14,
+          "dropRate": 50
+        },
+        {
+          "mobName": "Bloodscalp Warrior",
+          "npcID": 587,
+          "count": 7,
+          "mobKills": 10,
+          "dropRate": 70
         },
         {
           "mobName": "Creatura #4287",
@@ -16640,6 +17729,13 @@
           "dropRate": 50
         },
         {
+          "mobName": "Bloodscalp Scavenger",
+          "npcID": 702,
+          "count": 3,
+          "mobKills": 6,
+          "dropRate": 50
+        },
+        {
           "mobName": "Creatura #4520",
           "npcID": 4520,
           "count": 3,
@@ -16666,6 +17762,13 @@
           "count": 3,
           "mobKills": 4,
           "dropRate": 75
+        },
+        {
+          "mobName": "Mosh'Ogg Witch Doctor",
+          "npcID": 1144,
+          "count": 3,
+          "mobKills": 1,
+          "dropRate": 300
         },
         {
           "mobName": "Witherbark Axe Thrower",
@@ -16787,10 +17890,10 @@
       "itemName": "Wool Cloth",
       "icon": "inv_fabric_wool_01",
       "quality": 1,
-      "totalCount": 43,
+      "totalCount": 45,
       "vendor": 33,
       "bestDropRate": 300,
-      "sessionsCount": 9,
+      "sessionsCount": 10,
       "zones": [
         "Arathi Highlands",
         "Razorfen Kraul",
@@ -16850,8 +17953,8 @@
           "mobName": "Venture Co. Geologist",
           "npcID": 1096,
           "count": 3,
-          "mobKills": 19,
-          "dropRate": 15.8
+          "mobKills": 22,
+          "dropRate": 13.6
         },
         {
           "mobName": "Witherbark Headhunter",
@@ -16901,6 +18004,20 @@
           "count": 1,
           "mobKills": 12,
           "dropRate": 8.3
+        },
+        {
+          "mobName": "Bloodscalp Scavenger",
+          "npcID": 702,
+          "count": 1,
+          "mobKills": 6,
+          "dropRate": 16.7
+        },
+        {
+          "mobName": "Bloodscalp Shaman",
+          "npcID": 697,
+          "count": 1,
+          "mobKills": 14,
+          "dropRate": 7.1
         },
         {
           "mobName": "Creatura #4306",
@@ -16962,6 +18079,46 @@
           "count": 5,
           "mobKills": 29,
           "dropRate": 17.2
+        }
+      ]
+    },
+    {
+      "key": "item:1519",
+      "itemID": 1519,
+      "itemName": "Bloodscalp Ear",
+      "icon": "inv_misc_organ_06",
+      "quality": 1,
+      "totalCount": 15,
+      "vendor": 0,
+      "bestDropRate": 50,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodscalp Shaman",
+          "npcID": 697,
+          "count": 6,
+          "mobKills": 14,
+          "dropRate": 42.9
+        },
+        {
+          "mobName": "Bloodscalp Warrior",
+          "npcID": 587,
+          "count": 5,
+          "mobKills": 10,
+          "dropRate": 50
+        },
+        {
+          "mobName": "Bloodscalp Axe Thrower",
+          "npcID": 694,
+          "count": 4,
+          "mobKills": 13,
+          "dropRate": 30.8
         }
       ]
     },
@@ -17142,6 +18299,47 @@
       ]
     },
     {
+      "key": "item:3685",
+      "itemID": 3685,
+      "itemName": "Raptor Egg",
+      "icon": "inv_egg_03",
+      "quality": 1,
+      "totalCount": 8,
+      "vendor": 71,
+      "bestDropRate": 100,
+      "sessionsCount": 4,
+      "zones": [
+        "Arathi Highlands",
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Highland Thrasher",
+          "npcID": 2560,
+          "count": 6,
+          "mobKills": 13,
+          "dropRate": 46.2
+        },
+        {
+          "mobName": "Highland Strider",
+          "npcID": 2559,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        },
+        {
+          "mobName": "Lashtail Raptor",
+          "npcID": 686,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
       "key": "item:3174",
       "itemID": 3174,
       "itemName": "Spider Ichor",
@@ -17175,35 +18373,28 @@
       ]
     },
     {
-      "key": "item:3685",
-      "itemID": 3685,
-      "itemName": "Raptor Egg",
-      "icon": "inv_egg_03",
+      "key": "item:4106",
+      "itemID": 4106,
+      "itemName": "Tumbled Crystal",
+      "icon": "inv_misc_gem_sapphire_02",
       "quality": 1,
-      "totalCount": 7,
-      "vendor": 71,
-      "bestDropRate": 50,
-      "sessionsCount": 3,
+      "totalCount": 8,
+      "vendor": 0,
+      "bestDropRate": 36.4,
+      "sessionsCount": 2,
       "zones": [
-        "Arathi Highlands"
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
       ],
       "sources": [
         {
-          "mobName": "Highland Thrasher",
-          "npcID": 2560,
-          "count": 6,
-          "mobKills": 13,
-          "dropRate": 46.2
-        },
-        {
-          "mobName": "Highland Strider",
-          "npcID": 2559,
-          "count": 1,
-          "mobKills": 2,
-          "dropRate": 50
+          "mobName": "Venture Co. Geologist",
+          "npcID": 1096,
+          "count": 8,
+          "mobKills": 22,
+          "dropRate": 36.4
         }
       ]
     },
@@ -17327,6 +18518,47 @@
       ]
     },
     {
+      "key": "item:4461",
+      "itemID": 4461,
+      "itemName": "Raptor Hide",
+      "icon": "inv_misc_monsterscales_01",
+      "quality": 1,
+      "totalCount": 6,
+      "vendor": 208,
+      "bestDropRate": 100,
+      "sessionsCount": 4,
+      "zones": [
+        "Arathi Highlands",
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Highland Thrasher",
+          "npcID": 2560,
+          "count": 4,
+          "mobKills": 13,
+          "dropRate": 30.8
+        },
+        {
+          "mobName": "Highland Strider",
+          "npcID": 2559,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        },
+        {
+          "mobName": "Lashtail Raptor",
+          "npcID": 686,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
       "key": "item:1707",
       "itemID": 1707,
       "itemName": "Stormwind Brie",
@@ -17382,16 +18614,18 @@
       ]
     },
     {
-      "key": "item:4106",
-      "itemID": 4106,
-      "itemName": "Tumbled Crystal",
-      "icon": "inv_misc_gem_sapphire_02",
+      "key": "item:5637",
+      "itemID": 5637,
+      "itemName": "Large Fang",
+      "icon": "inv_misc_bone_08",
       "quality": 1,
-      "totalCount": 6,
-      "vendor": 0,
-      "bestDropRate": 31.6,
-      "sessionsCount": 1,
+      "totalCount": 5,
+      "vendor": 75,
+      "bestDropRate": 100,
+      "sessionsCount": 4,
       "zones": [
+        "Alterac Mountains",
+        "Arathi Highlands",
         "Stranglethorn Vale"
       ],
       "characters": [
@@ -17399,11 +18633,32 @@
       ],
       "sources": [
         {
-          "mobName": "Venture Co. Geologist",
-          "npcID": 1096,
-          "count": 6,
-          "mobKills": 19,
-          "dropRate": 31.6
+          "mobName": "Plains Creeper",
+          "npcID": 2563,
+          "count": 2,
+          "mobKills": 18,
+          "dropRate": 11.1
+        },
+        {
+          "mobName": "Giant Yeti",
+          "npcID": 2251,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        },
+        {
+          "mobName": "Highland Thrasher",
+          "npcID": 2560,
+          "count": 1,
+          "mobKills": 13,
+          "dropRate": 7.7
+        },
+        {
+          "mobName": "Lashtail Raptor",
+          "npcID": 686,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
         }
       ]
     },
@@ -17434,76 +18689,83 @@
       ]
     },
     {
-      "key": "item:4461",
-      "itemID": 4461,
-      "itemName": "Raptor Hide",
-      "icon": "inv_misc_monsterscales_01",
+      "key": "item:3771",
+      "itemID": 3771,
+      "itemName": "Wild Hog Shank",
+      "icon": "inv_misc_food_13",
       "quality": 1,
       "totalCount": 5,
-      "vendor": 208,
-      "bestDropRate": 50,
+      "vendor": 50,
+      "bestDropRate": 16.7,
       "sessionsCount": 3,
       "zones": [
-        "Arathi Highlands"
+        "Arathi Highlands",
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
       ],
       "sources": [
         {
-          "mobName": "Highland Thrasher",
-          "npcID": 2560,
-          "count": 4,
-          "mobKills": 13,
-          "dropRate": 30.8
+          "mobName": "Venture Co. Geologist",
+          "npcID": 1096,
+          "count": 2,
+          "mobKills": 22,
+          "dropRate": 9.1
         },
         {
-          "mobName": "Highland Strider",
-          "npcID": 2559,
+          "mobName": "Bloodscalp Scavenger",
+          "npcID": 702,
           "count": 1,
-          "mobKills": 2,
-          "dropRate": 50
+          "mobKills": 6,
+          "dropRate": 16.7
+        },
+        {
+          "mobName": "Bloodscalp Shaman",
+          "npcID": 697,
+          "count": 1,
+          "mobKills": 14,
+          "dropRate": 7.1
+        },
+        {
+          "mobName": "Witherbark Axe Thrower",
+          "npcID": 2554,
+          "count": 1,
+          "mobKills": 9,
+          "dropRate": 11.1
         }
       ]
     },
     {
-      "key": "item:5637",
-      "itemID": 5637,
-      "itemName": "Large Fang",
-      "icon": "inv_misc_bone_08",
+      "key": "item:12037",
+      "itemID": 12037,
+      "itemName": "Mystery Meat",
+      "icon": "inv_misc_food_67",
       "quality": 1,
       "totalCount": 4,
-      "vendor": 75,
-      "bestDropRate": 100,
-      "sessionsCount": 3,
+      "vendor": 87,
+      "bestDropRate": 66.7,
+      "sessionsCount": 2,
       "zones": [
-        "Alterac Mountains",
-        "Arathi Highlands"
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
       ],
       "sources": [
         {
-          "mobName": "Plains Creeper",
-          "npcID": 2563,
+          "mobName": "River Crocolisk",
+          "npcID": 1150,
           "count": 2,
-          "mobKills": 18,
-          "dropRate": 11.1
+          "mobKills": 3,
+          "dropRate": 66.7
         },
         {
-          "mobName": "Giant Yeti",
-          "npcID": 2251,
-          "count": 1,
-          "mobKills": 1,
-          "dropRate": 100
-        },
-        {
-          "mobName": "Highland Thrasher",
-          "npcID": 2560,
-          "count": 1,
-          "mobKills": 13,
-          "dropRate": 7.7
+          "mobName": "Snapjaw Crocolisk",
+          "npcID": 1152,
+          "count": 2,
+          "mobKills": 5,
+          "dropRate": 40
         }
       ]
     },
@@ -17552,6 +18814,46 @@
           "count": 1,
           "mobKills": 10,
           "dropRate": 10
+        }
+      ]
+    },
+    {
+      "key": "item:12202",
+      "itemID": 12202,
+      "itemName": "Tiger Meat",
+      "icon": "inv_misc_food_14",
+      "quality": 1,
+      "totalCount": 4,
+      "vendor": 87,
+      "bestDropRate": 100,
+      "sessionsCount": 3,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Elder Stranglethorn Tiger",
+          "npcID": 1085,
+          "count": 2,
+          "mobKills": 2,
+          "dropRate": 100
+        },
+        {
+          "mobName": "Sin'Dall",
+          "npcID": 729,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        },
+        {
+          "mobName": "Young Stranglethorn Tiger",
+          "npcID": 681,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
         }
       ]
     },
@@ -17756,73 +19058,6 @@
       ]
     },
     {
-      "key": "item:12202",
-      "itemID": 12202,
-      "itemName": "Tiger Meat",
-      "icon": "inv_misc_food_14",
-      "quality": 1,
-      "totalCount": 3,
-      "vendor": 87,
-      "bestDropRate": 100,
-      "sessionsCount": 2,
-      "zones": [
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Elder Stranglethorn Tiger",
-          "npcID": 1085,
-          "count": 2,
-          "mobKills": 2,
-          "dropRate": 100
-        },
-        {
-          "mobName": "Young Stranglethorn Tiger",
-          "npcID": 681,
-          "count": 1,
-          "mobKills": 2,
-          "dropRate": 50
-        }
-      ]
-    },
-    {
-      "key": "item:3771",
-      "itemID": 3771,
-      "itemName": "Wild Hog Shank",
-      "icon": "inv_misc_food_13",
-      "quality": 1,
-      "totalCount": 3,
-      "vendor": 50,
-      "bestDropRate": 11.1,
-      "sessionsCount": 2,
-      "zones": [
-        "Arathi Highlands",
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Venture Co. Geologist",
-          "npcID": 1096,
-          "count": 2,
-          "mobKills": 19,
-          "dropRate": 10.5
-        },
-        {
-          "mobName": "Witherbark Axe Thrower",
-          "npcID": 2554,
-          "count": 1,
-          "mobKills": 9,
-          "dropRate": 11.1
-        }
-      ]
-    },
-    {
       "key": "item:3730",
       "itemID": 3730,
       "itemName": "Big Bear Meat",
@@ -17901,6 +19136,39 @@
       ]
     },
     {
+      "key": "item:2725",
+      "itemID": 2725,
+      "itemName": "Green Hills of Stranglethorn - Page 1",
+      "icon": "inv_misc_note_06",
+      "quality": 1,
+      "totalCount": 2,
+      "vendor": 375,
+      "bestDropRate": 10,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodscalp Shaman",
+          "npcID": 697,
+          "count": 1,
+          "mobKills": 14,
+          "dropRate": 7.1
+        },
+        {
+          "mobName": "Bloodscalp Warrior",
+          "npcID": 587,
+          "count": 1,
+          "mobKills": 10,
+          "dropRate": 10
+        }
+      ]
+    },
+    {
       "key": "item:2734",
       "itemID": 2734,
       "itemName": "Green Hills of Stranglethorn - Page 10",
@@ -17928,8 +19196,41 @@
           "mobName": "Venture Co. Geologist",
           "npcID": 1096,
           "count": 1,
-          "mobKills": 19,
-          "dropRate": 5.3
+          "mobKills": 22,
+          "dropRate": 4.5
+        }
+      ]
+    },
+    {
+      "key": "item:2744",
+      "itemID": 2744,
+      "itemName": "Green Hills of Stranglethorn - Page 20",
+      "icon": "inv_misc_note_06",
+      "quality": 1,
+      "totalCount": 2,
+      "vendor": 375,
+      "bestDropRate": 7.1,
+      "sessionsCount": 2,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodscalp Shaman",
+          "npcID": 697,
+          "count": 1,
+          "mobKills": 14,
+          "dropRate": 7.1
+        },
+        {
+          "mobName": "Kurzen Jungle Fighter",
+          "npcID": 937,
+          "count": 1,
+          "mobKills": 16,
+          "dropRate": 6.3
         }
       ]
     },
@@ -17961,8 +19262,8 @@
           "mobName": "Venture Co. Geologist",
           "npcID": 1096,
           "count": 1,
-          "mobKills": 19,
-          "dropRate": 5.3
+          "mobKills": 22,
+          "dropRate": 4.5
         }
       ]
     },
@@ -17996,6 +19297,65 @@
           "count": 1,
           "mobKills": 16,
           "dropRate": 6.3
+        }
+      ]
+    },
+    {
+      "key": "item:2730",
+      "itemID": 2730,
+      "itemName": "Green Hills of Stranglethorn - Page 6",
+      "icon": "inv_misc_note_06",
+      "quality": 1,
+      "totalCount": 2,
+      "vendor": 375,
+      "bestDropRate": 7.1,
+      "sessionsCount": 2,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodscalp Shaman",
+          "npcID": 697,
+          "count": 1,
+          "mobKills": 14,
+          "dropRate": 7.1
+        },
+        {
+          "mobName": "Venture Co. Geologist",
+          "npcID": 1096,
+          "count": 1,
+          "mobKills": 22,
+          "dropRate": 4.5
+        }
+      ]
+    },
+    {
+      "key": "item:4053",
+      "itemID": 4053,
+      "itemName": "Large River Crocolisk Skin",
+      "icon": "inv_misc_monsterscales_02",
+      "quality": 1,
+      "totalCount": 2,
+      "vendor": 0,
+      "bestDropRate": 66.7,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "River Crocolisk",
+          "npcID": 1150,
+          "count": 2,
+          "mobKills": 3,
+          "dropRate": 66.7
         }
       ]
     },
@@ -18120,6 +19480,39 @@
       ]
     },
     {
+      "key": "item:213545",
+      "itemID": 213545,
+      "itemName": "Scroll: PEATCHY ATTAX",
+      "icon": "inv_scroll_11",
+      "quality": 1,
+      "totalCount": 2,
+      "vendor": 15,
+      "bestDropRate": 33.3,
+      "sessionsCount": 2,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodscalp Hunter",
+          "npcID": 595,
+          "count": 1,
+          "mobKills": 6,
+          "dropRate": 16.7
+        },
+        {
+          "mobName": "River Crocolisk",
+          "npcID": 1150,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
+        }
+      ]
+    },
+    {
       "key": "item:17124",
       "itemID": 17124,
       "itemName": "Syndicate Emblem",
@@ -18142,6 +19535,32 @@
           "count": 2,
           "mobKills": 2,
           "dropRate": 100
+        }
+      ]
+    },
+    {
+      "key": "item:3667",
+      "itemID": 3667,
+      "itemName": "Tender Crocolisk Meat",
+      "icon": "inv_misc_food_14",
+      "quality": 1,
+      "totalCount": 2,
+      "vendor": 25,
+      "bestDropRate": 66.7,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "River Crocolisk",
+          "npcID": 1150,
+          "count": 2,
+          "mobKills": 3,
+          "dropRate": 66.7
         }
       ]
     },
@@ -18380,6 +19799,32 @@
       ]
     },
     {
+      "key": "item:2738",
+      "itemID": 2738,
+      "itemName": "Green Hills of Stranglethorn - Page 14",
+      "icon": "inv_misc_note_06",
+      "quality": 1,
+      "totalCount": 1,
+      "vendor": 375,
+      "bestDropRate": 10,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodscalp Warrior",
+          "npcID": 587,
+          "count": 1,
+          "mobKills": 10,
+          "dropRate": 10
+        }
+      ]
+    },
+    {
       "key": "item:2740",
       "itemID": 2740,
       "itemName": "Green Hills of Stranglethorn - Page 16",
@@ -18402,32 +19847,6 @@
           "count": 1,
           "mobKills": 12,
           "dropRate": 8.3
-        }
-      ]
-    },
-    {
-      "key": "item:2744",
-      "itemID": 2744,
-      "itemName": "Green Hills of Stranglethorn - Page 20",
-      "icon": "inv_misc_note_06",
-      "quality": 1,
-      "totalCount": 1,
-      "vendor": 375,
-      "bestDropRate": 6.3,
-      "sessionsCount": 1,
-      "zones": [
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Kurzen Jungle Fighter",
-          "npcID": 937,
-          "count": 1,
-          "mobKills": 16,
-          "dropRate": 6.3
         }
       ]
     },
@@ -18480,32 +19899,6 @@
           "count": 1,
           "mobKills": 8,
           "dropRate": 12.5
-        }
-      ]
-    },
-    {
-      "key": "item:2730",
-      "itemID": 2730,
-      "itemName": "Green Hills of Stranglethorn - Page 6",
-      "icon": "inv_misc_note_06",
-      "quality": 1,
-      "totalCount": 1,
-      "vendor": 375,
-      "bestDropRate": 5.3,
-      "sessionsCount": 1,
-      "zones": [
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Venture Co. Geologist",
-          "npcID": 1096,
-          "count": 1,
-          "mobKills": 19,
-          "dropRate": 5.3
         }
       ]
     },
@@ -18666,32 +20059,6 @@
       ]
     },
     {
-      "key": "item:12037",
-      "itemID": 12037,
-      "itemName": "Mystery Meat",
-      "icon": "inv_misc_food_67",
-      "quality": 1,
-      "totalCount": 1,
-      "vendor": 87,
-      "bestDropRate": 33.3,
-      "sessionsCount": 1,
-      "zones": [
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Snapjaw Crocolisk",
-          "npcID": 1152,
-          "count": 1,
-          "mobKills": 3,
-          "dropRate": 33.3
-        }
-      ]
-    },
-    {
       "key": "item:6530",
       "itemID": 6530,
       "itemName": "Nightcrawlers",
@@ -18796,6 +20163,32 @@
       ]
     },
     {
+      "key": "item:2290",
+      "itemID": 2290,
+      "itemName": "Scroll of Intellect II",
+      "icon": "inv_scroll_01",
+      "quality": 1,
+      "totalCount": 1,
+      "vendor": 75,
+      "bestDropRate": 7.7,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodscalp Axe Thrower",
+          "npcID": 694,
+          "count": 1,
+          "mobKills": 13,
+          "dropRate": 7.7
+        }
+      ]
+    },
+    {
       "key": "item:4424",
       "itemID": 4424,
       "itemName": "Scroll of Spirit III",
@@ -18818,32 +20211,6 @@
           "count": 1,
           "mobKills": 63,
           "dropRate": 1.6
-        }
-      ]
-    },
-    {
-      "key": "item:213545",
-      "itemID": 213545,
-      "itemName": "Scroll: PEATCHY ATTAX",
-      "icon": "inv_scroll_11",
-      "quality": 1,
-      "totalCount": 1,
-      "vendor": 15,
-      "bestDropRate": 16.7,
-      "sessionsCount": 1,
-      "zones": [
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Bloodscalp Hunter",
-          "npcID": 595,
-          "count": 1,
-          "mobKills": 6,
-          "dropRate": 16.7
         }
       ]
     },
@@ -19186,6 +20553,32 @@
       ]
     },
     {
+      "key": "item:16883",
+      "itemID": 16883,
+      "itemName": "Worn Junkbox",
+      "icon": "inv_box_01",
+      "quality": 1,
+      "totalCount": 1,
+      "vendor": 0,
+      "bestDropRate": 7.7,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodscalp Axe Thrower",
+          "npcID": 694,
+          "count": 1,
+          "mobKills": 13,
+          "dropRate": 7.7
+        }
+      ]
+    },
+    {
       "key": "item:5137",
       "itemID": 5137,
       "itemName": "Bright Eyeball",
@@ -19381,8 +20774,8 @@
           "mobName": "Venture Co. Geologist",
           "npcID": 1096,
           "count": 3,
-          "mobKills": 19,
-          "dropRate": 15.8
+          "mobKills": 22,
+          "dropRate": 13.6
         },
         {
           "mobName": "Venture Co. Workboss",
@@ -19663,6 +21056,39 @@
           "count": 1,
           "mobKills": 3,
           "dropRate": 33.3
+        }
+      ]
+    },
+    {
+      "key": "item:1520",
+      "itemID": 1520,
+      "itemName": "Troll Sweat",
+      "icon": "inv_potion_15",
+      "quality": 0,
+      "totalCount": 3,
+      "vendor": 71,
+      "bestDropRate": 20,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodscalp Warrior",
+          "npcID": 587,
+          "count": 2,
+          "mobKills": 10,
+          "dropRate": 20
+        },
+        {
+          "mobName": "Bloodscalp Shaman",
+          "npcID": 697,
+          "count": 1,
+          "mobKills": 14,
+          "dropRate": 7.1
         }
       ]
     },
@@ -19964,6 +21390,32 @@
       ]
     },
     {
+      "key": "item:5427",
+      "itemID": 5427,
+      "itemName": "Crude Pocket Watch",
+      "icon": "inv_misc_pocketwatch_03",
+      "quality": 0,
+      "totalCount": 1,
+      "vendor": 147,
+      "bestDropRate": 4.5,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Venture Co. Geologist",
+          "npcID": 1096,
+          "count": 1,
+          "mobKills": 22,
+          "dropRate": 4.5
+        }
+      ]
+    },
+    {
       "key": "item:276158",
       "itemID": 276158,
       "itemName": "Crystallized Shard",
@@ -20146,6 +21598,32 @@
       ]
     },
     {
+      "key": "item:3804",
+      "itemID": 3804,
+      "itemName": "Hardened Leather Gloves",
+      "icon": "inv_gauntlets_18",
+      "quality": 0,
+      "totalCount": 1,
+      "vendor": 765,
+      "bestDropRate": 16.7,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodscalp Scavenger",
+          "npcID": 702,
+          "count": 1,
+          "mobKills": 6,
+          "dropRate": 16.7
+        }
+      ]
+    },
+    {
       "key": "item:3806",
       "itemID": 3806,
       "itemName": "Hardened Leather Shoulderpads",
@@ -20224,6 +21702,32 @@
       ]
     },
     {
+      "key": "item:3798",
+      "itemID": 3798,
+      "itemName": "Interlaced Shoulderpads",
+      "icon": "inv_shoulder_09",
+      "quality": 0,
+      "totalCount": 1,
+      "vendor": 902,
+      "bestDropRate": 7.7,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodscalp Axe Thrower",
+          "npcID": 694,
+          "count": 1,
+          "mobKills": 13,
+          "dropRate": 7.7
+        }
+      ]
+    },
+    {
       "key": "item:3782",
       "itemID": 3782,
       "itemName": "Large War Club",
@@ -20257,7 +21761,7 @@
       "quality": 0,
       "totalCount": 1,
       "vendor": 3048,
-      "bestDropRate": 5.3,
+      "bestDropRate": 4.5,
       "sessionsCount": 1,
       "zones": [
         "Stranglethorn Vale"
@@ -20270,8 +21774,8 @@
           "mobName": "Venture Co. Geologist",
           "npcID": 1096,
           "count": 1,
-          "mobKills": 19,
-          "dropRate": 5.3
+          "mobKills": 22,
+          "dropRate": 4.5
         }
       ]
     },
@@ -20298,6 +21802,32 @@
           "count": 1,
           "mobKills": 63,
           "dropRate": 1.6
+        }
+      ]
+    },
+    {
+      "key": "item:770",
+      "itemID": 770,
+      "itemName": "Pointy Crocolisk Tooth",
+      "icon": "inv_misc_bone_08",
+      "quality": 0,
+      "totalCount": 1,
+      "vendor": 316,
+      "bestDropRate": 33.3,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "River Crocolisk",
+          "npcID": 1150,
+          "count": 1,
+          "mobKills": 3,
+          "dropRate": 33.3
         }
       ]
     },
@@ -20510,6 +22040,32 @@
       ]
     },
     {
+      "key": "item:4586",
+      "itemID": 4586,
+      "itemName": "Smooth Raptor Skin",
+      "icon": "inv_misc_monsterscales_02",
+      "quality": 0,
+      "totalCount": 1,
+      "vendor": 713,
+      "bestDropRate": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Jungle Stalker",
+          "npcID": 687,
+          "count": 1,
+          "mobKills": 1,
+          "dropRate": 100
+        }
+      ]
+    },
+    {
       "key": "item:4556",
       "itemID": 4556,
       "itemName": "Speckled Shell Fragment",
@@ -20615,6 +22171,71 @@
     }
   ],
   "quests": [
+    {
+      "questID": 201,
+      "title": "Investigate the Camp",
+      "zone": "Stranglethorn Vale",
+      "status": "completed",
+      "timestamp": 1797516579,
+      "xpReward": 260,
+      "moneyReward": 1600,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797512575"
+    },
+    {
+      "questID": 213,
+      "title": "Hostile Takeover",
+      "zone": "Stranglethorn Vale",
+      "status": "completed",
+      "timestamp": 1797516553,
+      "xpReward": 2800,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797512575"
+    },
+    {
+      "questID": 189,
+      "title": "Bloodscalp Ears",
+      "zone": "Stranglethorn Vale",
+      "status": "completed",
+      "timestamp": 1797516546,
+      "xpReward": 2050,
+      "moneyReward": 3500,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797512575"
+    },
+    {
+      "questID": 575,
+      "title": "Supply and Demand",
+      "zone": "Stranglethorn Vale",
+      "status": "completed",
+      "timestamp": 1797516463,
+      "xpReward": 1000,
+      "moneyReward": 2200,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797512575"
+    },
+    {
+      "questID": 198,
+      "title": "Supplies to Private Thorsen",
+      "zone": "Stranglethorn Vale",
+      "status": "completed",
+      "timestamp": 1797514994,
+      "xpReward": 650,
+      "moneyReward": 1600,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1797512575"
+    },
     {
       "questID": 575,
       "title": "Supply and Demand",
@@ -22046,12 +23667,12 @@
         "Rog-WoW Forever"
       ],
       "rankStart": 178,
-      "rankEnd": 235,
+      "rankEnd": 240,
       "max": 300,
-      "delta": 57,
-      "sessionsCount": 19,
+      "delta": 62,
+      "sessionsCount": 20,
       "firstSeen": 1797154898,
-      "lastSeen": 1797498171
+      "lastSeen": 1797518373
     },
     {
       "key": "Rog-WoW Forever|skill:186",
@@ -22066,9 +23687,26 @@
       "rankEnd": 159,
       "max": 225,
       "delta": 57,
-      "sessionsCount": 19,
+      "sessionsCount": 20,
       "firstSeen": 1797154898,
-      "lastSeen": 1797498171
+      "lastSeen": 1797518373
+    },
+    {
+      "key": "Rog-WoW Forever|skill:129",
+      "skillKey": "skill:129",
+      "name": "First Aid",
+      "skillID": 129,
+      "character": "Rog-WoW Forever",
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "rankStart": 150,
+      "rankEnd": 158,
+      "max": 225,
+      "delta": 8,
+      "sessionsCount": 20,
+      "firstSeen": 1797154898,
+      "lastSeen": 1797518373
     },
     {
       "key": "Rog-WoW Forever|skill:185",
@@ -22083,26 +23721,9 @@
       "rankEnd": 27,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 19,
+      "sessionsCount": 20,
       "firstSeen": 1797154898,
-      "lastSeen": 1797498171
-    },
-    {
-      "key": "Rog-WoW Forever|skill:129",
-      "skillKey": "skill:129",
-      "name": "First Aid",
-      "skillID": 129,
-      "character": "Rog-WoW Forever",
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "rankStart": 150,
-      "rankEnd": 150,
-      "max": 225,
-      "delta": 0,
-      "sessionsCount": 19,
-      "firstSeen": 1797154898,
-      "lastSeen": 1797498171
+      "lastSeen": 1797518373
     },
     {
       "key": "Rog-WoW Forever|skill:356",
@@ -22117,9 +23738,9 @@
       "rankEnd": 1,
       "max": 75,
       "delta": 0,
-      "sessionsCount": 19,
+      "sessionsCount": 20,
       "firstSeen": 1797154898,
-      "lastSeen": 1797498171
+      "lastSeen": 1797518373
     },
     {
       "key": "Slock-WoW Forever|skill:185",
@@ -22182,13 +23803,13 @@
       "classID": 7,
       "subclassID": 5,
       "category": "Stoffe",
-      "totalCount": 150,
+      "totalCount": 178,
       "fromObject": 0,
-      "fromCreature": 150,
+      "fromCreature": 178,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 150,
-      "sessionsCount": 11,
+      "sessionsCount": 12,
       "zones": [
         "Arathi Highlands",
         "City of Dalaran",
@@ -22310,6 +23931,29 @@
       ]
     },
     {
+      "key": "item:3358",
+      "itemID": 3358,
+      "itemName": "Khadgar's Whisker",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 51,
+      "fromObject": 51,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 175,
+      "sessionsCount": 10,
+      "zones": [
+        "Arathi Highlands",
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:2592",
       "itemID": 2592,
       "itemName": "Wool Cloth",
@@ -22317,13 +23961,13 @@
       "classID": 7,
       "subclassID": 5,
       "category": "Stoffe",
-      "totalCount": 43,
+      "totalCount": 45,
       "fromObject": 0,
-      "fromCreature": 43,
+      "fromCreature": 45,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 33,
-      "sessionsCount": 9,
+      "sessionsCount": 10,
       "zones": [
         "Arathi Highlands",
         "Razorfen Kraul",
@@ -22338,23 +23982,51 @@
       ]
     },
     {
-      "key": "item:3358",
-      "itemID": 3358,
-      "itemName": "Khadgar's Whisker",
+      "key": "item:3357",
+      "itemID": 3357,
+      "itemName": "Liferoot",
       "quality": 1,
       "classID": 7,
       "subclassID": 9,
       "category": "Erbe",
-      "totalCount": 40,
-      "fromObject": 40,
+      "totalCount": 33,
+      "fromObject": 33,
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 175,
-      "sessionsCount": 9,
+      "vendor": 75,
+      "sessionsCount": 7,
       "zones": [
         "Arathi Highlands",
-        "Stranglethorn Vale"
+        "Dalaran",
+        "Scarlet Monastery",
+        "Stranglethorn Vale",
+        "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3356",
+      "itemID": 3356,
+      "itemName": "Kingsblood",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 31,
+      "fromObject": 31,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 30,
+      "sessionsCount": 7,
+      "zones": [
+        "Arathi Highlands",
+        "Stranglethorn Vale",
+        "Thousand Needles",
+        "Wetlands"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -22386,6 +24058,29 @@
       ]
     },
     {
+      "key": "item:3821",
+      "itemID": 3821,
+      "itemName": "Goldthorn",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 29,
+      "fromObject": 29,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "sessionsCount": 6,
+      "zones": [
+        "Arathi Highlands",
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:3340",
       "itemID": 3340,
       "itemName": "Incendicite Ore",
@@ -22408,80 +24103,6 @@
       ]
     },
     {
-      "key": "item:3356",
-      "itemID": 3356,
-      "itemName": "Kingsblood",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 9,
-      "category": "Erbe",
-      "totalCount": 25,
-      "fromObject": 25,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 30,
-      "sessionsCount": 6,
-      "zones": [
-        "Arathi Highlands",
-        "Stranglethorn Vale",
-        "Thousand Needles",
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:3821",
-      "itemID": 3821,
-      "itemName": "Goldthorn",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 9,
-      "category": "Erbe",
-      "totalCount": 24,
-      "fromObject": 24,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 150,
-      "sessionsCount": 5,
-      "zones": [
-        "Arathi Highlands",
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:3357",
-      "itemID": 3357,
-      "itemName": "Liferoot",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 9,
-      "category": "Erbe",
-      "totalCount": 22,
-      "fromObject": 22,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 75,
-      "sessionsCount": 6,
-      "zones": [
-        "Arathi Highlands",
-        "Dalaran",
-        "Scarlet Monastery",
-        "Stranglethorn Vale",
-        "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
       "key": "item:3818",
       "itemID": 3818,
       "itemName": "Fadeleaf",
@@ -22489,13 +24110,13 @@
       "classID": 7,
       "subclassID": 9,
       "category": "Erbe",
-      "totalCount": 21,
-      "fromObject": 20,
+      "totalCount": 25,
+      "fromObject": 24,
       "fromCreature": 1,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 125,
-      "sessionsCount": 7,
+      "sessionsCount": 8,
       "zones": [
         "Arathi Highlands",
         "Dustwallow Marsh",
@@ -22524,6 +24145,28 @@
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:1519",
+      "itemID": 1519,
+      "itemName": "Bloodscalp Ear",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 15,
+      "fromObject": 0,
+      "fromCreature": 15,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -22828,6 +24471,29 @@
       ]
     },
     {
+      "key": "item:3685",
+      "itemID": 3685,
+      "itemName": "Raptor Egg",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "totalCount": 8,
+      "fromObject": 0,
+      "fromCreature": 8,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 71,
+      "sessionsCount": 4,
+      "zones": [
+        "Arathi Highlands",
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:3174",
       "itemID": 3174,
       "itemName": "Spider Ichor",
@@ -22850,22 +24516,46 @@
       ]
     },
     {
-      "key": "item:3685",
-      "itemID": 3685,
-      "itemName": "Raptor Egg",
+      "key": "item:4106",
+      "itemID": 4106,
+      "itemName": "Tumbled Crystal",
       "quality": 1,
-      "classID": 7,
-      "subclassID": 8,
-      "category": "Cibo e pesce",
-      "totalCount": 7,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 8,
       "fromObject": 0,
-      "fromCreature": 7,
+      "fromCreature": 8,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 71,
-      "sessionsCount": 3,
+      "vendor": 0,
+      "sessionsCount": 2,
       "zones": [
-        "Arathi Highlands"
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3771",
+      "itemID": 3771,
+      "itemName": "Wild Hog Shank",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 5,
+      "category": "Consumabili",
+      "totalCount": 8,
+      "fromObject": 3,
+      "fromCreature": 5,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 50,
+      "sessionsCount": 5,
+      "zones": [
+        "Arathi Highlands",
+        "Scarlet Monastery",
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -22943,21 +24633,22 @@
       ]
     },
     {
-      "key": "item:4106",
-      "itemID": 4106,
-      "itemName": "Tumbled Crystal",
+      "key": "item:4461",
+      "itemID": 4461,
+      "itemName": "Raptor Hide",
       "quality": 1,
-      "classID": 12,
-      "subclassID": 0,
-      "category": "Oggetti quest",
+      "classID": 7,
+      "subclassID": 6,
+      "category": "Pelli",
       "totalCount": 6,
       "fromObject": 0,
       "fromCreature": 6,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 0,
-      "sessionsCount": 1,
+      "vendor": 208,
+      "sessionsCount": 4,
       "zones": [
+        "Arathi Highlands",
         "Stranglethorn Vale"
       ],
       "characters": [
@@ -22965,23 +24656,23 @@
       ]
     },
     {
-      "key": "item:3771",
-      "itemID": 3771,
-      "itemName": "Wild Hog Shank",
+      "key": "item:5637",
+      "itemID": 5637,
+      "itemName": "Large Fang",
       "quality": 1,
-      "classID": 0,
-      "subclassID": 5,
-      "category": "Consumabili",
-      "totalCount": 6,
-      "fromObject": 3,
-      "fromCreature": 3,
+      "classID": 7,
+      "subclassID": 11,
+      "category": "Beni commerciali",
+      "totalCount": 5,
+      "fromObject": 0,
+      "fromCreature": 5,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 50,
+      "vendor": 75,
       "sessionsCount": 4,
       "zones": [
+        "Alterac Mountains",
         "Arathi Highlands",
-        "Scarlet Monastery",
         "Stranglethorn Vale"
       ],
       "characters": [
@@ -23058,22 +24749,22 @@
       ]
     },
     {
-      "key": "item:4461",
-      "itemID": 4461,
-      "itemName": "Raptor Hide",
+      "key": "item:5530",
+      "itemID": 5530,
+      "itemName": "Blinding Powder",
       "quality": 1,
-      "classID": 7,
-      "subclassID": 6,
-      "category": "Pelli",
-      "totalCount": 5,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 4,
       "fromObject": 0,
-      "fromCreature": 5,
-      "fromNone": 0,
+      "fromCreature": 0,
+      "fromNone": 4,
       "fromCraft": 0,
-      "vendor": 208,
-      "sessionsCount": 3,
+      "vendor": 125,
+      "sessionsCount": 1,
       "zones": [
-        "Arathi Highlands"
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -23216,29 +24907,6 @@
       ]
     },
     {
-      "key": "item:5637",
-      "itemID": 5637,
-      "itemName": "Large Fang",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 11,
-      "category": "Beni commerciali",
-      "totalCount": 4,
-      "fromObject": 0,
-      "fromCreature": 4,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 75,
-      "sessionsCount": 3,
-      "zones": [
-        "Alterac Mountains",
-        "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
       "key": "item:858",
       "itemID": 858,
       "itemName": "Lesser Healing Potion",
@@ -23255,6 +24923,28 @@
       "sessionsCount": 1,
       "zones": [
         "Wetlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:12037",
+      "itemID": 12037,
+      "itemName": "Mystery Meat",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "totalCount": 4,
+      "fromObject": 0,
+      "fromCreature": 4,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 87,
+      "sessionsCount": 2,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -23323,6 +25013,28 @@
       "zones": [
         "Scarlet Monastery",
         "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:12202",
+      "itemID": 12202,
+      "itemName": "Tiger Meat",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "totalCount": 4,
+      "fromObject": 0,
+      "fromCreature": 4,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 87,
+      "sessionsCount": 3,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -23752,20 +25464,42 @@
       ]
     },
     {
-      "key": "item:12202",
-      "itemID": 12202,
-      "itemName": "Tiger Meat",
+      "key": "item:3820",
+      "itemID": 3820,
+      "itemName": "Stranglekelp",
       "quality": 1,
       "classID": 7,
-      "subclassID": 8,
-      "category": "Cibo e pesce",
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:1520",
+      "itemID": 1520,
+      "itemName": "Troll Sweat",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
       "totalCount": 3,
       "fromObject": 0,
       "fromCreature": 3,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 87,
-      "sessionsCount": 2,
+      "vendor": 71,
+      "sessionsCount": 1,
       "zones": [
         "Stranglethorn Vale"
       ],
@@ -23976,9 +25710,53 @@
       ]
     },
     {
+      "key": "item:2725",
+      "itemID": 2725,
+      "itemName": "Green Hills of Stranglethorn - Page 1",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 375,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:2734",
       "itemID": 2734,
       "itemName": "Green Hills of Stranglethorn - Page 10",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 375,
+      "sessionsCount": 2,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2744",
+      "itemID": 2744,
+      "itemName": "Green Hills of Stranglethorn - Page 20",
       "quality": 1,
       "classID": 12,
       "subclassID": 0,
@@ -24023,6 +25801,28 @@
       "key": "item:2728",
       "itemID": 2728,
       "itemName": "Green Hills of Stranglethorn - Page 4",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 375,
+      "sessionsCount": 2,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:2730",
+      "itemID": 2730,
+      "itemName": "Green Hills of Stranglethorn - Page 6",
       "quality": 1,
       "classID": 12,
       "subclassID": 0,
@@ -24146,6 +25946,28 @@
       "sessionsCount": 1,
       "zones": [
         "Razorfen Kraul"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:4053",
+      "itemID": 4053,
+      "itemName": "Large River Crocolisk Skin",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -24307,6 +26129,28 @@
       ]
     },
     {
+      "key": "item:249424",
+      "itemID": 249424,
+      "itemName": "Rosecap",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 2,
+      "fromObject": 2,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 95,
+      "sessionsCount": 2,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:2835",
       "itemID": 2835,
       "itemName": "Rough Stone",
@@ -24323,6 +26167,50 @@
       "sessionsCount": 1,
       "zones": [
         "Duskwood"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:213545",
+      "itemID": 213545,
+      "itemName": "Scroll: PEATCHY ATTAX",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 4,
+      "category": "Consumabili",
+      "totalCount": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 15,
+      "sessionsCount": 2,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:262889",
+      "itemID": 262889,
+      "itemName": "Sealed Expert's Writ",
+      "quality": 3,
+      "classID": 0,
+      "subclassID": 8,
+      "category": "Consumabili",
+      "totalCount": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
+      "sessionsCount": 2,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -24389,6 +26277,28 @@
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3667",
+      "itemID": 3667,
+      "itemName": "Tender Crocolisk Meat",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 8,
+      "category": "Cibo e pesce",
+      "totalCount": 2,
+      "fromObject": 0,
+      "fromCreature": 2,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 25,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -24873,6 +26783,28 @@
       "sessionsCount": 1,
       "zones": [
         "City of Dalaran"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:5427",
+      "itemID": 5427,
+      "itemName": "Crude Pocket Watch",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 147,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -25495,9 +27427,9 @@
       ]
     },
     {
-      "key": "item:2740",
-      "itemID": 2740,
-      "itemName": "Green Hills of Stranglethorn - Page 16",
+      "key": "item:2738",
+      "itemID": 2738,
+      "itemName": "Green Hills of Stranglethorn - Page 14",
       "quality": 1,
       "classID": 12,
       "subclassID": 0,
@@ -25517,9 +27449,9 @@
       ]
     },
     {
-      "key": "item:2744",
-      "itemID": 2744,
-      "itemName": "Green Hills of Stranglethorn - Page 20",
+      "key": "item:2740",
+      "itemID": 2740,
+      "itemName": "Green Hills of Stranglethorn - Page 16",
       "quality": 1,
       "classID": 12,
       "subclassID": 0,
@@ -25564,28 +27496,6 @@
       "key": "item:2751",
       "itemID": 2751,
       "itemName": "Green Hills of Stranglethorn - Page 27",
-      "quality": 1,
-      "classID": 12,
-      "subclassID": 0,
-      "category": "Oggetti quest",
-      "totalCount": 1,
-      "fromObject": 0,
-      "fromCreature": 1,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 375,
-      "sessionsCount": 1,
-      "zones": [
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:2730",
-      "itemID": 2730,
-      "itemName": "Green Hills of Stranglethorn - Page 6",
       "quality": 1,
       "classID": 12,
       "subclassID": 0,
@@ -25665,6 +27575,28 @@
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3804",
+      "itemID": 3804,
+      "itemName": "Hardened Leather Gloves",
+      "quality": 0,
+      "classID": 4,
+      "subclassID": 2,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 765,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -25847,6 +27779,28 @@
       ]
     },
     {
+      "key": "item:4052",
+      "itemID": 4052,
+      "itemName": "Insignia Cap",
+      "quality": 2,
+      "classID": 4,
+      "subclassID": 2,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 2699,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:8746",
       "itemID": 8746,
       "itemName": "Interlaced Cowl",
@@ -25885,6 +27839,28 @@
       "sessionsCount": 1,
       "zones": [
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3798",
+      "itemID": 3798,
+      "itemName": "Interlaced Shoulderpads",
+      "quality": 0,
+      "classID": 4,
+      "subclassID": 1,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 902,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -26221,28 +28197,6 @@
       ]
     },
     {
-      "key": "item:12037",
-      "itemID": 12037,
-      "itemName": "Mystery Meat",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 8,
-      "category": "Cibo e pesce",
-      "totalCount": 1,
-      "fromObject": 0,
-      "fromCreature": 1,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 87,
-      "sessionsCount": 1,
-      "zones": [
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
       "key": "item:5536",
       "itemID": 5536,
       "itemName": "Mythology of the Titans",
@@ -26303,6 +28257,28 @@
       "sessionsCount": 1,
       "zones": [
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:4040",
+      "itemID": 4040,
+      "itemName": "Nightsky Gloves",
+      "quality": 2,
+      "classID": 4,
+      "subclassID": 1,
+      "category": "Armature",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1347,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -26457,6 +28433,28 @@
       "sessionsCount": 1,
       "zones": [
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:770",
+      "itemID": 770,
+      "itemName": "Pointy Crocolisk Tooth",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 316,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -26815,19 +28813,19 @@
       ]
     },
     {
-      "key": "item:249424",
-      "itemID": 249424,
-      "itemName": "Rosecap",
-      "quality": 2,
-      "classID": 7,
-      "subclassID": 9,
-      "category": "Erbe",
+      "key": "item:2290",
+      "itemID": 2290,
+      "itemName": "Scroll of Intellect II",
+      "quality": 1,
+      "classID": 0,
+      "subclassID": 4,
+      "category": "Consumabili",
       "totalCount": 1,
-      "fromObject": 1,
-      "fromCreature": 0,
+      "fromObject": 0,
+      "fromCreature": 1,
       "fromNone": 0,
       "fromCraft": 0,
-      "vendor": 95,
+      "vendor": 75,
       "sessionsCount": 1,
       "zones": [
         "Stranglethorn Vale"
@@ -26859,28 +28857,6 @@
       ]
     },
     {
-      "key": "item:213545",
-      "itemID": 213545,
-      "itemName": "Scroll: PEATCHY ATTAX",
-      "quality": 1,
-      "classID": 0,
-      "subclassID": 4,
-      "category": "Consumabili",
-      "totalCount": 1,
-      "fromObject": 0,
-      "fromCreature": 1,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 15,
-      "sessionsCount": 1,
-      "zones": [
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
       "key": "item:213544",
       "itemID": 213544,
       "itemName": "Scroll: TOPAZ YORAK",
@@ -26897,28 +28873,6 @@
       "sessionsCount": 1,
       "zones": [
         "Arathi Highlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:262889",
-      "itemID": 262889,
-      "itemName": "Sealed Expert's Writ",
-      "quality": 3,
-      "classID": 0,
-      "subclassID": 8,
-      "category": "Consumabili",
-      "totalCount": 1,
-      "fromObject": 0,
-      "fromCreature": 1,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 0,
-      "sessionsCount": 1,
-      "zones": [
-        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -27029,6 +28983,28 @@
       "sessionsCount": 1,
       "zones": [
         "Western Plaguelands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:4586",
+      "itemID": 4586,
+      "itemName": "Smooth Raptor Skin",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 713,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -27642,6 +29618,28 @@
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 5,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:16883",
+      "itemID": 16883,
+      "itemName": "Worn Junkbox",
+      "quality": 1,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 0,
       "sessionsCount": 1,
       "zones": [
         "Stranglethorn Vale"

@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:02:57.096Z",
-  "contentHash": "c912be9c8a5b92ae",
+  "updatedAt": "2026-12-17T14:39:39.683Z",
+  "contentHash": "843d3f98cf385959",
   "totals": {
-    "sessions": 23,
+    "sessions": 24,
     "characters": 2,
-    "duration": 73369,
-    "goldDelta": 388951,
-    "goldPerHour": 19085,
+    "duration": 79167,
+    "goldDelta": 409904,
+    "goldPerHour": 18640,
     "zones": 28,
-    "mobs": 234,
-    "items": 192,
-    "kills": 1080,
-    "drops": 600,
+    "mobs": 243,
+    "items": 207,
+    "kills": 1136,
+    "drops": 679,
     "questsAccepted": 52,
-    "questsCompleted": 40,
+    "questsCompleted": 45,
     "dungeons": 6
   },
   "characters": [
@@ -22,6 +22,43 @@
     "Slock-WoW Forever"
   ],
   "sessions": [
+    {
+      "id": "Rog-WoW Forever-1797512575",
+      "file": "Rog-WoW_Forever-1797512575.json",
+      "isLive": false,
+      "character": {
+        "name": "Rog",
+        "realm": "WoW Forever",
+        "fullName": "Rog-WoW Forever",
+        "class": "ROGUE",
+        "classLocalized": "Rogue",
+        "levelStart": 36,
+        "levelEnd": 37,
+        "faction": "Alliance"
+      },
+      "startTime": 1797512575,
+      "endTime": 1797518373,
+      "duration": 5798,
+      "goldStart": 1009115,
+      "goldEnd": 1030068,
+      "moneyIn": 33695,
+      "moneyOut": 12742,
+      "goldDelta": 20953,
+      "goldPerHour": 13010,
+      "currentZone": "Stormwind City",
+      "zonesOrder": [
+        "Stranglethorn Vale",
+        "The Barrens",
+        "Stormwind City"
+      ],
+      "totals": {
+        "kills": 56,
+        "drops": 79,
+        "questsAccepted": 0,
+        "questsCompleted": 5,
+        "dungeons": 0
+      }
+    },
     {
       "id": "Rog-WoW Forever-1797497019",
       "file": "Rog-WoW_Forever-1797497019.json",
