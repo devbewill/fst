@@ -1,0 +1,111 @@
+{
+  "id": "Rog-WoW Forever-1798326665",
+  "file": "Rog-WoW_Forever-1798326665.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-WoW Forever",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 37,
+    "levelEnd": 37,
+    "faction": "Alliance"
+  },
+  "startTime": 1798326665,
+  "endTime": 1798327899,
+  "lastUpdateTime": 1798327899,
+  "duration": 1234,
+  "goldStart": 1154567,
+  "goldEnd": 1154567,
+  "moneyIn": 0,
+  "moneyOut": 0,
+  "goldDelta": 0,
+  "goldPerHour": 0,
+  "currentZone": "Stranglethorn Vale",
+  "zonesOrder": [
+    "Stranglethorn Vale"
+  ],
+  "zones": {
+    "Stranglethorn Vale": {
+      "name": "Stranglethorn Vale",
+      "mapID": 1434,
+      "subZones": [
+        "Booty Bay",
+        "The Salty Sailor",
+        "The Salty Sailor Tavern"
+      ],
+      "visits": 1,
+      "timeSpent": 1215,
+      "killsTotal": 0,
+      "mobs": []
+    }
+  },
+  "quests": {
+    "accepted": [
+      {
+        "questID": 605,
+        "title": "Singing Blue Shards",
+        "zone": "Stranglethorn Vale",
+        "timestamp": 1798327588
+      }
+    ],
+    "completed": []
+  },
+  "dungeons": [],
+  "skills": [
+    {
+      "key": "skill:185",
+      "name": "Cooking",
+      "id": 185,
+      "rankStart": 300,
+      "rankEnd": 300,
+      "delta": 0,
+      "max": 300
+    },
+    {
+      "key": "skill:129",
+      "name": "First Aid",
+      "id": 129,
+      "rankStart": 225,
+      "rankEnd": 225,
+      "delta": 0,
+      "max": 300
+    },
+    {
+      "key": "skill:356",
+      "name": "Fishing",
+      "id": 356,
+      "rankStart": 225,
+      "rankEnd": 225,
+      "delta": 0,
+      "max": 300
+    },
+    {
+      "key": "skill:182",
+      "name": "Herbalism",
+      "id": 182,
+      "rankStart": 240,
+      "rankEnd": 240,
+      "delta": 0,
+      "max": 300
+    },
+    {
+      "key": "skill:186",
+      "name": "Mining",
+      "id": 186,
+      "rankStart": 186,
+      "rankEnd": 186,
+      "delta": 0,
+      "max": 225
+    }
+  ],
+  "gathering": [],
+  "totals": {
+    "kills": 0,
+    "drops": 0,
+    "questsAccepted": 1,
+    "questsCompleted": 0,
+    "dungeons": 0
+  }
+}

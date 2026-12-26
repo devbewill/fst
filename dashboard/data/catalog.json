@@ -2,6 +2,17 @@
   "schemaVersion": 2,
   "farming": [
     {
+      "id": "Rog-WoW Forever-1798326665",
+      "zones": [
+        {
+          "name": "Stranglethorn Vale",
+          "seconds": 1215,
+          "mobs": []
+        }
+      ],
+      "nodes": []
+    },
+    {
       "id": "Rog-WoW Forever-1797539681",
       "zones": [
         {
@@ -8085,19 +8096,19 @@
       "class": "ROGUE",
       "classLocalized": "Rogue",
       "faction": "Alliance",
-      "sessionsCount": 25,
-      "totalDuration": 90734,
+      "sessionsCount": 26,
+      "totalDuration": 91968,
       "totalGoldDelta": 475990,
       "totalKills": 1159,
       "totalDrops": 716,
-      "questsAccepted": 53,
+      "questsAccepted": 54,
       "questsCompleted": 46,
       "dungeonsCount": 6,
       "levelMin": 33,
       "levelMax": 37,
       "firstSeen": 1797012234,
-      "lastSeen": 1797550224,
-      "goldPerHour": 18886
+      "lastSeen": 1798327899,
+      "goldPerHour": 18632
     },
     {
       "fullName": "Slock-WoW Forever",
@@ -8184,12 +8195,12 @@
     {
       "name": "Stranglethorn Vale",
       "mapID": 1434,
-      "timeSpent": 14925,
-      "visits": 7,
+      "timeSpent": 16140,
+      "visits": 8,
       "kills": 162,
-      "killsPerHour": 39.1,
+      "killsPerHour": 36.1,
       "dropsCount": 185,
-      "sessionsCount": 7,
+      "sessionsCount": 8,
       "subZones": [
         "Bal'lal Ruins",
         "Bloodsail Compound",
@@ -22690,6 +22701,19 @@
   ],
   "quests": [
     {
+      "questID": 605,
+      "title": "Singing Blue Shards",
+      "zone": "Stranglethorn Vale",
+      "status": "accepted",
+      "timestamp": 1798327588,
+      "xpReward": 0,
+      "moneyReward": 0,
+      "character": "Rog-WoW Forever",
+      "characterName": "Rog",
+      "characterClass": "ROGUE",
+      "sessionId": "Rog-WoW Forever-1798326665"
+    },
+    {
       "questID": 79677,
       "title": "A Quick Grocery Run",
       "zone": "Arathi Highlands",
@@ -24202,6 +24226,40 @@
   ],
   "professions": [
     {
+      "key": "Rog-WoW Forever|skill:185",
+      "skillKey": "skill:185",
+      "name": "Cooking",
+      "skillID": 185,
+      "character": "Rog-WoW Forever",
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "rankStart": 27,
+      "rankEnd": 300,
+      "max": 300,
+      "delta": 273,
+      "sessionsCount": 23,
+      "firstSeen": 1797154898,
+      "lastSeen": 1798327899
+    },
+    {
+      "key": "Rog-WoW Forever|skill:356",
+      "skillKey": "skill:356",
+      "name": "Fishing",
+      "skillID": 356,
+      "character": "Rog-WoW Forever",
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "rankStart": 1,
+      "rankEnd": 225,
+      "max": 300,
+      "delta": 224,
+      "sessionsCount": 23,
+      "firstSeen": 1797154898,
+      "lastSeen": 1798327899
+    },
+    {
       "key": "Rog-WoW Forever|skill:186",
       "skillKey": "skill:186",
       "name": "Mining",
@@ -24211,12 +24269,29 @@
         "Rog-WoW Forever"
       ],
       "rankStart": 102,
-      "rankEnd": 165,
+      "rankEnd": 186,
       "max": 225,
-      "delta": 63,
-      "sessionsCount": 22,
+      "delta": 84,
+      "sessionsCount": 23,
       "firstSeen": 1797154898,
-      "lastSeen": 1797550224
+      "lastSeen": 1798327899
+    },
+    {
+      "key": "Rog-WoW Forever|skill:129",
+      "skillKey": "skill:129",
+      "name": "First Aid",
+      "skillID": 129,
+      "character": "Rog-WoW Forever",
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "rankStart": 150,
+      "rankEnd": 225,
+      "max": 300,
+      "delta": 75,
+      "sessionsCount": 23,
+      "firstSeen": 1797154898,
+      "lastSeen": 1798327899
     },
     {
       "key": "Rog-WoW Forever|skill:182",
@@ -24231,60 +24306,9 @@
       "rankEnd": 240,
       "max": 300,
       "delta": 62,
-      "sessionsCount": 22,
+      "sessionsCount": 23,
       "firstSeen": 1797154898,
-      "lastSeen": 1797550224
-    },
-    {
-      "key": "Rog-WoW Forever|skill:129",
-      "skillKey": "skill:129",
-      "name": "First Aid",
-      "skillID": 129,
-      "character": "Rog-WoW Forever",
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "rankStart": 150,
-      "rankEnd": 202,
-      "max": 225,
-      "delta": 52,
-      "sessionsCount": 22,
-      "firstSeen": 1797154898,
-      "lastSeen": 1797550224
-    },
-    {
-      "key": "Rog-WoW Forever|skill:185",
-      "skillKey": "skill:185",
-      "name": "Cooking",
-      "skillID": 185,
-      "character": "Rog-WoW Forever",
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "rankStart": 27,
-      "rankEnd": 27,
-      "max": 75,
-      "delta": 0,
-      "sessionsCount": 22,
-      "firstSeen": 1797154898,
-      "lastSeen": 1797550224
-    },
-    {
-      "key": "Rog-WoW Forever|skill:356",
-      "skillKey": "skill:356",
-      "name": "Fishing",
-      "skillID": 356,
-      "character": "Rog-WoW Forever",
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "rankStart": 1,
-      "rankEnd": 1,
-      "max": 75,
-      "delta": 0,
-      "sessionsCount": 22,
-      "firstSeen": 1797154898,
-      "lastSeen": 1797550224
+      "lastSeen": 1798327899
     },
     {
       "key": "Slock-WoW Forever|skill:185",
