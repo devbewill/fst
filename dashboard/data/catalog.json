@@ -2,6 +2,17 @@
   "schemaVersion": 2,
   "farming": [
     {
+      "id": "Slock-WoW Forever-1798327914",
+      "zones": [
+        {
+          "name": "Ironforge",
+          "seconds": 870,
+          "mobs": []
+        }
+      ],
+      "nodes": []
+    },
+    {
       "id": "Rog-WoW Forever-1798326665",
       "zones": [
         {
@@ -8117,9 +8128,9 @@
       "class": "WARLOCK",
       "classLocalized": "Warlock",
       "faction": "Alliance",
-      "sessionsCount": 2,
-      "totalDuration": 1043,
-      "totalGoldDelta": -612,
+      "sessionsCount": 3,
+      "totalDuration": 1921,
+      "totalGoldDelta": -14978,
       "totalKills": 0,
       "totalDrops": 0,
       "questsAccepted": 0,
@@ -8128,8 +8139,8 @@
       "levelMin": 36,
       "levelMax": 36,
       "firstSeen": 1797432425,
-      "lastSeen": 1797518421,
-      "goldPerHour": -2112
+      "lastSeen": 1798328792,
+      "goldPerHour": -28069
     }
   ],
   "zones": [
@@ -8262,12 +8273,12 @@
     {
       "name": "Ironforge",
       "mapID": 1455,
-      "timeSpent": 5793,
-      "visits": 11,
+      "timeSpent": 6663,
+      "visits": 12,
       "kills": 0,
       "killsPerHour": 0,
       "dropsCount": 0,
-      "sessionsCount": 10,
+      "sessionsCount": 11,
       "subZones": [
         "Hall of Explorers",
         "Ironforge",
@@ -24323,9 +24334,9 @@
       "rankEnd": 171,
       "max": 225,
       "delta": 0,
-      "sessionsCount": 2,
+      "sessionsCount": 3,
       "firstSeen": 1797432425,
-      "lastSeen": 1797518421
+      "lastSeen": 1798328792
     },
     {
       "key": "Slock-WoW Forever|skill:182",
@@ -24340,9 +24351,9 @@
       "rankEnd": 199,
       "max": 225,
       "delta": 0,
-      "sessionsCount": 2,
+      "sessionsCount": 3,
       "firstSeen": 1797432425,
-      "lastSeen": 1797518421
+      "lastSeen": 1798328792
     },
     {
       "key": "Slock-WoW Forever|skill:197",
@@ -24357,9 +24368,9 @@
       "rankEnd": 126,
       "max": 150,
       "delta": 0,
-      "sessionsCount": 2,
+      "sessionsCount": 3,
       "firstSeen": 1797432425,
-      "lastSeen": 1797518421
+      "lastSeen": 1798328792
     }
   ],
   "gathered": [
