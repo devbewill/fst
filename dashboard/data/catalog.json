@@ -2,6 +2,114 @@
   "schemaVersion": 2,
   "farming": [
     {
+      "id": "Rog-WoW Forever-1798353798",
+      "zones": [
+        {
+          "name": "Stranglethorn Vale",
+          "seconds": 2600,
+          "mobs": [
+            {
+              "name": "Venture Co. Strip Miner",
+              "kills": 2,
+              "drops": [
+                {
+                  "itemID": 2744,
+                  "itemName": "Green Hills of Stranglethorn - Page 20",
+                  "count": 1,
+                  "vendor": 375,
+                  "directCount": 1
+                }
+              ]
+            },
+            {
+              "name": "Stranglethorn Tigress",
+              "kills": 1,
+              "drops": []
+            },
+            {
+              "name": "Thrashtail Basilisk",
+              "kills": 1,
+              "drops": []
+            }
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "key": "item:3821",
+          "itemID": 3821,
+          "itemName": "Goldthorn",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 14,
+          "fromObject": 14,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 150,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:2772",
+          "itemID": 2772,
+          "itemName": "Iron Ore",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 4,
+          "fromObject": 4,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 150,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:2838",
+          "itemID": 2838,
+          "itemName": "Heavy Stone",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 60,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:249424",
+          "itemID": 249424,
+          "itemName": "Rosecap",
+          "quality": 2,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 95,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        }
+      ]
+    },
+    {
       "id": "Rog-WoW Forever-1798328805",
       "zones": [
         {
@@ -8282,19 +8390,19 @@
       "class": "ROGUE",
       "classLocalized": "Rogue",
       "faction": "Alliance",
-      "sessionsCount": 27,
-      "totalDuration": 94900,
-      "totalGoldDelta": 475990,
-      "totalKills": 1163,
-      "totalDrops": 717,
+      "sessionsCount": 28,
+      "totalDuration": 97503,
+      "totalGoldDelta": 476323,
+      "totalKills": 1167,
+      "totalDrops": 718,
       "questsAccepted": 54,
       "questsCompleted": 46,
       "dungeonsCount": 6,
       "levelMin": 33,
       "levelMax": 37,
       "firstSeen": 1797012234,
-      "lastSeen": 1798331737,
-      "goldPerHour": 18057
+      "lastSeen": 1798356401,
+      "goldPerHour": 17587
     },
     {
       "fullName": "Slock-WoW Forever",
@@ -8381,12 +8489,12 @@
     {
       "name": "Stranglethorn Vale",
       "mapID": 1434,
-      "timeSpent": 19047,
-      "visits": 9,
-      "kills": 166,
-      "killsPerHour": 31.4,
-      "dropsCount": 186,
-      "sessionsCount": 9,
+      "timeSpent": 21647,
+      "visits": 10,
+      "kills": 170,
+      "killsPerHour": 28.3,
+      "dropsCount": 187,
+      "sessionsCount": 10,
       "subZones": [
         "Bal'lal Ruins",
         "Bloodsail Compound",
@@ -8404,6 +8512,7 @@
         "Ruins of Aboraz",
         "Ruins of Jubuwal",
         "Ruins of Zul'Kunda",
+        "Ruins of Zul'Mamwe",
         "Southern Savage Coast",
         "The Cape of Stranglethorn",
         "The Crystal Shore",
@@ -13142,6 +13251,31 @@
       "drops": []
     },
     {
+      "name": "Thrashtail Basilisk",
+      "npcID": 1550,
+      "totalKills": 3,
+      "totalDrops": 1,
+      "sessionsCount": 2,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:11386",
+          "itemID": 11386,
+          "itemName": "Squishy Basilisk Eye",
+          "icon": "inv_misc_eye_01",
+          "quality": 0,
+          "count": 1,
+          "vendor": 676,
+          "dropRate": 33.3
+        }
+      ]
+    },
+    {
       "name": "Arcanist Doan",
       "npcID": null,
       "totalKills": 2,
@@ -14116,31 +14250,6 @@
       ]
     },
     {
-      "name": "Thrashtail Basilisk",
-      "npcID": 1550,
-      "totalKills": 2,
-      "totalDrops": 1,
-      "sessionsCount": 1,
-      "zones": [
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "drops": [
-        {
-          "key": "item:11386",
-          "itemID": 11386,
-          "itemName": "Squishy Basilisk Eye",
-          "icon": "inv_misc_eye_01",
-          "quality": 0,
-          "count": 1,
-          "vendor": 676,
-          "dropRate": 50
-        }
-      ]
-    },
-    {
       "name": "Thundering Boulderkin",
       "npcID": 4120,
       "totalKills": 2,
@@ -14161,6 +14270,31 @@
           "quality": 0,
           "count": 1,
           "vendor": 111,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
+      "name": "Venture Co. Strip Miner",
+      "npcID": 674,
+      "totalKills": 2,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:2744",
+          "itemID": 2744,
+          "itemName": "Green Hills of Stranglethorn - Page 20",
+          "icon": "inv_misc_note_06",
+          "quality": 1,
+          "count": 1,
+          "vendor": 375,
           "dropRate": 50
         }
       ]
@@ -16312,6 +16446,20 @@
           "dropRate": 100
         }
       ]
+    },
+    {
+      "name": "Stranglethorn Tigress",
+      "npcID": 772,
+      "totalKills": 1,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
     },
     {
       "name": "Subdued Dragonspawn",
@@ -19722,6 +19870,46 @@
       ]
     },
     {
+      "key": "item:2744",
+      "itemID": 2744,
+      "itemName": "Green Hills of Stranglethorn - Page 20",
+      "icon": "inv_misc_note_06",
+      "quality": 1,
+      "totalCount": 3,
+      "vendor": 375,
+      "bestDropRate": 50,
+      "sessionsCount": 3,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Bloodscalp Shaman",
+          "npcID": 697,
+          "count": 1,
+          "mobKills": 14,
+          "dropRate": 7.1
+        },
+        {
+          "mobName": "Kurzen Jungle Fighter",
+          "npcID": 937,
+          "count": 1,
+          "mobKills": 16,
+          "dropRate": 6.3
+        },
+        {
+          "mobName": "Venture Co. Strip Miner",
+          "npcID": 674,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
       "key": "item:3827",
       "itemID": 3827,
       "itemName": "Mana Potion",
@@ -19903,39 +20091,6 @@
           "count": 1,
           "mobKills": 22,
           "dropRate": 4.5
-        }
-      ]
-    },
-    {
-      "key": "item:2744",
-      "itemID": 2744,
-      "itemName": "Green Hills of Stranglethorn - Page 20",
-      "icon": "inv_misc_note_06",
-      "quality": 1,
-      "totalCount": 2,
-      "vendor": 375,
-      "bestDropRate": 7.1,
-      "sessionsCount": 2,
-      "zones": [
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ],
-      "sources": [
-        {
-          "mobName": "Bloodscalp Shaman",
-          "npcID": 697,
-          "count": 1,
-          "mobKills": 14,
-          "dropRate": 7.1
-        },
-        {
-          "mobName": "Kurzen Jungle Fighter",
-          "npcID": 937,
-          "count": 1,
-          "mobKills": 16,
-          "dropRate": 6.3
         }
       ]
     },
@@ -22856,7 +23011,7 @@
       "quality": 0,
       "totalCount": 1,
       "vendor": 676,
-      "bestDropRate": 50,
+      "bestDropRate": 33.3,
       "sessionsCount": 1,
       "zones": [
         "Stranglethorn Vale"
@@ -22869,8 +23024,8 @@
           "mobName": "Thrashtail Basilisk",
           "npcID": 1550,
           "count": 1,
-          "mobKills": 2,
-          "dropRate": 50
+          "mobKills": 3,
+          "dropRate": 33.3
         }
       ]
     },
@@ -24492,9 +24647,9 @@
       "rankEnd": 300,
       "max": 300,
       "delta": 273,
-      "sessionsCount": 24,
+      "sessionsCount": 25,
       "firstSeen": 1797154898,
-      "lastSeen": 1798331737
+      "lastSeen": 1798356401
     },
     {
       "key": "Rog-WoW Forever|skill:356",
@@ -24509,9 +24664,9 @@
       "rankEnd": 225,
       "max": 300,
       "delta": 224,
-      "sessionsCount": 24,
+      "sessionsCount": 25,
       "firstSeen": 1797154898,
-      "lastSeen": 1798331737
+      "lastSeen": 1798356401
     },
     {
       "key": "Rog-WoW Forever|skill:186",
@@ -24526,9 +24681,9 @@
       "rankEnd": 190,
       "max": 225,
       "delta": 88,
-      "sessionsCount": 24,
+      "sessionsCount": 25,
       "firstSeen": 1797154898,
-      "lastSeen": 1798331737
+      "lastSeen": 1798356401
     },
     {
       "key": "Rog-WoW Forever|skill:129",
@@ -24543,9 +24698,9 @@
       "rankEnd": 225,
       "max": 300,
       "delta": 75,
-      "sessionsCount": 24,
+      "sessionsCount": 25,
       "firstSeen": 1797154898,
-      "lastSeen": 1798331737
+      "lastSeen": 1798356401
     },
     {
       "key": "Rog-WoW Forever|skill:182",
@@ -24557,12 +24712,12 @@
         "Rog-WoW Forever"
       ],
       "rankStart": 178,
-      "rankEnd": 242,
+      "rankEnd": 244,
       "max": 300,
-      "delta": 64,
-      "sessionsCount": 24,
+      "delta": 66,
+      "sessionsCount": 25,
       "firstSeen": 1797154898,
-      "lastSeen": 1798331737
+      "lastSeen": 1798356401
     },
     {
       "key": "Slock-WoW Forever|skill:185",
@@ -24646,6 +24801,33 @@
       ]
     },
     {
+      "key": "item:2772",
+      "itemID": 2772,
+      "itemName": "Iron Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "totalCount": 117,
+      "fromObject": 117,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "sessionsCount": 13,
+      "zones": [
+        "Alterac Mountains",
+        "Arathi Highlands",
+        "Dustwallow Marsh",
+        "Razorfen Kraul",
+        "Stranglethorn Vale",
+        "Thousand Needles"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:2771",
       "itemID": 2771,
       "itemName": "Tin Ore",
@@ -24672,33 +24854,6 @@
       ]
     },
     {
-      "key": "item:2772",
-      "itemID": 2772,
-      "itemName": "Iron Ore",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 7,
-      "category": "Minerali",
-      "totalCount": 113,
-      "fromObject": 113,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 150,
-      "sessionsCount": 12,
-      "zones": [
-        "Alterac Mountains",
-        "Arathi Highlands",
-        "Dustwallow Marsh",
-        "Razorfen Kraul",
-        "Stranglethorn Vale",
-        "Thousand Needles"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
       "key": "item:2838",
       "itemID": 2838,
       "itemName": "Heavy Stone",
@@ -24706,13 +24861,13 @@
       "classID": 7,
       "subclassID": 7,
       "category": "Minerali",
-      "totalCount": 94,
-      "fromObject": 94,
+      "totalCount": 97,
+      "fromObject": 97,
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 60,
-      "sessionsCount": 11,
+      "sessionsCount": 12,
       "zones": [
         "Alterac Mountains",
         "Arathi Highlands",
@@ -24776,6 +24931,29 @@
       ]
     },
     {
+      "key": "item:3821",
+      "itemID": 3821,
+      "itemName": "Goldthorn",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 49,
+      "fromObject": 49,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "sessionsCount": 8,
+      "zones": [
+        "Arathi Highlands",
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:2592",
       "itemID": 2592,
       "itemName": "Wool Cloth",
@@ -24798,29 +24976,6 @@
         "Stranglethorn Vale",
         "Thousand Needles",
         "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:3821",
-      "itemID": 3821,
-      "itemName": "Goldthorn",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 9,
-      "category": "Erbe",
-      "totalCount": 35,
-      "fromObject": 35,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 150,
-      "sessionsCount": 7,
-      "zones": [
-        "Arathi Highlands",
-        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -26195,6 +26350,28 @@
       ]
     },
     {
+      "key": "item:2744",
+      "itemID": 2744,
+      "itemName": "Green Hills of Stranglethorn - Page 20",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "totalCount": 3,
+      "fromObject": 0,
+      "fromCreature": 3,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 375,
+      "sessionsCount": 3,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:929",
       "itemID": 929,
       "itemName": "Healing Potion",
@@ -26324,6 +26501,28 @@
       "zones": [
         "Arathi Highlands",
         "Silverpine Forest"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:249424",
+      "itemID": 249424,
+      "itemName": "Rosecap",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 95,
+      "sessionsCount": 3,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -26623,28 +26822,6 @@
       "key": "item:2734",
       "itemID": 2734,
       "itemName": "Green Hills of Stranglethorn - Page 10",
-      "quality": 1,
-      "classID": 12,
-      "subclassID": 0,
-      "category": "Oggetti quest",
-      "totalCount": 2,
-      "fromObject": 0,
-      "fromCreature": 2,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 375,
-      "sessionsCount": 2,
-      "zones": [
-        "Stranglethorn Vale"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:2744",
-      "itemID": 2744,
-      "itemName": "Green Hills of Stranglethorn - Page 20",
       "quality": 1,
       "classID": 12,
       "subclassID": 0,
@@ -27011,28 +27188,6 @@
       "sessionsCount": 1,
       "zones": [
         "Razorfen Kraul"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:249424",
-      "itemID": 249424,
-      "itemName": "Rosecap",
-      "quality": 2,
-      "classID": 7,
-      "subclassID": 9,
-      "category": "Erbe",
-      "totalCount": 2,
-      "fromObject": 2,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 95,
-      "sessionsCount": 2,
-      "zones": [
-        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"

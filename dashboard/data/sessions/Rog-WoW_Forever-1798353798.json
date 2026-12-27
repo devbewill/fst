@@ -1,0 +1,223 @@
+{
+  "id": "Rog-WoW Forever-1798353798",
+  "file": "Rog-WoW_Forever-1798353798.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-WoW Forever",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 37,
+    "levelEnd": 37,
+    "faction": "Alliance"
+  },
+  "startTime": 1798353798,
+  "endTime": 1798356401,
+  "lastUpdateTime": 1798356401,
+  "duration": 2603,
+  "goldStart": 1154567,
+  "goldEnd": 1154900,
+  "moneyIn": 333,
+  "moneyOut": 0,
+  "goldDelta": 333,
+  "goldPerHour": 461,
+  "currentZone": "Stranglethorn Vale",
+  "zonesOrder": [
+    "Stranglethorn Vale"
+  ],
+  "zones": {
+    "Stranglethorn Vale": {
+      "name": "Stranglethorn Vale",
+      "mapID": 1434,
+      "subZones": [
+        "Ruins of Zul'Mamwe",
+        "The Cape of Stranglethorn"
+      ],
+      "visits": 1,
+      "timeSpent": 2600,
+      "killsTotal": 4,
+      "mobs": [
+        {
+          "name": "Venture Co. Strip Miner",
+          "npcID": 674,
+          "kills": 2,
+          "drops": [
+            {
+              "itemID": 2744,
+              "itemName": "Green Hills of Stranglethorn - Page 20",
+              "icon": "inv_misc_note_06",
+              "quality": 1,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 375
+            }
+          ]
+        },
+        {
+          "name": "Stranglethorn Tigress",
+          "npcID": 772,
+          "kills": 1,
+          "drops": []
+        },
+        {
+          "name": "Thrashtail Basilisk",
+          "npcID": 1550,
+          "kills": 1,
+          "drops": []
+        }
+      ]
+    }
+  },
+  "quests": {
+    "accepted": [],
+    "completed": []
+  },
+  "dungeons": [],
+  "skills": [
+    {
+      "key": "skill:185",
+      "name": "Cooking",
+      "id": 185,
+      "rankStart": 300,
+      "rankEnd": 300,
+      "delta": 0,
+      "max": 300
+    },
+    {
+      "key": "skill:129",
+      "name": "First Aid",
+      "id": 129,
+      "rankStart": 225,
+      "rankEnd": 225,
+      "delta": 0,
+      "max": 300
+    },
+    {
+      "key": "skill:356",
+      "name": "Fishing",
+      "id": 356,
+      "rankStart": 225,
+      "rankEnd": 225,
+      "delta": 0,
+      "max": 300
+    },
+    {
+      "key": "skill:182",
+      "name": "Herbalism",
+      "id": 182,
+      "rankStart": 242,
+      "rankEnd": 244,
+      "delta": 2,
+      "max": 300
+    },
+    {
+      "key": "skill:186",
+      "name": "Mining",
+      "id": 186,
+      "rankStart": 190,
+      "rankEnd": 190,
+      "delta": 0,
+      "max": 225
+    }
+  ],
+  "gathering": [
+    {
+      "key": "item:3821",
+      "itemID": 3821,
+      "itemName": "Goldthorn",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 14,
+      "fromObject": 14,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:2772",
+      "itemID": 2772,
+      "itemName": "Iron Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 4,
+      "fromObject": 4,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:2838",
+      "itemID": 2838,
+      "itemName": "Heavy Stone",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 60,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:2744",
+      "itemID": 2744,
+      "itemName": "Green Hills of Stranglethorn - Page 20",
+      "quality": 1,
+      "classID": 12,
+      "subclassID": 0,
+      "category": "Oggetti quest",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 375,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:249424",
+      "itemID": 249424,
+      "itemName": "Rosecap",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 95,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    }
+  ],
+  "totals": {
+    "kills": 4,
+    "drops": 1,
+    "questsAccepted": 0,
+    "questsCompleted": 0,
+    "dungeons": 0
+  }
+}
