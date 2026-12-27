@@ -1,0 +1,296 @@
+{
+  "id": "Rog-WoW Forever-1798328805",
+  "file": "Rog-WoW_Forever-1798328805.json",
+  "isLive": false,
+  "character": {
+    "name": "Rog",
+    "realm": "WoW Forever",
+    "fullName": "Rog-WoW Forever",
+    "class": "ROGUE",
+    "classLocalized": "Rogue",
+    "levelStart": 37,
+    "levelEnd": 37,
+    "faction": "Alliance"
+  },
+  "startTime": 1798328805,
+  "endTime": 1798331737,
+  "lastUpdateTime": 1798331737,
+  "duration": 2932,
+  "goldStart": 1154567,
+  "goldEnd": 1154567,
+  "moneyIn": 0,
+  "moneyOut": 0,
+  "goldDelta": 0,
+  "goldPerHour": 0,
+  "currentZone": "Stranglethorn Vale",
+  "zonesOrder": [
+    "Stranglethorn Vale"
+  ],
+  "zones": {
+    "Stranglethorn Vale": {
+      "name": "Stranglethorn Vale",
+      "mapID": 1434,
+      "subZones": [
+        "Booty Bay",
+        "Crystalvein Mine",
+        "Gurubashi Arena",
+        "Ruins of Aboraz",
+        "Ruins of Jubuwal",
+        "The Cape of Stranglethorn",
+        "The Crystal Shore",
+        "The Salty Sailor",
+        "The Salty Sailor Tavern"
+      ],
+      "visits": 1,
+      "timeSpent": 2907,
+      "killsTotal": 4,
+      "mobs": [
+        {
+          "name": "Elder Shadowmaw Panther",
+          "npcID": 1713,
+          "kills": 2,
+          "drops": []
+        },
+        {
+          "name": "Thrashtail Basilisk",
+          "npcID": 1550,
+          "kills": 2,
+          "drops": [
+            {
+              "itemID": 11386,
+              "itemName": "Squishy Basilisk Eye",
+              "icon": "inv_misc_eye_01",
+              "quality": 0,
+              "count": 1,
+              "directCount": 1,
+              "vendor": 676
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "quests": {
+    "accepted": [],
+    "completed": []
+  },
+  "dungeons": [],
+  "skills": [
+    {
+      "key": "skill:185",
+      "name": "Cooking",
+      "id": 185,
+      "rankStart": 300,
+      "rankEnd": 300,
+      "delta": 0,
+      "max": 300
+    },
+    {
+      "key": "skill:129",
+      "name": "First Aid",
+      "id": 129,
+      "rankStart": 225,
+      "rankEnd": 225,
+      "delta": 0,
+      "max": 300
+    },
+    {
+      "key": "skill:356",
+      "name": "Fishing",
+      "id": 356,
+      "rankStart": 225,
+      "rankEnd": 225,
+      "delta": 0,
+      "max": 300
+    },
+    {
+      "key": "skill:182",
+      "name": "Herbalism",
+      "id": 182,
+      "rankStart": 240,
+      "rankEnd": 242,
+      "delta": 2,
+      "max": 300
+    },
+    {
+      "key": "skill:186",
+      "name": "Mining",
+      "id": 186,
+      "rankStart": 186,
+      "rankEnd": 190,
+      "delta": 4,
+      "max": 225
+    }
+  ],
+  "gathering": [
+    {
+      "key": "item:2772",
+      "itemID": 2772,
+      "itemName": "Iron Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 11,
+      "fromObject": 11,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:3858",
+      "itemID": 3858,
+      "itemName": "Mithril Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 8,
+      "fromObject": 8,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 250,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:3821",
+      "itemID": 3821,
+      "itemName": "Goldthorn",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "count": 6,
+      "fromObject": 6,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:2838",
+      "itemID": 2838,
+      "itemName": "Heavy Stone",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 60,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:7912",
+      "itemID": 7912,
+      "itemName": "Solid Stone",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 100,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:9262",
+      "itemID": 9262,
+      "itemName": "Black Vitriol",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 11,
+      "category": "Beni commerciali",
+      "count": 2,
+      "fromObject": 2,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1000,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:7909",
+      "itemID": 7909,
+      "itemName": "Aquamarine",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 11,
+      "category": "Beni commerciali",
+      "count": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1000,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:249425",
+      "itemID": 249425,
+      "itemName": "Bauxite",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "count": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 250,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    },
+    {
+      "key": "item:11386",
+      "itemID": 11386,
+      "itemName": "Squishy Basilisk Eye",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "count": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 676,
+      "zones": [
+        "Stranglethorn Vale"
+      ]
+    }
+  ],
+  "totals": {
+    "kills": 4,
+    "drops": 1,
+    "questsAccepted": 0,
+    "questsCompleted": 0,
+    "dungeons": 0
+  }
+}

@@ -2,6 +2,181 @@
   "schemaVersion": 2,
   "farming": [
     {
+      "id": "Rog-WoW Forever-1798328805",
+      "zones": [
+        {
+          "name": "Stranglethorn Vale",
+          "seconds": 2907,
+          "mobs": [
+            {
+              "name": "Elder Shadowmaw Panther",
+              "kills": 2,
+              "drops": []
+            },
+            {
+              "name": "Thrashtail Basilisk",
+              "kills": 2,
+              "drops": [
+                {
+                  "itemID": 11386,
+                  "itemName": "Squishy Basilisk Eye",
+                  "count": 1,
+                  "vendor": 676,
+                  "directCount": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "key": "item:2772",
+          "itemID": 2772,
+          "itemName": "Iron Ore",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 11,
+          "fromObject": 11,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 150,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:3858",
+          "itemID": 3858,
+          "itemName": "Mithril Ore",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 8,
+          "fromObject": 8,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 250,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:3821",
+          "itemID": 3821,
+          "itemName": "Goldthorn",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 9,
+          "category": "Erbe",
+          "count": 6,
+          "fromObject": 6,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 150,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:2838",
+          "itemID": 2838,
+          "itemName": "Heavy Stone",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 60,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:7912",
+          "itemID": 7912,
+          "itemName": "Solid Stone",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 3,
+          "fromObject": 3,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 100,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:9262",
+          "itemID": 9262,
+          "itemName": "Black Vitriol",
+          "quality": 1,
+          "classID": 7,
+          "subclassID": 11,
+          "category": "Beni commerciali",
+          "count": 2,
+          "fromObject": 2,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 1000,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:7909",
+          "itemID": 7909,
+          "itemName": "Aquamarine",
+          "quality": 2,
+          "classID": 7,
+          "subclassID": 11,
+          "category": "Beni commerciali",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 1000,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        },
+        {
+          "key": "item:249425",
+          "itemID": 249425,
+          "itemName": "Bauxite",
+          "quality": 2,
+          "classID": 7,
+          "subclassID": 7,
+          "category": "Minerali",
+          "count": 1,
+          "fromObject": 1,
+          "fromCreature": 0,
+          "fromNone": 0,
+          "fromCraft": 0,
+          "vendor": 250,
+          "zones": [
+            "Stranglethorn Vale"
+          ]
+        }
+      ]
+    },
+    {
       "id": "Slock-WoW Forever-1798327914",
       "zones": [
         {
@@ -8107,19 +8282,19 @@
       "class": "ROGUE",
       "classLocalized": "Rogue",
       "faction": "Alliance",
-      "sessionsCount": 26,
-      "totalDuration": 91968,
+      "sessionsCount": 27,
+      "totalDuration": 94900,
       "totalGoldDelta": 475990,
-      "totalKills": 1159,
-      "totalDrops": 716,
+      "totalKills": 1163,
+      "totalDrops": 717,
       "questsAccepted": 54,
       "questsCompleted": 46,
       "dungeonsCount": 6,
       "levelMin": 33,
       "levelMax": 37,
       "firstSeen": 1797012234,
-      "lastSeen": 1798327899,
-      "goldPerHour": 18632
+      "lastSeen": 1798331737,
+      "goldPerHour": 18057
     },
     {
       "fullName": "Slock-WoW Forever",
@@ -8206,16 +8381,17 @@
     {
       "name": "Stranglethorn Vale",
       "mapID": 1434,
-      "timeSpent": 16140,
-      "visits": 8,
-      "kills": 162,
-      "killsPerHour": 36.1,
-      "dropsCount": 185,
-      "sessionsCount": 8,
+      "timeSpent": 19047,
+      "visits": 9,
+      "kills": 166,
+      "killsPerHour": 31.4,
+      "dropsCount": 186,
+      "sessionsCount": 9,
       "subZones": [
         "Bal'lal Ruins",
         "Bloodsail Compound",
         "Booty Bay",
+        "Crystalvein Mine",
         "Gurubashi Arena",
         "Janeiro's Point",
         "Kal'ai Ruins",
@@ -8225,10 +8401,12 @@
         "Mizjah Ruins",
         "Nesingwary's Expedition",
         "Rebel Camp",
+        "Ruins of Aboraz",
         "Ruins of Jubuwal",
         "Ruins of Zul'Kunda",
         "Southern Savage Coast",
         "The Cape of Stranglethorn",
+        "The Crystal Shore",
         "The Old Port Authority",
         "The Salty Sailor",
         "The Salty Sailor Tavern",
@@ -13549,6 +13727,20 @@
       "drops": []
     },
     {
+      "name": "Elder Shadowmaw Panther",
+      "npcID": 1713,
+      "totalKills": 2,
+      "totalDrops": 0,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": []
+    },
+    {
       "name": "Elder Stranglethorn Tiger",
       "npcID": 1085,
       "totalKills": 2,
@@ -13920,6 +14112,31 @@
           "count": 2,
           "vendor": 0,
           "dropRate": 100
+        }
+      ]
+    },
+    {
+      "name": "Thrashtail Basilisk",
+      "npcID": 1550,
+      "totalKills": 2,
+      "totalDrops": 1,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "drops": [
+        {
+          "key": "item:11386",
+          "itemID": 11386,
+          "itemName": "Squishy Basilisk Eye",
+          "icon": "inv_misc_eye_01",
+          "quality": 0,
+          "count": 1,
+          "vendor": 676,
+          "dropRate": 50
         }
       ]
     },
@@ -22632,6 +22849,32 @@
       ]
     },
     {
+      "key": "item:11386",
+      "itemID": 11386,
+      "itemName": "Squishy Basilisk Eye",
+      "icon": "inv_misc_eye_01",
+      "quality": 0,
+      "totalCount": 1,
+      "vendor": 676,
+      "bestDropRate": 50,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ],
+      "sources": [
+        {
+          "mobName": "Thrashtail Basilisk",
+          "npcID": 1550,
+          "count": 1,
+          "mobKills": 2,
+          "dropRate": 50
+        }
+      ]
+    },
+    {
       "key": "item:1828",
       "itemID": 1828,
       "itemName": "Stone War Axe",
@@ -24249,9 +24492,9 @@
       "rankEnd": 300,
       "max": 300,
       "delta": 273,
-      "sessionsCount": 23,
+      "sessionsCount": 24,
       "firstSeen": 1797154898,
-      "lastSeen": 1798327899
+      "lastSeen": 1798331737
     },
     {
       "key": "Rog-WoW Forever|skill:356",
@@ -24266,9 +24509,9 @@
       "rankEnd": 225,
       "max": 300,
       "delta": 224,
-      "sessionsCount": 23,
+      "sessionsCount": 24,
       "firstSeen": 1797154898,
-      "lastSeen": 1798327899
+      "lastSeen": 1798331737
     },
     {
       "key": "Rog-WoW Forever|skill:186",
@@ -24280,12 +24523,12 @@
         "Rog-WoW Forever"
       ],
       "rankStart": 102,
-      "rankEnd": 186,
+      "rankEnd": 190,
       "max": 225,
-      "delta": 84,
-      "sessionsCount": 23,
+      "delta": 88,
+      "sessionsCount": 24,
       "firstSeen": 1797154898,
-      "lastSeen": 1798327899
+      "lastSeen": 1798331737
     },
     {
       "key": "Rog-WoW Forever|skill:129",
@@ -24300,9 +24543,9 @@
       "rankEnd": 225,
       "max": 300,
       "delta": 75,
-      "sessionsCount": 23,
+      "sessionsCount": 24,
       "firstSeen": 1797154898,
-      "lastSeen": 1798327899
+      "lastSeen": 1798331737
     },
     {
       "key": "Rog-WoW Forever|skill:182",
@@ -24314,12 +24557,12 @@
         "Rog-WoW Forever"
       ],
       "rankStart": 178,
-      "rankEnd": 240,
+      "rankEnd": 242,
       "max": 300,
-      "delta": 62,
-      "sessionsCount": 23,
+      "delta": 64,
+      "sessionsCount": 24,
       "firstSeen": 1797154898,
-      "lastSeen": 1798327899
+      "lastSeen": 1798331737
     },
     {
       "key": "Slock-WoW Forever|skill:185",
@@ -24436,13 +24679,13 @@
       "classID": 7,
       "subclassID": 7,
       "category": "Minerali",
-      "totalCount": 102,
-      "fromObject": 102,
+      "totalCount": 113,
+      "fromObject": 113,
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 150,
-      "sessionsCount": 11,
+      "sessionsCount": 12,
       "zones": [
         "Alterac Mountains",
         "Arathi Highlands",
@@ -24463,13 +24706,13 @@
       "classID": 7,
       "subclassID": 7,
       "category": "Minerali",
-      "totalCount": 91,
-      "fromObject": 91,
+      "totalCount": 94,
+      "fromObject": 94,
       "fromCreature": 0,
       "fromNone": 0,
       "fromCraft": 0,
       "vendor": 60,
-      "sessionsCount": 10,
+      "sessionsCount": 11,
       "zones": [
         "Alterac Mountains",
         "Arathi Highlands",
@@ -24561,6 +24804,29 @@
       ]
     },
     {
+      "key": "item:3821",
+      "itemID": 3821,
+      "itemName": "Goldthorn",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 9,
+      "category": "Erbe",
+      "totalCount": 35,
+      "fromObject": 35,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 150,
+      "sessionsCount": 7,
+      "zones": [
+        "Arathi Highlands",
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:3357",
       "itemID": 3357,
       "itemName": "Liferoot",
@@ -24631,29 +24897,6 @@
         "Stranglethorn Vale",
         "Thousand Needles",
         "Wetlands"
-      ],
-      "characters": [
-        "Rog-WoW Forever"
-      ]
-    },
-    {
-      "key": "item:3821",
-      "itemID": 3821,
-      "itemName": "Goldthorn",
-      "quality": 1,
-      "classID": 7,
-      "subclassID": 9,
-      "category": "Erbe",
-      "totalCount": 29,
-      "fromObject": 29,
-      "fromCreature": 0,
-      "fromNone": 0,
-      "fromCraft": 0,
-      "vendor": 150,
-      "sessionsCount": 6,
-      "zones": [
-        "Arathi Highlands",
-        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -25067,6 +25310,28 @@
       "sessionsCount": 3,
       "zones": [
         "Arathi Highlands"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:3858",
+      "itemID": 3858,
+      "itemName": "Mithril Ore",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "totalCount": 8,
+      "fromObject": 8,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 250,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -26065,6 +26330,28 @@
       ]
     },
     {
+      "key": "item:7912",
+      "itemID": 7912,
+      "itemName": "Solid Stone",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "totalCount": 3,
+      "fromObject": 3,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 100,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:3820",
       "itemID": 3820,
       "itemName": "Stranglekelp",
@@ -26126,6 +26413,28 @@
       "zones": [
         "Arathi Highlands",
         "Scarlet Monastery"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:9262",
+      "itemID": 9262,
+      "itemName": "Black Vitriol",
+      "quality": 1,
+      "classID": 7,
+      "subclassID": 11,
+      "category": "Beni commerciali",
+      "totalCount": 2,
+      "fromObject": 2,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1000,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -26994,6 +27303,28 @@
       ]
     },
     {
+      "key": "item:7909",
+      "itemID": 7909,
+      "itemName": "Aquamarine",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 11,
+      "category": "Beni commerciali",
+      "totalCount": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 1000,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
       "key": "item:9860",
       "itemID": 9860,
       "itemName": "Archer's Cloak of the Boar",
@@ -27054,6 +27385,28 @@
       "sessionsCount": 1,
       "zones": [
         "City of Dalaran"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:249425",
+      "itemID": 249425,
+      "itemName": "Bauxite",
+      "quality": 2,
+      "classID": 7,
+      "subclassID": 7,
+      "category": "Minerali",
+      "totalCount": 1,
+      "fromObject": 1,
+      "fromCreature": 0,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 250,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
@@ -29716,6 +30069,28 @@
       "sessionsCount": 1,
       "zones": [
         "City of Dalaran"
+      ],
+      "characters": [
+        "Rog-WoW Forever"
+      ]
+    },
+    {
+      "key": "item:11386",
+      "itemID": 11386,
+      "itemName": "Squishy Basilisk Eye",
+      "quality": 0,
+      "classID": 15,
+      "subclassID": 0,
+      "category": "Miscellanea",
+      "totalCount": 1,
+      "fromObject": 0,
+      "fromCreature": 1,
+      "fromNone": 0,
+      "fromCraft": 0,
+      "vendor": 676,
+      "sessionsCount": 1,
+      "zones": [
+        "Stranglethorn Vale"
       ],
       "characters": [
         "Rog-WoW Forever"
